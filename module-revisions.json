@@ -1,0 +1,4581 @@
+[
+  {
+    "moduleId": 1,
+    "title": "Inside Your Mind",
+    "coreIdea": "Understand how fast thinking, predictions and personal explanations influence decisions. Use evidence and structured checks to improve your judgment.",
+    "concepts": [
+      {
+        "title": "System 1",
+        "meaning": "Fast, automatic thinking that uses familiar patterns.",
+        "example": "Recognising a friend's face."
+      },
+      {
+        "title": "System 2",
+        "meaning": "Deliberate thinking that requires attention and effort.",
+        "example": "Working through a difficult maths problem."
+      },
+      {
+        "title": "Prediction Error",
+        "meaning": "The difference between what you expected and what happened.",
+        "example": "Expecting a lab at 2 PM and discovering it starts at 3 PM."
+      },
+      {
+        "title": "Cognitive Ease",
+        "meaning": "Information feels easy to process, which can make it feel believable.",
+        "example": "A familiar statement feels true after repeated reading."
+      },
+      {
+        "title": "WYSIATI",
+        "meaning": "Making a judgment from available information while overlooking missing information.",
+        "example": "Assuming a teammate is reliable after one good meeting."
+      },
+      {
+        "title": "Halo Effect",
+        "meaning": "One positive quality influences judgments about other qualities.",
+        "example": "Assuming a confident speaker is also a skilled programmer."
+      },
+      {
+        "title": "Illusion of Explanatory Depth",
+        "meaning": "Feeling that you understand something until you try to explain its actual mechanism.",
+        "example": "Knowing how to use a bicycle but struggling to explain its chain system."
+      },
+      {
+        "title": "Confabulation",
+        "meaning": "Sincerely filling a gap in a memory or explanation with a plausible story.",
+        "example": "Giving a reason for a choice you did not actually make."
+      },
+      {
+        "title": "Expert Intuition",
+        "meaning": "Quick judgment developed through relevant practice and clear feedback in a reasonably predictable environment.",
+        "example": "An experienced chess player recognising a familiar position."
+      },
+      {
+        "title": "Pre-Mortem",
+        "meaning": "Imagine a plan has failed and identify possible reasons before starting.",
+        "example": "Considering why a college project might miss its deadline."
+      },
+      {
+        "title": "Checklist",
+        "meaning": "A planned list of checks that helps prevent important steps from being skipped.",
+        "example": "Checking your assignment file before submitting it."
+      },
+      {
+        "title": "Devil's Advocate",
+        "meaning": "Someone deliberately presents strong objections to a proposal.",
+        "example": "A teammate challenges whether a project timeline is realistic."
+      }
+    ],
+    "goldenPoints": [
+      "Confidence does not guarantee correctness.",
+      "Fast thinking is useful when patterns are familiar.",
+      "Slow thinking helps check assumptions.",
+      "Reliable intuition needs practice, regular patterns and feedback.",
+      "A reason given after a decision may be incomplete.",
+      "Check evidence before accepting an important conclusion."
+    ]
+  },
+  {
+    "moduleId": 2,
+    "title": "Blind Spots of Thinking",
+    "coreIdea": "Our brain uses shortcuts that can produce predictable errors. Recognising these biases helps us check evidence, judge probability and make more balanced decisions.",
+    "concepts": [
+      {
+        "title": "Cognitive Bias",
+        "meaning": "A systematic pattern of error in judgment.",
+        "example": "A discount feels attractive because of a high starting price."
+      },
+      {
+        "title": "Anchoring",
+        "meaning": "Giving too much weight to the first number or reference.",
+        "example": "A ₹25,000 opening price makes ₹20,000 feel cheap without checking market prices."
+      },
+      {
+        "title": "Availability Heuristic",
+        "meaning": "Estimating frequency by how easily examples come to mind.",
+        "example": "A dramatic accident report makes a rare event feel common."
+      },
+      {
+        "title": "Representativeness",
+        "meaning": "Judging likelihood by resemblance to a familiar type.",
+        "example": "Assuming a confident speaker must be a good project manager."
+      },
+      {
+        "title": "Base-Rate Neglect",
+        "meaning": "Ignoring how common something is in the relevant population.",
+        "example": "Judging startup success from one founder's story without checking overall outcomes."
+      },
+      {
+        "title": "Sunk Cost Fallacy",
+        "meaning": "Continuing mainly because of money, time or effort already spent.",
+        "example": "Staying through a disliked movie because you paid for the ticket."
+      },
+      {
+        "title": "Escalation of Commitment",
+        "meaning": "Adding resources to a failing course of action.",
+        "example": "A team keeps spending time on an unpopular feature without checking demand."
+      },
+      {
+        "title": "Loss Aversion",
+        "meaning": "An equivalent loss often feels stronger than a gain.",
+        "example": "Losing ₹500 may feel worse than gaining ₹500 feels good."
+      },
+      {
+        "title": "Zero-Based Thinking",
+        "meaning": "Reconsidering a choice using its future costs and benefits.",
+        "example": "Ask whether you would choose the same course today."
+      },
+      {
+        "title": "Confirmation Bias",
+        "meaning": "Favouring information that supports an existing belief.",
+        "example": "Reading only positive reviews of an app you already prefer."
+      },
+      {
+        "title": "Framing Effect",
+        "meaning": "Judgments change when the same facts are presented differently.",
+        "example": "A 90% survival rate and a 10% mortality rate describe the same outcome."
+      },
+      {
+        "title": "Hindsight Bias",
+        "meaning": "After learning an outcome, believing it was more predictable than it really was.",
+        "example": "After a match, you claim you always knew the winning team would win."
+      },
+      {
+        "title": "Gambler's Fallacy",
+        "meaning": "Believing an independent random outcome is due to reverse.",
+        "example": "After five heads, expecting tails even though a fair coin still has a 50% chance."
+      },
+      {
+        "title": "Law of Small Numbers",
+        "meaning": "Expecting a small sample to represent the whole population closely.",
+        "example": "Three five-star reviews provide limited evidence about a café."
+      },
+      {
+        "title": "Regression to the Mean",
+        "meaning": "An extreme result may be followed by a result closer to average when chance contributed to the extreme.",
+        "example": "A student usually scores 75, scores 98 once, then scores 78."
+      },
+      {
+        "title": "Survivorship Bias",
+        "meaning": "Learning from visible successes while overlooking unsuccessful cases.",
+        "example": "Studying only successful founders to judge the chance of startup success."
+      },
+      {
+        "title": "Fundamental Attribution Error",
+        "meaning": "Overemphasising character and overlooking circumstances when explaining another person's behaviour.",
+        "example": "Calling a teammate lazy after one missed meeting without checking the circumstances."
+      },
+      {
+        "title": "Conjunction Fallacy",
+        "meaning": "Thinking two events together are more probable than either event alone.",
+        "example": "A person being a teacher and a singer cannot be more likely than their being a teacher."
+      },
+      {
+        "title": "Bayesian Reasoning",
+        "meaning": "Updating an initial probability using new evidence.",
+        "example": "Interpret a positive test using both the condition's prevalence and the test's performance."
+      },
+      {
+        "title": "Bias Blind Spot",
+        "meaning": "Recognising biases in others more easily than in yourself.",
+        "example": "Spotting a friend's anchoring while overlooking your own reaction to discounts."
+      }
+    ],
+    "goldenPoints": [
+      "Identify the bias and the specific information that triggered it.",
+      "Separate confidence from evidence.",
+      "Check base rates and sample sizes.",
+      "Compare future benefits with future costs.",
+      "Look for evidence that could challenge your belief.",
+      "Restate information using the opposite frame.",
+      "Consider circumstances before judging someone's character.",
+      "Use concrete checks to reduce bias at the moment of decision."
+    ]
+  },
+  {
+    "moduleId": 3,
+    "title": "Art of Clear Thinking",
+    "coreIdea": "Evaluate claims by checking evidence, logical connections, statistical context and source reliability. Use these checks to build conclusions that match the evidence.",
+    "concepts": [
+      {
+        "title": "Claim",
+        "meaning": "A specific statement that can be evaluated.",
+        "example": "A revision session may improve quiz results."
+      },
+      {
+        "title": "Evidence",
+        "meaning": "Information relevant to checking a claim.",
+        "example": "Compare results from similar quizzes."
+      },
+      {
+        "title": "Warrant",
+        "meaning": "The reasoning connecting evidence to a claim.",
+        "example": "A fair comparison can suggest a benefit."
+      },
+      {
+        "title": "Falsifiability",
+        "meaning": "A possible observation could show a claim is false.",
+        "example": "A fair trial shows no improvement."
+      },
+      {
+        "title": "Logical Fallacy",
+        "meaning": "A flaw in the connection between reasons and conclusion.",
+        "example": "Popularity alone does not prove quality."
+      },
+      {
+        "title": "Correlation",
+        "meaning": "Two variables change together without necessarily having a causal relationship.",
+        "example": "Sleep and scores may be associated."
+      },
+      {
+        "title": "Absolute Risk Change",
+        "meaning": "The difference between two risks.",
+        "example": "A fall from 4% to 2% is two percentage points."
+      },
+      {
+        "title": "SIFT",
+        "meaning": "Stop, Investigate, Find better coverage and Trace.",
+        "example": "Find the original report behind a headline."
+      },
+      {
+        "title": "AI Fabrication",
+        "meaning": "Invented information presented as factual.",
+        "example": "A nonexistent citation."
+      },
+      {
+        "title": "AI Distortion",
+        "meaning": "Misrepresenting real information.",
+        "example": "Calling an association a cause."
+      },
+      {
+        "title": "CER",
+        "meaning": "Claim, Evidence and Reasoning.",
+        "example": "Explain how a study supports a qualified conclusion."
+      }
+    ],
+    "goldenPoints": [
+      "Identify claims, evidence, warrants and inferences.",
+      "Explain logical fallacies precisely.",
+      "Check denominators and absolute changes.",
+      "Inspect time windows and chart scales.",
+      "Use SIFT to verify sources.",
+      "Verify AI citations independently.",
+      "Match conclusions to the strength of evidence."
+    ]
+  },
+  {
+    "moduleId": 4,
+    "title": "Psychology of Learning",
+    "coreIdea": "Learn how memory works and design study sessions that build lasting understanding. Combine meaningful organisation, active recall, spacing, interleaving and focused practice.",
+    "concepts": [
+      {
+        "title": "Recognition vs Retrieval",
+        "meaning": "Recognition feels familiar. Retrieval produces an answer without the source.",
+        "example": "Explain a definition with your notes closed."
+      },
+      {
+        "title": "Working Memory",
+        "meaning": "A limited workspace for holding and processing information.",
+        "example": "Tracking values while tracing a loop."
+      },
+      {
+        "title": "Chunking",
+        "meaning": "Grouping related details into meaningful units.",
+        "example": "Organise a program into input, processing and output."
+      },
+      {
+        "title": "Cognitive Load",
+        "meaning": "Mental demands include topic complexity, unnecessary presentation difficulty and effort that builds understanding.",
+        "example": "Use a clear diagram and then explain its steps."
+      },
+      {
+        "title": "Active Recall",
+        "meaning": "Retrieve an answer, check it, correct gaps and try again.",
+        "example": "Answer a flashcard before turning it over."
+      },
+      {
+        "title": "Spacing",
+        "meaning": "Review material across separated sessions.",
+        "example": "Review on days 1, 3 and 7."
+      },
+      {
+        "title": "Interleaving",
+        "meaning": "Mix related problem types to practise choosing the correct method.",
+        "example": "Mix array and loop exercises."
+      },
+      {
+        "title": "Deliberate Practice",
+        "meaning": "Target a specific weakness with focus, challenge and feedback.",
+        "example": "Practise loop boundaries after repeated errors."
+      },
+      {
+        "title": "Growth Mindset",
+        "meaning": "Treat skills as developable through effective strategies, practice and support.",
+        "example": "Use a low score to identify what to improve."
+      },
+      {
+        "title": "Learning Experiment",
+        "meaning": "Compare methods under similar conditions and consider limitations.",
+        "example": "Compare recall scores immediately and after a week."
+      }
+    ],
+    "goldenPoints": [
+      "Familiarity does not guarantee recall.",
+      "Working memory has limits.",
+      "Chunking gives information meaningful structure.",
+      "Retrieve first, then check and correct.",
+      "Spacing controls when you review.",
+      "Interleaving controls which related tasks you mix.",
+      "Deliberate practice targets weaknesses.",
+      "A single test score cannot prove a method always works.",
+      "Use delayed tests to check lasting learning."
+    ]
+  },
+  {
+    "moduleId": 5,
+    "title": "The Learning Blueprint",
+    "coreIdea": "Build a sustainable personal learning system. Connect meaningful goals with repeatable habits, focused work, verified AI assistance, recovery and realistic weekly planning. Use evidence to improve the system.",
+    "concepts": [
+      {
+        "title": "Learning System",
+        "meaning": "Direction, repeatable behaviour, feedback and adjustment work together.",
+        "example": "Set a goal, practise after dinner, check answers and adjust weekly."
+      },
+      {
+        "title": "Goal Hierarchy",
+        "meaning": "Purpose explains why, performance defines the result and process defines the repeated action.",
+        "example": "Learn problem solving for placements, solve 8 of 10 problems by Friday and practise daily."
+      },
+      {
+        "title": "Habit Loop",
+        "meaning": "Cue, craving, response and reward help explain repeated behaviour.",
+        "example": "After breakfast, seek preparation, recall three ideas and check progress."
+      },
+      {
+        "title": "Floor, Target, Ceiling",
+        "meaning": "Define a minimum, normal session and optional upper limit.",
+        "example": "Five, thirty and forty-five minutes of study."
+      },
+      {
+        "title": "Deep Work",
+        "meaning": "Focused work with a clear meaningful output.",
+        "example": "Complete and check three new problems with distractions removed."
+      },
+      {
+        "title": "Attention Residue",
+        "meaning": "Part of your attention can remain on a previous task after switching.",
+        "example": "After reading messages, you need to reconstruct your maths reasoning."
+      },
+      {
+        "title": "AI Learning Partner",
+        "meaning": "Use AI for targeted explanation, practice and feedback while retaining independent thinking.",
+        "example": "Attempt a question, request a hint, check the source and retry."
+      },
+      {
+        "title": "AI Reality Check",
+        "meaning": "Inspect facts, reasoning and confidence separately.",
+        "example": "Verify a statistic using its original report."
+      },
+      {
+        "title": "Pause–Check–Restart",
+        "meaning": "Pause safely, check evidence and restart with one manageable action.",
+        "example": "After a low score, review one missed concept and try a fresh question."
+      },
+      {
+        "title": "Time Blocking",
+        "meaning": "Reserve realistic windows for specific learning outputs.",
+        "example": "Reserve Tuesday 08:00–08:15 for checked recall."
+      },
+      {
+        "title": "Spacing and Interleaving",
+        "meaning": "Return to material across time and mix related problem types to practise choosing methods.",
+        "example": "Review loops tomorrow and mix loops with functions on Friday."
+      },
+      {
+        "title": "Deliberate Practice",
+        "meaning": "Target a specific weakness with focused attempts and timely feedback.",
+        "example": "Practise loop boundaries after repeated off-by-one mistakes."
+      },
+      {
+        "title": "Learning OS",
+        "meaning": "A connected system of goals, habits, strategies, AI rules, time and recovery.",
+        "example": "Plan two feasible work blocks and a fallback for disruption."
+      },
+      {
+        "title": "Evidence of Improvement",
+        "meaning": "Inspect accuracy, reasoning, independence and correction.",
+        "example": "Solve a new problem without notes and explain the corrected step."
+      }
+    ],
+    "goldenPoints": [
+      "A goal needs observable evidence.",
+      "Stable cues make habits easier to repeat.",
+      "Plan a fallback and a restart rule.",
+      "Deep work needs a clear output and protected attention.",
+      "Switching tasks can reduce focus.",
+      "AI explanations need independent verification.",
+      "Separate results from unsupported self-judgments.",
+      "Repair a specific gap after a setback.",
+      "Protect sleep, travel time and recovery.",
+      "Schedule retrieval and spaced reviews.",
+      "Completed sessions show behaviour; checked work shows capability.",
+      "Test one change and review the evidence."
+    ]
+  },
+  {
+    "moduleId": 6,
+    "title": "Linux Environment & Terminal Fundamentals",
+    "coreIdea": "Understand operating systems, shell interfaces, paths, files, processes and streams. Practise small repeatable terminal workflows in a dedicated folder.",
+    "concepts": [
+      {
+        "title": "Operating System",
+        "meaning": "Manages hardware and provides services to programs.",
+        "example": "macOS runs an editor and browser."
+      },
+      {
+        "title": "Shell",
+        "meaning": "Interprets commands entered through a terminal.",
+        "example": "zsh runs pwd."
+      },
+      {
+        "title": "GUI and TUI",
+        "meaning": "Graphical and text-based interfaces support different workflows.",
+        "example": "A file manager and an interactive text browser."
+      },
+      {
+        "title": "Absolute Path",
+        "meaning": "A path starting at the filesystem root.",
+        "example": "/Users/student/notes.txt"
+      },
+      {
+        "title": "Relative Path",
+        "meaning": "A path interpreted from the current directory.",
+        "example": "lessons/notes.txt"
+      },
+      {
+        "title": "Navigation",
+        "meaning": "pwd shows location, ls lists entries and cd changes directory.",
+        "example": "cd lessons"
+      },
+      {
+        "title": "File Management",
+        "meaning": "mkdir creates directories, touch creates or updates a file, cp copies, mv moves and rm removes.",
+        "example": "cp notes.txt notes-copy.txt"
+      },
+      {
+        "title": "File Inspection",
+        "meaning": "cat, less, head, tail and wc provide different views or counts.",
+        "example": "head -n 5 notes.txt"
+      },
+      {
+        "title": "Process",
+        "meaning": "An executing instance of a program.",
+        "example": "A running Node.js program."
+      },
+      {
+        "title": "Search",
+        "meaning": "grep matches text lines and find locates filesystem entries.",
+        "example": "find . -name \"*.txt\""
+      },
+      {
+        "title": "Pipe",
+        "meaning": "Connects standard output to another command's standard input.",
+        "example": "cat notes.txt | grep \"memory\""
+      },
+      {
+        "title": "Redirection",
+        "meaning": "> writes output to a file and >> appends.",
+        "example": "echo Hello >> notes.txt"
+      },
+      {
+        "title": "Shell Productivity",
+        "meaning": "History, completion and aliases reduce repeated typing.",
+        "example": "alias ll='ls -l'"
+      }
+    ],
+    "goldenPoints": [
+      "The terminal and shell have different jobs.",
+      "Check pwd before changing files.",
+      "Absolute paths start at the root.",
+      "Copying and moving have different effects.",
+      "Check important files before removal.",
+      "Use less for long text files.",
+      "grep searches text and find searches entries.",
+      "Pipes connect streams.",
+      "Redirection can overwrite files.",
+      "Review recalled commands before running them."
+    ]
+  },
+  {
+    "moduleId": 7,
+    "title": "Development Environment Setup & Developer Productivity",
+    "coreIdea": "Build a clear development workflow using VS Code, terminals, language-aware editing, project configuration and reproducible Python environments. Check which tools and environment are actually running your code.",
+    "concepts": [
+      {
+        "title": "VS Code Workspace",
+        "meaning": "A project folder and its editor context.",
+        "example": "Open Project-Atlas to view related files together."
+      },
+      {
+        "title": "Command Palette",
+        "meaning": "Searches available editor actions.",
+        "example": "Find Format Document using Ctrl+Shift+P."
+      },
+      {
+        "title": "Integrated Terminal",
+        "meaning": "A terminal session inside the editor.",
+        "example": "Run node app.js after saving."
+      },
+      {
+        "title": "Edit–Run–Check",
+        "meaning": "Repeat small edits and inspect actual output.",
+        "example": "Correct a calculation and rerun the program."
+      },
+      {
+        "title": "Extensions",
+        "meaning": "Optional editor features such as formatting and diagnostics.",
+        "example": "Use a formatter to keep indentation consistent."
+      },
+      {
+        "title": "IntelliSense",
+        "meaning": "Contextual code suggestions and information.",
+        "example": "See array methods after typing an array name."
+      },
+      {
+        "title": "Language Server",
+        "meaning": "Provides language-aware information to the editor.",
+        "example": "Navigate from a function call to its definition."
+      },
+      {
+        "title": "Rename Symbol",
+        "meaning": "Renames a code symbol using language information.",
+        "example": "Use F2 on a local variable and review changes."
+      },
+      {
+        "title": "Environment Variables",
+        "meaning": "Named values available to running programs.",
+        "example": "Read APP_MODE through process.env in Node.js."
+      },
+      {
+        "title": "Dotfiles",
+        "meaning": "Files often used for application or shell preferences.",
+        "example": "An interactive zsh configuration may use .zshrc."
+      },
+      {
+        "title": "PATH",
+        "meaning": "Directories searched for executable commands.",
+        "example": "The shell searches PATH when you enter a command."
+      },
+      {
+        "title": "apt",
+        "meaning": "A package manager used on Debian-based Linux systems.",
+        "example": "apt show tree displays package information."
+      },
+      {
+        "title": "pip",
+        "meaning": "A Python package installer.",
+        "example": "python -m pip list shows installed packages."
+      },
+      {
+        "title": "Virtual Environment",
+        "meaning": "A separate Python package environment.",
+        "example": "Create .venv for one project."
+      },
+      {
+        "title": "Requirements File",
+        "meaning": "A list of Python packages and optional version constraints.",
+        "example": "Install with python -m pip install -r requirements.txt."
+      },
+      {
+        "title": "Reproducible Setup",
+        "meaning": "Document and test the steps needed to prepare a project.",
+        "example": "Run the setup in a fresh practice copy and check the result."
+      },
+      {
+        "title": "WSL",
+        "meaning": "A Linux environment available on Windows.",
+        "example": "Use an Ubuntu environment on a Windows computer."
+      }
+    ],
+    "goldenPoints": [
+      "Open the project folder for better editor context.",
+      "Save files before running them.",
+      "Check the terminal's working directory.",
+      "Formatting does not guarantee correct behaviour.",
+      "Review suggestions and test the result.",
+      "Use definitions and references to navigate code.",
+      "Environment variables provide configuration.",
+      "Check which Python interpreter is active.",
+      "apt manages system packages on supported distributions.",
+      "pip manages Python packages.",
+      "Virtual environments separate project dependencies.",
+      "Record dependencies and test a fresh setup."
+    ]
+  },
+  {
+    "coreIdea": "Git tracks project history through commits and branches. GitHub adds hosting and collaboration features such as pull requests, issues and projects. Understand the working tree, staging area, merging, remote operations and team review workflows.",
+    "concepts": [
+      {
+        "title": "Git",
+        "meaning": "A distributed version control system that records project history.",
+        "example": "Create a local commit after updating a project."
+      },
+      {
+        "title": "GitHub",
+        "meaning": "A platform for hosting Git repositories and collaborating.",
+        "example": "Open a pull request for a new feature."
+      },
+      {
+        "title": "Repository",
+        "meaning": "A project history managed by Git.",
+        "example": "A repository containing ClassCache source files."
+      },
+      {
+        "title": "Working Tree",
+        "meaning": "The project files currently available for editing.",
+        "example": "Modify README.md."
+      },
+      {
+        "title": "Staging Area",
+        "meaning": "The selected snapshot for the next commit.",
+        "example": "git add README.md"
+      },
+      {
+        "title": "Commit",
+        "meaning": "A recorded snapshot with metadata and a message.",
+        "example": "git commit -m \"Add lesson navigation\""
+      },
+      {
+        "title": "Status",
+        "meaning": "A view of the current branch and file states.",
+        "example": "git status"
+      },
+      {
+        "title": "Diff",
+        "meaning": "A comparison showing changed content.",
+        "example": "git diff --staged"
+      },
+      {
+        "title": ".gitignore",
+        "meaning": "A file containing patterns for normally untracked files.",
+        "example": "node_modules/"
+      },
+      {
+        "title": "Branch",
+        "meaning": "A movable reference to a commit.",
+        "example": "git switch -c feature/notes"
+      },
+      {
+        "title": "Merge",
+        "meaning": "Combines branch histories.",
+        "example": "git merge feature/notes"
+      },
+      {
+        "title": "Conflict",
+        "meaning": "A change combination Git cannot resolve automatically.",
+        "example": "Two branches change the same heading differently."
+      },
+      {
+        "title": "Restore",
+        "meaning": "Restores selected file content or unstages changes with the appropriate option.",
+        "example": "git restore --staged README.md"
+      },
+      {
+        "title": "Revert",
+        "meaning": "Records a new commit reversing an earlier commit's changes.",
+        "example": "Reverse an unwanted change while retaining history."
+      },
+      {
+        "title": "Reset",
+        "meaning": "Moves a branch reference and may affect staging and working files.",
+        "example": "A soft reset preserves staged content."
+      },
+      {
+        "title": "Stash",
+        "meaning": "Temporarily stores uncommitted changes.",
+        "example": "Pause unfinished edits before changing tasks."
+      },
+      {
+        "title": "Rebase",
+        "meaning": "Replays commits onto another base.",
+        "example": "Update a local feature's base to a newer main commit."
+      },
+      {
+        "title": "Clone",
+        "meaning": "Creates a local copy of an existing repository.",
+        "example": "git clone followed by a repository URL."
+      },
+      {
+        "title": "Remote",
+        "meaning": "A named reference to another repository location.",
+        "example": "origin"
+      },
+      {
+        "title": "Fetch",
+        "meaning": "Downloads remote updates without integrating them into the current branch.",
+        "example": "git fetch origin"
+      },
+      {
+        "title": "Pull",
+        "meaning": "Fetches and integrates remote changes.",
+        "example": "git pull"
+      },
+      {
+        "title": "Push",
+        "meaning": "Sends local commits to a remote.",
+        "example": "git push origin main"
+      },
+      {
+        "title": "Pull Request",
+        "meaning": "A proposal to merge changes through a collaboration platform.",
+        "example": "Review feature/notes before merging into main."
+      },
+      {
+        "title": "Code Review",
+        "meaning": "A collaborative inspection of proposed changes.",
+        "example": "A teammate checks the empty-state behaviour."
+      },
+      {
+        "title": "Issue",
+        "meaning": "A record of a task, problem or request.",
+        "example": "Issue #42: Fix lesson navigation."
+      },
+      {
+        "title": "Kanban",
+        "meaning": "A visual way to track work through stages.",
+        "example": "To Do, In Progress and Done."
+      },
+      {
+        "title": "Organisation",
+        "meaning": "A shared GitHub space for repositories and teams.",
+        "example": "A student club's project workspace."
+      },
+      {
+        "title": "Fork",
+        "meaning": "A separate hosted copy of a repository.",
+        "example": "Contribute a documentation improvement from your fork."
+      },
+      {
+        "title": "Upstream",
+        "meaning": "A common remote name for the original repository in a fork workflow.",
+        "example": "Inspect updates from the original project."
+      }
+    ],
+    "goldenPoints": [
+      "Git and GitHub have different jobs.",
+      "Editing, staging and committing are separate steps.",
+      "A commit records the staged snapshot.",
+      "Review staged changes before committing.",
+      "Ignore rules do not erase tracked history.",
+      "Branches organise separate lines of development.",
+      "Merge combines work into the current branch.",
+      "Resolve conflicts by checking the intended final content.",
+      "Revert records an inverse change in history.",
+      "Fetch and pull have different integration behaviour.",
+      "A PR is a proposal that can be reviewed.",
+      "Issues describe work and boards track progress.",
+      "Forking creates a separate hosted copy.",
+      "Read contribution guidelines before submitting work."
+    ],
+    "moduleId": 8,
+    "title": "Version Control & Collaborative Development"
+  },
+  {
+    "coreIdea": "Understand an unfamiliar application by building a project map, reading its documentation, identifying dependencies and runtime requirements, and tracing normal features across the frontend, backend and data layer. Verify explanations against source code and record observations clearly.",
+    "concepts": [
+      {
+        "title": "Codebase",
+        "meaning": "The source files and supporting material that make up a software project.",
+        "example": "ClassCache contains HTML, JavaScript, CSS, server code and database files."
+      },
+      {
+        "title": "README",
+        "meaning": "An introductory document explaining project purpose and setup.",
+        "example": "README.md describes how to start the ClassCache server."
+      },
+      {
+        "title": "Entry Point",
+        "meaning": "A place where application execution begins.",
+        "example": "A start script runs server.js."
+      },
+      {
+        "title": "Manifest",
+        "meaning": "A file describing project requirements or metadata.",
+        "example": "package.json lists Node.js dependencies and scripts."
+      },
+      {
+        "title": "Lock File",
+        "meaning": "A file recording resolved dependency versions.",
+        "example": "package-lock.json records the versions selected by npm."
+      },
+      {
+        "title": "Runtime",
+        "meaning": "The environment that executes code for a language.",
+        "example": "Node.js runs server-side JavaScript."
+      },
+      {
+        "title": "Configuration",
+        "meaning": "Settings that control aspects of application behaviour.",
+        "example": "A development server uses a configured port."
+      },
+      {
+        "title": "Runbook",
+        "meaning": "Repeatable instructions for preparing, running and checking a project.",
+        "example": "Document the runtime, install step, start command and expected local page."
+      },
+      {
+        "title": "Frontend",
+        "meaning": "The part of a web application responsible for browser presentation and interaction.",
+        "example": "A subject card displays a title and button."
+      },
+      {
+        "title": "Backend",
+        "meaning": "The application component that handles requests and coordinates server-side work.",
+        "example": "An Express route returns a list of modules."
+      },
+      {
+        "title": "Data Layer",
+        "meaning": "Code responsible for working with stored application information.",
+        "example": "A SQLite query retrieves lessons for a module."
+      },
+      {
+        "title": "grep",
+        "meaning": "A tool for finding matching text lines.",
+        "example": "grep -nF 'loadModules' subject.js"
+      },
+      {
+        "title": "find",
+        "meaning": "A tool for locating filesystem entries matching conditions.",
+        "example": "find . -name '*.html'"
+      },
+      {
+        "title": "Definition",
+        "meaning": "The code location that defines a supported symbol.",
+        "example": "Use Go to Definition on a function call."
+      },
+      {
+        "title": "Reference",
+        "meaning": "A place where a symbol is used.",
+        "example": "Find References shows calls to loadModules."
+      },
+      {
+        "title": "HTTP Request",
+        "meaning": "A message sent by a client to a server.",
+        "example": "GET /api/subjects/2/modules"
+      },
+      {
+        "title": "HTTP Response",
+        "meaning": "The server's reply, including a status and possibly a body.",
+        "example": "Status 200 with a JSON list of modules."
+      },
+      {
+        "title": "Feature Trace",
+        "meaning": "A sequence connecting a user action to the code and result.",
+        "example": "Click subject → request modules → read data → display cards."
+      },
+      {
+        "title": "AI Verification",
+        "meaning": "Checking an AI explanation against relevant source and evidence.",
+        "example": "Confirm whether a function handles an empty list."
+      },
+      {
+        "title": "Application Log",
+        "meaning": "A record of events generated during execution.",
+        "example": "The server prints its startup message."
+      },
+      {
+        "title": "Observation",
+        "meaning": "A result that can be directly checked.",
+        "example": "The module response contains zero records."
+      },
+      {
+        "title": "Hypothesis",
+        "meaning": "A possible explanation requiring further evidence.",
+        "example": "The page may be requesting the wrong subject."
+      },
+      {
+        "title": "Stack Trace",
+        "meaning": "A record of function calls associated with an error.",
+        "example": "An error identifies a line in subject.js."
+      },
+      {
+        "title": "Investigation Report",
+        "meaning": "A structured record of steps, evidence, results and remaining questions.",
+        "example": "Document expected Computing modules and the actual displayed subject."
+      }
+    ],
+    "goldenPoints": [
+      "Read the README before exploring every file.",
+      "Confirm the entry point using the documented start command.",
+      "A cloned repository may still need dependencies.",
+      "Manifests declare requirements and lock files record resolved versions.",
+      "Check the runtime and current directory.",
+      "A running process does not prove every feature works.",
+      "Frontend, backend and data layers have different responsibilities.",
+      "Search for specific clues before reading unrelated files.",
+      "grep searches content and find searches filesystem entries.",
+      "Definitions and references help confirm code relationships.",
+      "Trace the trigger, handler, data, decision and outcome.",
+      "Check AI explanations against actual source code.",
+      "Separate observations from hypotheses.",
+      "Logs provide clues that need context.",
+      "Write repeatable steps and expected results.",
+      "Verify normal behaviour after a correction."
+    ],
+    "moduleId": 9,
+    "title": "Software Investigation & Codebase Navigation"
+  },
+  {
+    "coreIdea": "Modify software through a repeatable, evidence-based workflow. Understand the requirement, reproduce the behaviour, identify the cause, make a focused change, validate it and document the result. Small commits and clear pull requests make the work easier to review and reproduce.",
+    "concepts": [
+      {
+        "title": "Bug",
+        "meaning": "A difference between intended and actual program behaviour.",
+        "example": "A cart displays 200 when the correct total is 250."
+      },
+      {
+        "title": "Symptom",
+        "meaning": "The observable result that indicates a problem.",
+        "example": "The last item's price is missing from the displayed total."
+      },
+      {
+        "title": "Root Cause",
+        "meaning": "The underlying reason for the incorrect behaviour.",
+        "example": "A loop ends before visiting the last item."
+      },
+      {
+        "title": "Reproduction",
+        "meaning": "Repeating an issue using recorded inputs and steps.",
+        "example": "Call the cart function with the same three prices."
+      },
+      {
+        "title": "Hypothesis",
+        "meaning": "A possible explanation that can be checked.",
+        "example": "The running total may not reset between students."
+      },
+      {
+        "title": "Breakpoint",
+        "meaning": "A debugger location where execution can pause.",
+        "example": "Pause before updating a running total."
+      },
+      {
+        "title": "Requirement",
+        "meaning": "A description of behaviour the system should provide.",
+        "example": "Show unfinished tasks by default."
+      },
+      {
+        "title": "Acceptance Criteria",
+        "meaning": "Observable conditions for deciding whether a requirement is met.",
+        "example": "Default mode returns unfinished tasks and All mode returns every task."
+      },
+      {
+        "title": "Scope",
+        "meaning": "The agreed boundaries of a change.",
+        "example": "Update task selection without redesigning the dashboard."
+      },
+      {
+        "title": "Controlled Modification",
+        "meaning": "A focused change that preserves behaviour outside the task.",
+        "example": "Correct the default selector and retain explicit All mode."
+      },
+      {
+        "title": "Diff",
+        "meaning": "A comparison showing differences between file versions.",
+        "example": "Review the changed selector and test lines."
+      },
+      {
+        "title": "Unit Test",
+        "meaning": "A check of a small piece of program behaviour.",
+        "example": "Test the task selection function with an empty list."
+      },
+      {
+        "title": "Integration Test",
+        "meaning": "A check of connected components working together.",
+        "example": "Verify that the route returns the selected tasks."
+      },
+      {
+        "title": "Regression Test",
+        "meaning": "A check that helps detect the return of a previously fixed problem.",
+        "example": "Verify that the last cart item is included."
+      },
+      {
+        "title": "Boundary Case",
+        "meaning": "An important input near a limit or special condition.",
+        "example": "An empty task list."
+      },
+      {
+        "title": "Small Commit",
+        "meaning": "A coherent recorded change with a clear purpose.",
+        "example": "Commit a filter correction and its related tests."
+      },
+      {
+        "title": "Branch",
+        "meaning": "A reference representing a line of Git development.",
+        "example": "fix/default-task-view"
+      },
+      {
+        "title": "Pull Request",
+        "meaning": "A proposal to integrate changes into another branch.",
+        "example": "Request review of the task-view correction."
+      },
+      {
+        "title": "Code Review",
+        "meaning": "A collaborative examination of proposed changes.",
+        "example": "A reviewer checks that All mode still works."
+      },
+      {
+        "title": "Reproducibility",
+        "meaning": "The ability to repeat a documented process under stated conditions.",
+        "example": "A teammate repeats the setup and obtains the same test results."
+      },
+      {
+        "title": "README",
+        "meaning": "An introductory project document containing purpose and usage information.",
+        "example": "Document the runtime, setup and test commands."
+      },
+      {
+        "title": "Decision Record",
+        "meaning": "A record of a technical choice and its reasoning.",
+        "example": "Explain why filtering preserves completed records."
+      },
+      {
+        "title": "Validation Evidence",
+        "meaning": "Recorded results from checks performed on the change.",
+        "example": "The default-view and empty-input tests passed."
+      },
+      {
+        "title": "Engineering Handoff",
+        "meaning": "The information another developer needs to understand and repeat the work.",
+        "example": "Provide the source version, setup, reasoning and test results."
+      }
+    ],
+    "goldenPoints": [
+      "Reproduce the original behaviour before editing.",
+      "Separate observed symptoms from supported causes.",
+      "Trace intermediate values to find the first incorrect state.",
+      "Define acceptance criteria before planning changes.",
+      "Clarify which behaviour must remain unchanged.",
+      "Keep modifications focused on the requirement.",
+      "Review the diff before committing.",
+      "Test normal inputs and relevant boundary cases.",
+      "Keep a regression test for the corrected behaviour.",
+      "Passing tests cover the cases actually checked.",
+      "Use meaningful commits and clear branch names.",
+      "Explain what changed, why and how it was checked in the PR.",
+      "Respond to review comments with specific evidence.",
+      "Record the exact source version and runtime.",
+      "Document setup commands with their working directory.",
+      "Check that another developer can repeat the handoff.",
+      "Record limitations honestly.",
+      "Preserve the reasoning behind important decisions."
+    ],
+    "moduleId": 10,
+    "title": "Safe Software Modification & Reproducibility"
+  },
+  {
+    "coreIdea": "Understand a problem, model it with IPO, apply computational thinking, plan with pseudocode or flowcharts and implement the solution in Python. Use variables, expressions, input and output correctly, then test the program with different values.",
+    "concepts": [
+      {
+        "title": "Problem Solving",
+        "meaning": "Understanding a problem and designing a clear solution.",
+        "example": "Define the rule for splitting a bill."
+      },
+      {
+        "title": "Algorithm",
+        "meaning": "An ordered sequence of solution steps.",
+        "example": "Read price, read quantity, calculate total, display."
+      },
+      {
+        "title": "Input",
+        "meaning": "Information supplied to the program.",
+        "example": "A student's name."
+      },
+      {
+        "title": "Process",
+        "meaning": "Operations performed on input.",
+        "example": "Multiply price by quantity."
+      },
+      {
+        "title": "Output",
+        "meaning": "The result produced by the program.",
+        "example": "Total: 180"
+      },
+      {
+        "title": "Decomposition",
+        "meaning": "Breaking a problem into smaller parts.",
+        "example": "Separate reading marks from calculating averages."
+      },
+      {
+        "title": "Pattern Recognition",
+        "meaning": "Identifying repeated structures.",
+        "example": "The same average formula works for different students."
+      },
+      {
+        "title": "Abstraction",
+        "meaning": "Keeping relevant information.",
+        "example": "Ignore a book's colour when calculating its price."
+      },
+      {
+        "title": "Algorithm Design",
+        "meaning": "Creating precise steps to solve a problem.",
+        "example": "Read two values, multiply, display."
+      },
+      {
+        "title": "Pseudocode",
+        "meaning": "A readable language-independent plan.",
+        "example": "SET total = price * quantity"
+      },
+      {
+        "title": "Flowchart",
+        "meaning": "A visual representation of algorithm steps.",
+        "example": "Start → input → calculation → output → end."
+      },
+      {
+        "title": "Python Interpreter",
+        "meaning": "The program that executes Python code.",
+        "example": "python3 hello.py"
+      },
+      {
+        "title": "REPL",
+        "meaning": "Read Evaluate Print Loop for interactive Python.",
+        "example": ">>> 2 + 3\n5"
+      },
+      {
+        "title": "Variable",
+        "meaning": "A name associated with a value.",
+        "example": "score = 10"
+      },
+      {
+        "title": "Assignment",
+        "meaning": "Binding a name to the result of an expression.",
+        "example": "total = 4 + 6"
+      },
+      {
+        "title": "Reassignment",
+        "meaning": "Assigning a new value to an existing name.",
+        "example": "score += 5"
+      },
+      {
+        "title": "snake_case",
+        "meaning": "A naming style using lowercase words separated by underscores.",
+        "example": "student_name"
+      },
+      {
+        "title": "Indentation",
+        "meaning": "Leading spaces that define Python blocks.",
+        "example": "if x > 0:\n    print(x)"
+      },
+      {
+        "title": "Case Sensitivity",
+        "meaning": "Names with different capitalisation are different.",
+        "example": "score and Score are distinct."
+      },
+      {
+        "title": "Comment",
+        "meaning": "Explanatory text beginning with # outside a string.",
+        "example": "# Calculate the final price"
+      },
+      {
+        "title": "input()",
+        "meaning": "Reads a line of text as a string.",
+        "example": "name = input()"
+      },
+      {
+        "title": "print()",
+        "meaning": "Displays values.",
+        "example": "print('Score:', 20)"
+      },
+      {
+        "title": "int()",
+        "meaning": "Converts suitable input into an integer.",
+        "example": "int('12')"
+      },
+      {
+        "title": "float()",
+        "meaning": "Converts suitable input into a floating-point number.",
+        "example": "float('3.5')"
+      },
+      {
+        "title": "String Joining",
+        "meaning": "Combines strings using +.",
+        "example": "'Hello, ' + 'Asha'"
+      },
+      {
+        "title": "String Repetition",
+        "meaning": "Repeats a string using * and an integer.",
+        "example": "'-' * 5"
+      },
+      {
+        "title": "Dry Run",
+        "meaning": "Following code manually to track values and outputs.",
+        "example": "x = 2; x += 3; final x is 5."
+      },
+      {
+        "title": "Boundary Case",
+        "meaning": "An input at an important limit.",
+        "example": "Exactly 40 marks when 40 is the passing threshold."
+      }
+    ],
+    "goldenPoints": [
+      "Understand the problem before coding.",
+      "Identify inputs, processing and output.",
+      "Break large problems into smaller parts.",
+      "Use pseudocode and flowcharts to plan logic.",
+      "Predict expressions before running them.",
+      "Python evaluates the right side of assignment first.",
+      "Use meaningful snake_case names.",
+      "Indentation defines Python blocks.",
+      "Python names are case-sensitive.",
+      "Comments should explain useful context.",
+      "input() always returns a string.",
+      "Convert numeric input when calculations require it.",
+      "print() adds spaces between arguments by default.",
+      "Use sep and end to control print formatting.",
+      "Read variables before using them.",
+      "Test a program with different inputs."
+    ],
+    "moduleId": 11,
+    "title": "Foundations of Problem Solving and Programming"
+  },
+  {
+    "coreIdea": "Python data types determine how values behave. Use conversion and operators to process values, collections to organise data and conditionals to make decisions. Validate input before using it and test exact boundaries.",
+    "concepts": [
+      {
+        "title": "Integer",
+        "meaning": "A whole number.",
+        "example": "age = 20"
+      },
+      {
+        "title": "Float",
+        "meaning": "A floating-point numeric value.",
+        "example": "price = 49.5"
+      },
+      {
+        "title": "String",
+        "meaning": "An immutable sequence of characters.",
+        "example": "name = 'Asha'"
+      },
+      {
+        "title": "Boolean",
+        "meaning": "A truth value: True or False.",
+        "example": "passed = True"
+      },
+      {
+        "title": "type()",
+        "meaning": "Returns the type of a value.",
+        "example": "type(25)"
+      },
+      {
+        "title": "int()",
+        "meaning": "Converts suitable values to integers.",
+        "example": "int('25')"
+      },
+      {
+        "title": "float()",
+        "meaning": "Converts suitable values to floating-point numbers.",
+        "example": "float('3.5')"
+      },
+      {
+        "title": "str()",
+        "meaning": "Creates a string representation.",
+        "example": "str(25)"
+      },
+      {
+        "title": "Arithmetic",
+        "meaning": "Operators for numeric calculations.",
+        "example": "5 + 2 * 3 → 11"
+      },
+      {
+        "title": "Floor Division",
+        "meaning": "Divides and rounds the quotient down.",
+        "example": "7 // 2 → 3"
+      },
+      {
+        "title": "Remainder",
+        "meaning": "Returns the remainder from division.",
+        "example": "7 % 2 → 1"
+      },
+      {
+        "title": "Assignment Shortcut",
+        "meaning": "Updates a value using a combined operation.",
+        "example": "score += 5"
+      },
+      {
+        "title": "Comparison",
+        "meaning": "Checks relationships between values.",
+        "example": "score >= 40"
+      },
+      {
+        "title": "Logical Operators",
+        "meaning": "Combine or reverse truth conditions.",
+        "example": "age >= 18 and has_ticket"
+      },
+      {
+        "title": "Indexing",
+        "meaning": "Selects an item by position.",
+        "example": "'Python'[0] → 'P'"
+      },
+      {
+        "title": "Slicing",
+        "meaning": "Selects a section of a sequence.",
+        "example": "'Python'[1:4] → 'yth'"
+      },
+      {
+        "title": "F-string",
+        "meaning": "Formats values inside text.",
+        "example": "f'Total: {total:.2f}'"
+      },
+      {
+        "title": "List",
+        "meaning": "An ordered mutable collection.",
+        "example": "scores = [80, 90, 75]"
+      },
+      {
+        "title": "append()",
+        "meaning": "Adds one item to a list.",
+        "example": "scores.append(85)"
+      },
+      {
+        "title": "extend()",
+        "meaning": "Adds items from an iterable.",
+        "example": "scores.extend([70, 75])"
+      },
+      {
+        "title": "pop()",
+        "meaning": "Removes and returns a list item.",
+        "example": "last = scores.pop()"
+      },
+      {
+        "title": "sort()",
+        "meaning": "Sorts a list in place.",
+        "example": "scores.sort()"
+      },
+      {
+        "title": "Tuple",
+        "meaning": "An immutable ordered sequence.",
+        "example": "point = (3, 5)"
+      },
+      {
+        "title": "Dictionary",
+        "meaning": "A collection of key-value pairs.",
+        "example": "student = {'name': 'Asha'}"
+      },
+      {
+        "title": "get()",
+        "meaning": "Looks up a dictionary key with an optional default.",
+        "example": "student.get('age', 0)"
+      },
+      {
+        "title": "Set",
+        "meaning": "A collection of unique hashable elements.",
+        "example": "unique = set([1, 1, 2])"
+      },
+      {
+        "title": "Union",
+        "meaning": "Combines elements from two sets.",
+        "example": "{1, 2} | {2, 3}"
+      },
+      {
+        "title": "Intersection",
+        "meaning": "Keeps elements present in both sets.",
+        "example": "{1, 2} & {2, 3}"
+      },
+      {
+        "title": "if",
+        "meaning": "Runs a block when a condition is truthy.",
+        "example": "if score >= 40:\n    print('Pass')"
+      },
+      {
+        "title": "elif",
+        "meaning": "Checks another condition when earlier branches did not match.",
+        "example": "elif score >= 75:"
+      },
+      {
+        "title": "else",
+        "meaning": "Provides the alternative when earlier conditions are false.",
+        "example": "else:\n    print('Try again')"
+      },
+      {
+        "title": "strip()",
+        "meaning": "Removes surrounding whitespace.",
+        "example": "'  Asha  '.strip()"
+      },
+      {
+        "title": "isdigit()",
+        "meaning": "Checks whether a non-empty string contains only digit characters.",
+        "example": "'123'.isdigit() → True"
+      },
+      {
+        "title": "Input Validation",
+        "meaning": "Checks whether input meets the requirements before processing.",
+        "example": "Check text, convert marks, then verify 0 <= marks <= 100."
+      }
+    ],
+    "goldenPoints": [
+      "input() returns a string.",
+      "Check types when operations behave unexpectedly.",
+      "int('3.5') raises ValueError.",
+      "bool('False') is True.",
+      "Use parentheses to make arithmetic order clear.",
+      "/ returns a float for ordinary integer division.",
+      "== compares values.",
+      "String and list indexes start at zero.",
+      "Slice stop positions are excluded.",
+      "Strings and tuples are immutable sequences.",
+      "Lists can be changed after creation.",
+      "append adds one item while extend adds individual items.",
+      "sort modifies a list and returns None.",
+      "Dictionaries retrieve values by key.",
+      "Sets remove duplicates and do not support indexing.",
+      "Use if-elif-else for one matching path.",
+      "Place overlapping threshold checks in the correct order.",
+      "Validate text before converting uncertain numeric input.",
+      "Test boundaries and invalid values."
+    ],
+    "moduleId": 12,
+    "title": "Data Types and Decision-Making Structures"
+  },
+  {
+    "coreIdea": "Use for and while loops to automate repeated work. Track values with accumulators, use break and continue to control execution, validate input and build results through counting, filtering and running state. Nested loops handle combinations and grids.",
+    "concepts": [
+      {
+        "title": "Iteration",
+        "meaning": "One pass through a loop body.",
+        "example": "A loop over [2, 4, 6] performs three iterations."
+      },
+      {
+        "title": "for Loop",
+        "meaning": "Visits each value from an iterable.",
+        "example": "for n in [1, 2, 3]:\n    print(n)"
+      },
+      {
+        "title": "range(stop)",
+        "meaning": "Produces integers from zero up to but excluding stop.",
+        "example": "list(range(4)) → [0, 1, 2, 3]"
+      },
+      {
+        "title": "range(start, stop)",
+        "meaning": "Starts at the given start and excludes stop.",
+        "example": "list(range(2, 5)) → [2, 3, 4]"
+      },
+      {
+        "title": "range(start, stop, step)",
+        "meaning": "Uses a specified increment or decrement.",
+        "example": "list(range(6, 0, -2)) → [6, 4, 2]"
+      },
+      {
+        "title": "Direct Iteration",
+        "meaning": "Visits the items of a collection directly.",
+        "example": "for char in 'cat':\n    print(char)"
+      },
+      {
+        "title": "while Loop",
+        "meaning": "Repeats while its condition is truthy.",
+        "example": "n = 3\nwhile n > 0:\n    n -= 1"
+      },
+      {
+        "title": "Termination",
+        "meaning": "The point at which repetition stops.",
+        "example": "A countdown stops when count becomes zero."
+      },
+      {
+        "title": "Sentinel",
+        "meaning": "A special value that signals the end of input.",
+        "example": "-1 ends a score stream."
+      },
+      {
+        "title": "break",
+        "meaning": "Exits the nearest enclosing loop.",
+        "example": "if n == 5:\n    break"
+      },
+      {
+        "title": "continue",
+        "meaning": "Skips the rest of the current iteration.",
+        "example": "if n == 0:\n    continue"
+      },
+      {
+        "title": "Accumulator",
+        "meaning": "A variable that builds a result across iterations.",
+        "example": "total += value"
+      },
+      {
+        "title": "Counter",
+        "meaning": "Tracks how many matching events occurred.",
+        "example": "if score >= 50:\n    count += 1"
+      },
+      {
+        "title": "Average",
+        "meaning": "The total divided by the number of values.",
+        "example": "average = total / count if count else 0"
+      },
+      {
+        "title": "Minimum and Maximum",
+        "meaning": "The smallest and largest values seen.",
+        "example": "Initialise from the first item of a non-empty list."
+      },
+      {
+        "title": "Dictionary keys()",
+        "meaning": "Provides the keys in a dictionary.",
+        "example": "for key in data.keys():\n    print(key)"
+      },
+      {
+        "title": "Dictionary values()",
+        "meaning": "Provides the stored values.",
+        "example": "for value in data.values():\n    print(value)"
+      },
+      {
+        "title": "Dictionary items()",
+        "meaning": "Provides key-value pairs.",
+        "example": "for key, value in data.items():\n    print(key, value)"
+      },
+      {
+        "title": "Off-by-One Error",
+        "meaning": "A boundary mistake causing one extra or missing iteration.",
+        "example": "Use range(1, 6) to include 5."
+      },
+      {
+        "title": "Infinite Loop",
+        "meaning": "A loop that does not reach a stopping condition.",
+        "example": "A while counter never changes."
+      },
+      {
+        "title": "Input Validation",
+        "meaning": "Checks that input meets the required format and range.",
+        "example": "Check text before int(), then verify 0 <= score <= 100."
+      },
+      {
+        "title": "Filtering",
+        "meaning": "Collecting items that match a condition.",
+        "example": "if n % 2 == 0:\n    evens.append(n)"
+      },
+      {
+        "title": "Word Boundary",
+        "meaning": "The point where a word ends in the chosen scanning model.",
+        "example": "Whitespace after a word triggers recording its length."
+      },
+      {
+        "title": "Nested Loop",
+        "meaning": "A loop inside another loop.",
+        "example": "for row in range(3):\n    for col in range(4):\n        print(row, col)"
+      },
+      {
+        "title": "Current Streak",
+        "meaning": "The number of consecutive matching events in the current run.",
+        "example": "Increase on a win and reset on a loss."
+      },
+      {
+        "title": "Longest Streak",
+        "meaning": "The largest current streak reached so far.",
+        "example": "longest = max(longest, current)"
+      }
+    ],
+    "goldenPoints": [
+      "Use loops to avoid duplicated instructions.",
+      "range() excludes its stop value.",
+      "A negative step can count backwards.",
+      "Direct iteration gives values, not indexes.",
+      "A while loop needs a clear stopping strategy.",
+      "break exits and continue skips the remaining current pass.",
+      "Do not accidentally skip a while-loop update.",
+      "Initialise accumulators before the loop.",
+      "Average requires a non-zero count.",
+      "Use items() when both dictionary keys and values matter.",
+      "Trace boundary values to find off-by-one errors.",
+      "Validate uncertain text before converting it.",
+      "Counting and filtering produce different kinds of results.",
+      "Record the final word after a character-scanning loop.",
+      "Nested loops repeat the inner body for each outer pass.",
+      "Check sentinel values before ordinary validation.",
+      "Invalid values should follow the specified handling rule.",
+      "Reset current streak on a break in the run.",
+      "Preserve the longest streak.",
+      "Test empty input and exact boundaries."
+    ],
+    "moduleId": 13,
+    "title": "Iteration and Repetition Structures"
+  },
+  {
+    "coreIdea": "Module 4 teaches you to turn patterns and number problems into working Python programs. The most important skills are choosing the right loop, tracking values correctly, traversing matrices and testing the result with different inputs.",
+    "concepts": [
+      {
+        "title": "Nested loops",
+        "meaning": "An inner loop runs for each iteration of the outer loop. Use it for patterns, rows and columns.",
+        "example": "for r in range(3):\n    for c in range(2):\n        print(r, c)"
+      },
+      {
+        "title": "Pattern printing",
+        "meaning": "The outer loop controls rows. The inner range determines how many symbols appear. end='' stays on the same line.",
+        "example": "for r in range(1, 4):\n    print('*' * r)"
+      },
+      {
+        "title": "Number series",
+        "meaning": "Generate terms using a repeatable rule such as addition, multiplication or the sum of previous terms.",
+        "example": "a, b = 0, 1\nfor i in range(5):\n    print(a, end=' ')\n    a, b = b, a + b"
+      },
+      {
+        "title": "Digit extraction",
+        "meaning": "For non-negative integers, % 10 takes the last digit and // 10 removes it.",
+        "example": "number = 456\nprint(number % 10)\nprint(number // 10)"
+      },
+      {
+        "title": "Digit sum",
+        "meaning": "Extract each digit and add it to a total until the number becomes zero.",
+        "example": "n = 123\ntotal = 0\nwhile n > 0:\n    total += n % 10\n    n //= 10\nprint(total)"
+      },
+      {
+        "title": "Digit reversal",
+        "meaning": "Multiply the reversed value by 10 and add the next extracted digit.",
+        "example": "n = 123\nrev = 0\nwhile n > 0:\n    rev = rev * 10 + n % 10\n    n //= 10\nprint(rev)"
+      },
+      {
+        "title": "Armstrong number",
+        "meaning": "A number equals the sum of its digits raised to the number of digits.",
+        "example": "153 == 1**3 + 5**3 + 3**3"
+      },
+      {
+        "title": "Prime number",
+        "meaning": "An integer greater than 1 with exactly two positive factors.",
+        "example": "n = 17\nis_prime = n >= 2\nfor d in range(2, n):\n    if n % d == 0:\n        is_prime = False\n        break\nprint(is_prime)"
+      },
+      {
+        "title": "Figurate numbers",
+        "meaning": "Numbers that represent geometric arrangements of dots, such as triangular, square and pentagonal numbers.",
+        "example": "n = 5\nprint(n * (n + 1) // 2)\nprint(n * n)\nprint(n * (3 * n - 1) // 2)"
+      },
+      {
+        "title": "Matrix",
+        "meaning": "A matrix is represented by a list of rows. Access a cell with matrix[row][column].",
+        "example": "matrix = [[1, 2], [3, 4]]\nprint(matrix[1][0])"
+      },
+      {
+        "title": "Main diagonal",
+        "meaning": "In a square matrix, the main diagonal has equal row and column indices.",
+        "example": "m = [[1, 2], [3, 4]]\nfor i in range(len(m)):\n    print(m[i][i])"
+      },
+      {
+        "title": "Secondary diagonal",
+        "meaning": "In a square matrix, use column n - 1 - i for row i.",
+        "example": "m = [[1, 2], [3, 4]]\nn = len(m)\nfor i in range(n):\n    print(m[i][n - 1 - i])"
+      },
+      {
+        "title": "Linear search",
+        "meaning": "Compare items one at a time until the target is found or the list ends.",
+        "example": "values = [4, 8, 12]\nfor i in range(len(values)):\n    if values[i] == 8:\n        print(i)\n        break"
+      },
+      {
+        "title": "Row-level flag",
+        "meaning": "A Boolean flag remembers whether a row contains at least one matching value.",
+        "example": "count = 0\nfor row in [[2, 4], [1, 3]]:\n    has_even = False\n    for value in row:\n        if value % 2 == 0:\n            has_even = True\n            break\n    if has_even:\n        count += 1\nprint(count)"
+      },
+      {
+        "title": "Variable lifetime",
+        "meaning": "Reset values at the level where a new calculation begins. Keep global totals outside loops when they must accumulate across all rows.",
+        "example": "for row in [[1, 2], [3, 4]]:\n    row_sum = 0\n    for value in row:\n        row_sum += value\n    print(row_sum)"
+      }
+    ],
+    "goldenPoints": [
+      "range() excludes its stop value.",
+      "Indentation determines which loop owns a statement.",
+      "Use a row-and-count table to derive a pattern formula.",
+      "print(..., end='') keeps output on the same line.",
+      "For a centred pyramid, spaces decrease while stars increase by two.",
+      "Use % 10 to extract the last digit.",
+      "Use // 10 to remove the last digit from a non-negative integer.",
+      "Save the original number before changing it.",
+      "A prime number must be greater than 1.",
+      "A zero remainder identifies an exact divisor.",
+      "A matrix uses two indices: row and column.",
+      "Python indices begin at zero.",
+      "Reset row_sum for every row.",
+      "Count matching cells inside the cell-level condition.",
+      "Count qualifying rows only once per row.",
+      "break exits the nearest enclosing loop.",
+      "Keep the first matching position when performing first-match search.",
+      "Use a not-found marker such as -1.",
+      "A strict greater-than comparison preserves the first tied maximum.",
+      "Test empty, missing, repeated and boundary cases where relevant."
+    ],
+    "moduleId": 14,
+    "title": "Applied Programming Techniques"
+  },
+  {
+    "coreIdea": "Module 5 teaches how to organize Python programs using reusable functions, connect returned results, import modules, handle expected errors and verify program behaviour. The capstone combines these skills in a student report card generator.",
+    "concepts": [
+      {
+        "title": "Function definition",
+        "meaning": "A named block of code defined using def and executed when called.",
+        "example": "def square(n):\n    return n * n\n\nprint(square(4))\n# 16"
+      },
+      {
+        "title": "Parameters and arguments",
+        "meaning": "Parameters are names in a definition. Arguments are values passed during a call.",
+        "example": "def add(a, b):\n    return a + b\n\nprint(add(3, 4))"
+      },
+      {
+        "title": "Default parameters",
+        "meaning": "A default supplies a value when the caller omits that argument.",
+        "example": "def greet(name='Student'):\n    return 'Hello ' + name\n\nprint(greet())"
+      },
+      {
+        "title": "Return values",
+        "meaning": "return sends a result back to the caller and ends the function call.",
+        "example": "def double(n):\n    return n * 2\n\nresult = double(5)\nprint(result)"
+      },
+      {
+        "title": "print() and None",
+        "meaning": "print() displays a value. A function without an explicit return value returns None.",
+        "example": "def show():\n    print(10)\n\nresult = show()\nprint(result)\n# 10, then None"
+      },
+      {
+        "title": "Local scope",
+        "meaning": "A variable assigned within a function is normally local to the function.",
+        "example": "def calculate():\n    total = 20\n    return total\n\nprint(calculate())"
+      },
+      {
+        "title": "Global scope",
+        "meaning": "A module-level name can be read inside a function. Use global for reassignment to that module-level name.",
+        "example": "count = 0\n\ndef increase():\n    global count\n    count += 1\n\nincrease()"
+      },
+      {
+        "title": "Pure function",
+        "meaning": "A function with consistent output for the same inputs and no observable side effects.",
+        "example": "def discount(price, rate):\n    return price * rate"
+      },
+      {
+        "title": "Function composition",
+        "meaning": "Use one function's return value as another function's input.",
+        "example": "def double(n):\n    return n * 2\n\ndef add_one(n):\n    return n + 1\n\nprint(add_one(double(5)))"
+      },
+      {
+        "title": "Modules",
+        "meaning": "A module contains reusable Python definitions that can be imported.",
+        "example": "import math\nprint(math.sqrt(36))"
+      },
+      {
+        "title": "Packages",
+        "meaning": "A package organizes related modules under a shared import name.",
+        "example": "from reports.totals import calculate_total"
+      },
+      {
+        "title": "Standard library",
+        "meaning": "Python includes modules for common tasks such as calculations, dates and operating-system interaction.",
+        "example": "import math\nimport random\nimport datetime\n\nprint(math.sqrt(64))\nprint(random.randint(1, 6))\nprint(datetime.date.today())"
+      },
+      {
+        "title": "Regular expressions",
+        "meaning": "Patterns describe structures in text. fullmatch() checks the entire string.",
+        "example": "import re\nprint(bool(re.fullmatch(r'[0-9]{3}', '123')))"
+      },
+      {
+        "title": "Exception handling",
+        "meaning": "try/except handles expected exceptions such as a failed integer conversion.",
+        "example": "try:\n    n = int('hello')\nexcept ValueError:\n    print('Enter a number')"
+      },
+      {
+        "title": "Debugger",
+        "meaning": "A debugger pauses execution so you can inspect variables and step through statements.",
+        "example": "For a running total, inspect total before and after total += number."
+      },
+      {
+        "title": "Code verification",
+        "meaning": "Compare expected and actual results using normal, boundary and unusual test cases.",
+        "example": "def square(n):\n    return n * n\n\nassert square(0) == 0\nassert square(-3) == 9\nassert square(4) == 16"
+      },
+      {
+        "title": "Report card generator",
+        "meaning": "Combine validation, calculations, grading and display through separate functions.",
+        "example": "def average(marks):\n    return sum(marks) / len(marks)\n\nprint(average([80, 90, 70]))\n# 80.0"
+      }
+    ],
+    "goldenPoints": [
+      "Define functions using def and call them with parentheses.",
+      "A function definition alone does not run its body.",
+      "Parameters are names; arguments are supplied values.",
+      "Default arguments apply when a value is omitted.",
+      "return sends a result to the caller.",
+      "A function without an explicit returned value returns None.",
+      "Local variables belong to their function scope.",
+      "Use global when module-level reassignment is intended.",
+      "Pure functions produce consistent results for the same inputs without observable side effects.",
+      "Follow the output of each function into the next function.",
+      "Import modules to reuse existing definitions.",
+      "Use math for mathematical operations.",
+      "Use random for pseudorandom choices.",
+      "Use datetime for dates and times.",
+      "Use os for operating-system utilities.",
+      "Use sys for runtime information and command-line arguments.",
+      "Use re.fullmatch() to match an entire string.",
+      "Catch expected exceptions using try/except.",
+      "A breakpoint pauses execution for inspection.",
+      "Step Into enters a function call.",
+      "A program that runs can still produce incorrect results.",
+      "Test exact boundary values as well as ordinary inputs.",
+      "Validate marks before calculating a report card.",
+      "Keep calculations separate from displaying results.",
+      "Test the entire program after testing its individual functions."
+    ],
+    "moduleId": 15,
+    "title": "Modular Functions and AI-Assisted Verification"
+  },
+  {
+    "coreIdea": "Module 1 introduces system design through web applications. Understand the problem and users, write requirements, divide responsibilities among components, trace HTTP communication, represent capabilities with use case diagrams and analyse a complete application using evidence.",
+    "concepts": [
+      {
+        "title": "System design",
+        "meaning": "Planning how a system meets user needs through its structure, behaviour and communication.",
+        "example": "ClassCache design → Student goals → Components → Data flow"
+      },
+      {
+        "title": "SDLC",
+        "meaning": "The software development life cycle includes requirements, design, development, testing, deployment and maintenance. Activities can repeat.",
+        "example": "Understand notes feature → Design → Build → Test → Release → Improve"
+      },
+      {
+        "title": "System Design Document",
+        "meaning": "A written record of system decisions, requirements, components and reasons.",
+        "example": "Document why ClassCache stores lessons in a database."
+      },
+      {
+        "title": "Web application",
+        "meaning": "An interactive application delivered through a browser.",
+        "example": "A student searches and opens a lesson."
+      },
+      {
+        "title": "Browser and client",
+        "meaning": "The browser runs on the user's device and acts as a client when requesting resources.",
+        "example": "Browser → GET /api/subjects"
+      },
+      {
+        "title": "Frontend",
+        "meaning": "The interface that presents information and collects interaction.",
+        "example": "Subject cards, search box and lesson page"
+      },
+      {
+        "title": "Backend",
+        "meaning": "The server-side part that handles requests, application rules and data operations.",
+        "example": "Receive lesson ID → Retrieve matching lesson → Return data"
+      },
+      {
+        "title": "Database",
+        "meaning": "An organized store of persistent records.",
+        "example": "Subjects, modules and lessons tables"
+      },
+      {
+        "title": "Separation of concerns",
+        "meaning": "Organizing different responsibilities into clear parts.",
+        "example": "Frontend displays the total; backend calculates it; database stores the order."
+      },
+      {
+        "title": "Monolithic architecture",
+        "meaning": "An application whose features are packaged as one deployable unit, potentially with internal modules.",
+        "example": "One backend containing subject, lesson and revision modules"
+      },
+      {
+        "title": "HTTP",
+        "meaning": "A protocol defining conventions for requests and responses between web clients and servers.",
+        "example": "GET /api/lessons/1 → 200 OK"
+      },
+      {
+        "title": "HTTP methods",
+        "meaning": "Methods describe requested operations. GET retrieves, POST submits, PUT commonly replaces and DELETE requests removal.",
+        "example": "GET /api/lessons/1"
+      },
+      {
+        "title": "HTTP status codes",
+        "meaning": "Codes indicate response outcomes.",
+        "example": "200 success; 201 created; 404 not found; 500 server error"
+      },
+      {
+        "title": "User",
+        "meaning": "A person who directly uses the system.",
+        "example": "A student reading notes"
+      },
+      {
+        "title": "Stakeholder",
+        "meaning": "Someone affected by or interested in the system.",
+        "example": "A college department interested in student learning"
+      },
+      {
+        "title": "Actor",
+        "meaning": "A role that interacts with the system.",
+        "example": "Student, Contributor or Administrator"
+      },
+      {
+        "title": "Functional requirement",
+        "meaning": "A capability the system must provide.",
+        "example": "The system shall allow students to search lessons."
+      },
+      {
+        "title": "Quality requirement",
+        "meaning": "A requirement describing a quality or constraint such as performance or availability.",
+        "example": "Search results should appear within a specified time under stated conditions."
+      },
+      {
+        "title": "Use case diagram",
+        "meaning": "A diagram showing actors, capabilities and their associations within a named system.",
+        "example": "Student ─── (View Notes)"
+      },
+      {
+        "title": "System boundary",
+        "meaning": "A rectangle defining the system being described in a use case diagram.",
+        "example": "ClassCache boundary contains View Notes and Search Lessons."
+      },
+      {
+        "title": "Decomposition",
+        "meaning": "Breaking a broad problem into smaller questions or responsibilities.",
+        "example": "Place Order → Collect items, calculate total, save order, confirm"
+      },
+      {
+        "title": "Evidence and assumptions",
+        "meaning": "Evidence is confirmed information. An assumption is an idea that still needs checking.",
+        "example": "Observed: Order history appears. Inferred: Order records are stored."
+      },
+      {
+        "title": "Trade-off",
+        "meaning": "A decision involving benefits and costs.",
+        "example": "A cached copy may load faster but can become outdated."
+      },
+      {
+        "title": "Scope",
+        "meaning": "The boundary of what a design or analysis covers.",
+        "example": "Analyse food ordering and delivery while excluding advertising."
+      },
+      {
+        "title": "End-to-end journey",
+        "meaning": "The complete path of a user action through the relevant system components.",
+        "example": "Open lesson → Browser request → Backend → Database → Response → Notes displayed"
+      }
+    ],
+    "goldenPoints": [
+      "Start with the problem and the people affected.",
+      "Design connects user goals to system responsibilities.",
+      "The SDLC includes planning, building, checking and maintaining software.",
+      "An SDD records important decisions and their reasons.",
+      "A web application supports interactive tasks.",
+      "The browser commonly acts as the client.",
+      "Frontend presents information and collects input.",
+      "Backend applies application rules and coordinates operations.",
+      "A database stores persistent records.",
+      "Separate responsibilities so changes remain manageable.",
+      "A monolith can contain internal modules.",
+      "HTTP requests travel from client to server.",
+      "HTTP responses carry status information and may contain data.",
+      "GET commonly retrieves resources.",
+      "200 indicates success and 404 indicates a missing resource.",
+      "A user can also be a stakeholder.",
+      "An actor represents a role.",
+      "Functional requirements describe capabilities.",
+      "Quality requirements describe how well the system should operate.",
+      "Use case diagrams show who can do what.",
+      "Actors sit outside the system boundary.",
+      "Use cases sit inside the boundary.",
+      "Association lines do not establish event order.",
+      "Break broad features into smaller questions.",
+      "Label assumptions and distinguish them from evidence.",
+      "Consider unsuccessful outcomes.",
+      "Explain design trade-offs.",
+      "Define the scope of a complete analysis.",
+      "Connect goals, requirements, components and data flow."
+    ],
+    "moduleId": 16,
+    "title": "Foundations of Software Engineering and Web Applications"
+  },
+  {
+    "coreIdea": "Module 2 explains how software components exchange messages and data. Understand APIs, HTTP, REST, JSON, data flow, state and UML sequence diagrams, then connect them into a complete feature model.",
+    "concepts": [
+      {
+        "title": "Component communication",
+        "meaning": "Software parts exchange requests and results to complete user actions.",
+        "example": "Frontend → Backend → Database → Backend → Frontend"
+      },
+      {
+        "title": "API",
+        "meaning": "An agreed interface through which software components interact.",
+        "example": "Request module lessons and receive a lesson list."
+      },
+      {
+        "title": "Request",
+        "meaning": "A message asking another component to perform work or provide information.",
+        "example": "GET /api/lessons/12"
+      },
+      {
+        "title": "Response",
+        "meaning": "A message reporting the outcome of a request.",
+        "example": "200 OK with lesson data"
+      },
+      {
+        "title": "HTTP",
+        "meaning": "A protocol defining web request and response semantics.",
+        "example": "GET /api/subjects → 200 OK"
+      },
+      {
+        "title": "GET",
+        "meaning": "Retrieves a resource representation.",
+        "example": "GET /api/modules/2"
+      },
+      {
+        "title": "POST",
+        "meaning": "Submits data for processing, often to create a resource.",
+        "example": "POST /api/bookmarks"
+      },
+      {
+        "title": "PUT",
+        "meaning": "Creates or replaces the state of a resource at a known address.",
+        "example": "PUT /api/lessons/12"
+      },
+      {
+        "title": "PATCH",
+        "meaning": "Applies a partial modification to a resource.",
+        "example": "PATCH /api/lessons/12 with a new title"
+      },
+      {
+        "title": "DELETE",
+        "meaning": "Requests removal of a resource.",
+        "example": "DELETE /api/bookmarks/7"
+      },
+      {
+        "title": "HTTP headers",
+        "meaning": "Provide metadata about a message.",
+        "example": "Content-Type: application/json"
+      },
+      {
+        "title": "HTTP status codes",
+        "meaning": "Describe response outcomes.",
+        "example": "200 success; 201 created; 404 not found; 500 server error"
+      },
+      {
+        "title": "REST",
+        "meaning": "An architectural style for distributed systems, commonly used to guide resource-oriented HTTP APIs.",
+        "example": "GET /api/lessons/12"
+      },
+      {
+        "title": "Resource",
+        "meaning": "A thing identified by an API, such as a lesson or module.",
+        "example": "/api/subjects/4"
+      },
+      {
+        "title": "Path parameter",
+        "meaning": "A variable part of a path identifying a resource.",
+        "example": "/api/modules/2"
+      },
+      {
+        "title": "Query parameter",
+        "meaning": "A value commonly used to filter or refine a request.",
+        "example": "/api/lessons?module=2"
+      },
+      {
+        "title": "Idempotency",
+        "meaning": "Repeating an operation has the same intended effect on state as performing it once.",
+        "example": "Repeatedly deleting an already absent bookmark leaves it absent."
+      },
+      {
+        "title": "Payload",
+        "meaning": "Application content carried in a message.",
+        "example": "{\"title\":\"HTTP\",\"moduleId\":2}"
+      },
+      {
+        "title": "JSON",
+        "meaning": "A text format for representing structured data.",
+        "example": "{\"id\":12,\"title\":\"REST APIs\"}"
+      },
+      {
+        "title": "JSON object",
+        "meaning": "A collection of key-value pairs.",
+        "example": "{\"id\":1,\"title\":\"Notes\"}"
+      },
+      {
+        "title": "JSON array",
+        "meaning": "An ordered collection of values.",
+        "example": "[{\"id\":1},{\"id\":2}]"
+      },
+      {
+        "title": "Serialization",
+        "meaning": "Converts a program value into a transferable representation.",
+        "example": "JSON.stringify(lesson)"
+      },
+      {
+        "title": "Parsing",
+        "meaning": "Converts JSON text into usable program values.",
+        "example": "JSON.parse(text)"
+      },
+      {
+        "title": "Data flow",
+        "meaning": "The movement and transformation of information through components.",
+        "example": "Lesson ID → Retrieve record → Return notes → Display notes"
+      },
+      {
+        "title": "State",
+        "meaning": "Information held by a component at a particular moment.",
+        "example": "Current module = 2"
+      },
+      {
+        "title": "Persistent state",
+        "meaning": "Information stored to remain available across later interactions.",
+        "example": "A saved lesson bookmark"
+      },
+      {
+        "title": "Frontend state",
+        "meaning": "Information used by the current interface.",
+        "example": "The expanded module is Module 2."
+      },
+      {
+        "title": "Sequence diagram",
+        "meaning": "A diagram showing participants and their ordered messages.",
+        "example": "Frontend → Backend → Database → Backend → Frontend"
+      },
+      {
+        "title": "Lifeline",
+        "meaning": "The vertical line representing a participant's involvement in a sequence diagram.",
+        "example": "A vertical line beneath Backend"
+      },
+      {
+        "title": "Alternative flow",
+        "meaning": "A different path taken when a condition changes the normal interaction.",
+        "example": "Missing lesson → 404 response → Display not found"
+      },
+      {
+        "title": "End-to-end model",
+        "meaning": "A connected explanation of the goal, API, messages, data, state and interaction sequence.",
+        "example": "Open revision → Request → Retrieve → Respond → Display"
+      }
+    ],
+    "goldenPoints": [
+      "An API describes an agreed interface.",
+      "A request asks for work or information.",
+      "A response reports the outcome.",
+      "HTTP defines communication semantics.",
+      "GET commonly retrieves resources.",
+      "POST submits content for processing.",
+      "PUT commonly replaces a resource representation.",
+      "PATCH applies partial changes.",
+      "DELETE requests removal.",
+      "Headers describe message metadata.",
+      "2xx responses indicate successful outcomes.",
+      "3xx responses cover redirection and related handling.",
+      "4xx responses indicate request-related problems.",
+      "5xx responses indicate server-side failure outcomes.",
+      "REST provides architectural constraints.",
+      "Resource paths should be consistent.",
+      "Path parameters commonly identify resources.",
+      "Query parameters commonly refine collections.",
+      "Endpoint specifications describe inputs and outcomes.",
+      "Idempotency concerns the intended effect of repeated requests.",
+      "JSON objects contain key-value pairs.",
+      "JSON arrays contain ordered values.",
+      "JSON keys and strings use double quotes.",
+      "Parsing converts text into program values.",
+      "Serialization produces a transferable representation.",
+      "Data flow follows information between components.",
+      "A user selection does not guarantee a completed operation.",
+      "State can exist in frontend, backend and persistent storage.",
+      "Temporary state may disappear after a reload.",
+      "Persistent state can survive a restart.",
+      "Sequence diagrams show messages in time order.",
+      "Participants appear across the top of a sequence diagram.",
+      "Alternative flows explain different outcomes.",
+      "An end-to-end model connects API, HTTP, data, state and sequence.",
+      "Use confirmed evidence and label assumptions.",
+      "Check that the requirements, data and sequence agree."
+    ],
+    "moduleId": 17,
+    "title": "Software Communication and Data Flow"
+  },
+  {
+    "coreIdea": "Module 3 teaches a complete design journey. Understand the problem and users, plan the experience, write product requirements, apply design principles, create a high-level design, visualize architecture, organize components and detail one component through LLD.",
+    "concepts": [
+      {
+        "title": "Problem statement",
+        "meaning": "A description of the people affected, their difficulty and the desired outcome.",
+        "example": "Students need a reliable way to find mentors for learning sessions."
+      },
+      {
+        "title": "User",
+        "meaning": "A person who directly interacts with the product.",
+        "example": "A learner booking a session."
+      },
+      {
+        "title": "Stakeholder",
+        "meaning": "Someone affected by or interested in the system.",
+        "example": "A college department supporting Skill Swap."
+      },
+      {
+        "title": "Scope",
+        "meaning": "The boundary of the work included in a design.",
+        "example": "Include booking and search. Exclude video calling in version one."
+      },
+      {
+        "title": "Domain",
+        "meaning": "The real-world area, concepts and rules the software supports.",
+        "example": "Mentor availability and session scheduling rules."
+      },
+      {
+        "title": "UI",
+        "meaning": "The visible and interactive interface.",
+        "example": "Search fields, mentor cards and booking buttons."
+      },
+      {
+        "title": "UX",
+        "meaning": "The overall experience of accomplishing a goal.",
+        "example": "A learner finds and books a mentor without confusion."
+      },
+      {
+        "title": "User journey",
+        "meaning": "The steps a user follows toward a goal.",
+        "example": "Search → Compare → Choose → Book → Confirm"
+      },
+      {
+        "title": "Wireframe",
+        "meaning": "A rough layout of a screen.",
+        "example": "Boxes for a search field, mentor cards and a booking button."
+      },
+      {
+        "title": "PRD",
+        "meaning": "A Product Requirements Document records the problem, objective, users and functional requirements.",
+        "example": "Learners can filter mentors by skill."
+      },
+      {
+        "title": "Functional requirement",
+        "meaning": "A capability the system must provide.",
+        "example": "Students can open module revision notes."
+      },
+      {
+        "title": "Quality requirement",
+        "meaning": "A quality or constraint the system should meet.",
+        "example": "Search results appear within a specified response time under defined conditions."
+      },
+      {
+        "title": "Separation of concerns",
+        "meaning": "Organizing different responsibilities into clear parts.",
+        "example": "Display bookings in the frontend and manage booking rules in the backend."
+      },
+      {
+        "title": "Cohesion",
+        "meaning": "How closely related the responsibilities inside a component are.",
+        "example": "Scheduling groups related session operations."
+      },
+      {
+        "title": "Coupling",
+        "meaning": "The degree of dependency between components.",
+        "example": "Matching requests profile information through a clear interface."
+      },
+      {
+        "title": "Trade-off",
+        "meaning": "A decision with benefits and costs.",
+        "example": "Caching can speed up reads while introducing outdated copies."
+      },
+      {
+        "title": "HLD",
+        "meaning": "High-Level Design describes major system parts and their relationships.",
+        "example": "Frontend → Backend modules → Database"
+      },
+      {
+        "title": "Architecture diagram",
+        "meaning": "A visual overview of system structure and communication.",
+        "example": "Browser frontend → Backend server → Persistent storage"
+      },
+      {
+        "title": "Component",
+        "meaning": "A meaningful group of related responsibilities.",
+        "example": "Profile Management"
+      },
+      {
+        "title": "Provided interface",
+        "meaning": "An operation or capability offered by a component.",
+        "example": "Profiles provides Get Profile."
+      },
+      {
+        "title": "Required interface",
+        "meaning": "An operation a component needs from another part.",
+        "example": "Matching requires Get Profile."
+      },
+      {
+        "title": "Component diagram",
+        "meaning": "A diagram showing components and their relationships.",
+        "example": "Scheduling → Profiles"
+      },
+      {
+        "title": "LLD",
+        "meaning": "Low-Level Design specifies the internal operations, data and behaviour of a component.",
+        "example": "Describe how Scheduling creates a session."
+      },
+      {
+        "title": "Operation contract",
+        "meaning": "A description of an operation's inputs and expected outputs.",
+        "example": "Create Session receives learner, mentor and time; returns a booking result."
+      },
+      {
+        "title": "Alternative flow",
+        "meaning": "The behaviour when the normal path cannot complete.",
+        "example": "Unavailable slot → Booking rejected → Choose another time"
+      },
+      {
+        "title": "Design consistency",
+        "meaning": "Requirements, diagrams and detailed designs describe the same system behaviour.",
+        "example": "A booking requirement connects to Scheduling, stored session data and a confirmation result."
+      }
+    ],
+    "goldenPoints": [
+      "Understand the problem before choosing features.",
+      "Identify users and stakeholders.",
+      "State the desired outcome.",
+      "Define what is inside and outside scope.",
+      "Understand real-world domain rules.",
+      "UI includes visible controls and layout.",
+      "UX covers the full experience of completing a task.",
+      "A user journey describes steps toward a goal.",
+      "A wireframe is a rough screen layout.",
+      "PRD records what the product should achieve.",
+      "The beginner PRD has problem, objective, users and functional requirements.",
+      "Write requirements as clear capabilities.",
+      "Quality requirements describe how well the system should operate.",
+      "High cohesion groups related responsibilities.",
+      "Low coupling reduces unnecessary dependencies.",
+      "Design choices can involve trade-offs.",
+      "HLD describes major technical parts.",
+      "Architecture diagrams show system structure.",
+      "Label communication arrows clearly.",
+      "A backend can contain several components.",
+      "Component diagrams show responsibilities and relationships.",
+      "Provided interfaces offer capabilities.",
+      "Required interfaces describe needed capabilities.",
+      "LLD details one component's internal workings.",
+      "Specify inputs, outputs and stored data.",
+      "Document successful and alternative flows.",
+      "Check that every design artifact supports the requirements.",
+      "Keep assumptions visible and verify them."
+    ],
+    "moduleId": 18,
+    "title": "Software Design and Architecture"
+  },
+  {
+    "coreIdea": "Software quality depends on consistent service, clear failure behaviour, controlled communication, resilient components and systematic testing. A design review connects these ideas to requirements and records specific improvements.",
+    "concepts": [
+      {
+        "title": "Software reliability",
+        "meaning": "Consistent delivery of the required service under stated conditions over time.",
+        "example": "Students can retrieve the correct lesson under the agreed workload."
+      },
+      {
+        "title": "Availability",
+        "meaning": "Whether a service is ready to provide its function at a given time.",
+        "example": "The revision page is accessible when needed."
+      },
+      {
+        "title": "Failure mode",
+        "meaning": "The way a system can fail to meet an expectation.",
+        "example": "A page returns the wrong module's notes."
+      },
+      {
+        "title": "Error",
+        "meaning": "A problem detected during processing.",
+        "example": "A storage request takes too long."
+      },
+      {
+        "title": "Failure",
+        "meaning": "The system does not deliver its expected service.",
+        "example": "A requested save cannot be completed."
+      },
+      {
+        "title": "Transient problem",
+        "meaning": "A temporary condition that may clear later.",
+        "example": "A brief service interruption."
+      },
+      {
+        "title": "Terminal condition",
+        "meaning": "A condition that prevents the current operation from succeeding as requested.",
+        "example": "A required title is missing."
+      },
+      {
+        "title": "Retry",
+        "meaning": "Another attempt at an operation when appropriate.",
+        "example": "Repeat a lesson retrieval after a temporary delay."
+      },
+      {
+        "title": "Idempotency",
+        "meaning": "Repeating an operation has the same intended effect on state as performing it once.",
+        "example": "Setting a bookmark to Saved twice leaves it saved."
+      },
+      {
+        "title": "Acknowledgement",
+        "meaning": "A message indicating receipt or another defined processing stage.",
+        "example": "A service confirms it received a message."
+      },
+      {
+        "title": "At-least-once delivery",
+        "meaning": "A message can be delivered more than once.",
+        "example": "A receiver recognizes an already processed message."
+      },
+      {
+        "title": "Timeout",
+        "meaning": "A limit on how long the caller waits.",
+        "example": "Stop waiting after the configured interval and report an uncertain result."
+      },
+      {
+        "title": "Backoff",
+        "meaning": "Increasing the delay between retry attempts.",
+        "example": "Wait 1 second, then 2 seconds, then 4 seconds."
+      },
+      {
+        "title": "Jitter",
+        "meaning": "Variation added to waiting times to spread retries.",
+        "example": "Different clients retry at slightly different times."
+      },
+      {
+        "title": "Resilience",
+        "meaning": "The ability to continue useful service and recover from disruption.",
+        "example": "Lesson reading continues while recommendations are unavailable."
+      },
+      {
+        "title": "Cascading failure",
+        "meaning": "A failure that creates problems in dependent components.",
+        "example": "A slow optional service consumes shared capacity and delays core features."
+      },
+      {
+        "title": "Circuit breaker",
+        "meaning": "A mechanism that temporarily pauses calls to a failing dependency.",
+        "example": "Pause repeated calls, then allow a limited recovery check."
+      },
+      {
+        "title": "Bulkhead",
+        "meaning": "Separation of resource capacity between workloads.",
+        "example": "Optional suggestions use capacity separate from lesson retrieval."
+      },
+      {
+        "title": "Rate limiting",
+        "meaning": "Controlling how much work is accepted over a period.",
+        "example": "A service accepts a defined number of requests per minute."
+      },
+      {
+        "title": "Graceful degradation",
+        "meaning": "Maintaining essential features when optional functionality is unavailable.",
+        "example": "Show notes without suggested lessons."
+      },
+      {
+        "title": "Observability",
+        "meaning": "Understanding internal behaviour using system-produced information.",
+        "example": "Review response-time metrics, event logs and request traces."
+      },
+      {
+        "title": "Redundancy",
+        "meaning": "Additional capacity or copies that help maintain service.",
+        "example": "Another service instance handles work when one is unavailable."
+      },
+      {
+        "title": "Verification",
+        "meaning": "Checking conformance to specified requirements.",
+        "example": "Check that the module page displays the required fields."
+      },
+      {
+        "title": "Validation",
+        "meaning": "Checking that the product meets the intended user need.",
+        "example": "Observe whether students can find revision notes."
+      },
+      {
+        "title": "Boundary test",
+        "meaning": "A check near a limit of the allowed input range.",
+        "example": "For marks 0–100, test 0, 100, -1 and 101."
+      },
+      {
+        "title": "Unit test",
+        "meaning": "A test of a small piece of code.",
+        "example": "Check a function that formats a lesson title."
+      },
+      {
+        "title": "Integration test",
+        "meaning": "A test of components working together.",
+        "example": "Check that lesson retrieval returns the stored record."
+      },
+      {
+        "title": "End-to-end test",
+        "meaning": "A test of a complete user journey.",
+        "example": "Open a subject, select a module and read a lesson."
+      },
+      {
+        "title": "Root cause",
+        "meaning": "An underlying cause of a problem supported by evidence.",
+        "example": "Revision content was omitted from an import."
+      },
+      {
+        "title": "5 Whys",
+        "meaning": "A technique for exploring causes through successive why questions.",
+        "example": "Ask why a record is missing, then verify the reason."
+      },
+      {
+        "title": "Corrective action",
+        "meaning": "An action that addresses the current problem.",
+        "example": "Import the missing revision record."
+      },
+      {
+        "title": "Preventive action",
+        "meaning": "An action that reduces the chance of recurrence.",
+        "example": "Check expected revision records after importing."
+      },
+      {
+        "title": "Postmortem",
+        "meaning": "A review documenting a significant service problem and lessons learned.",
+        "example": "Record impact, timeline, causes and follow-up actions."
+      },
+      {
+        "title": "Design review",
+        "meaning": "A structured evaluation of a design against requirements.",
+        "example": "Check what the interface shows when a lesson request fails."
+      },
+      {
+        "title": "Quality attribute",
+        "meaning": "A property such as performance, usability or maintainability.",
+        "example": "Lesson response time under a defined workload."
+      }
+    ],
+    "goldenPoints": [
+      "Reliability depends on stated operating conditions.",
+      "A successful demo does not establish reliability under every workload.",
+      "Availability and reliability describe related properties.",
+      "Identify how each failure affects the user.",
+      "An error may be handled before it becomes a failure.",
+      "Temporary problems may clear later.",
+      "Invalid inputs need correction.",
+      "An unconfirmed operation may already have completed.",
+      "Preserve user work when a save is uncertain.",
+      "Idempotency keeps repeated operations from adding unintended effects.",
+      "A timeout limits waiting and does not prove failure.",
+      "Backoff increases the delay between attempts.",
+      "Jitter spreads retry timing.",
+      "Limit the number of retries.",
+      "At-least-once delivery can produce duplicate messages.",
+      "Resilience helps the system continue and recover.",
+      "Cascading failures can spread through dependencies.",
+      "Circuit breakers pause repeated failing calls.",
+      "Bulkheads separate resource capacity.",
+      "Rate limits control accepted work.",
+      "Graceful degradation keeps essential features available.",
+      "Observability uses metrics, logs and traces.",
+      "Redundancy adds capacity or copies.",
+      "Verification checks requirements.",
+      "Validation checks user needs.",
+      "Test normal, boundary and edge cases.",
+      "Unit, integration and end-to-end tests cover different levels.",
+      "Root cause analysis needs evidence.",
+      "The 5 Whys can reveal contributing conditions.",
+      "Corrective actions address current problems.",
+      "Preventive actions reduce recurrence.",
+      "Postmortems should record specific lessons and actions.",
+      "Design reviews should identify gaps before implementation.",
+      "Measurable quality targets make testing clearer.",
+      "Record recommendations and verify their completion."
+    ],
+    "moduleId": 19,
+    "title": "Software Quality and Reliability"
+  },
+  {
+    "coreIdea": "Module 5 combines requirements engineering, user behaviour, professional documentation, architecture, interactions, internal refinement, quality review and design rationale into a final System Design Document.",
+    "concepts": [
+      {
+        "title": "Requirements engineering",
+        "meaning": "Discovering, analysing, documenting and checking system needs.",
+        "example": "Identify how students need to find lesson notes."
+      },
+      {
+        "title": "Problem statement",
+        "meaning": "A clear description of the people affected, their difficulty and the desired outcome.",
+        "example": "Students need an organized way to revise missed lessons."
+      },
+      {
+        "title": "Vision",
+        "meaning": "The broad direction the product aims to achieve.",
+        "example": "Make revision material accessible to students."
+      },
+      {
+        "title": "Objective",
+        "meaning": "A specific outcome the product should support.",
+        "example": "Help students locate a selected lesson quickly."
+      },
+      {
+        "title": "Scope",
+        "meaning": "The boundary of included and excluded work.",
+        "example": "Include lesson notes; exclude live tutoring in V1."
+      },
+      {
+        "title": "Functional requirement",
+        "meaning": "A capability the system must provide.",
+        "example": "Students can open module revision notes."
+      },
+      {
+        "title": "Non-functional requirement",
+        "meaning": "A quality or constraint the system should meet.",
+        "example": "Lesson retrieval meets a defined response-time target."
+      },
+      {
+        "title": "Stakeholder",
+        "meaning": "A person or group affected by or interested in the system.",
+        "example": "A college department supporting a learning platform."
+      },
+      {
+        "title": "Actor",
+        "meaning": "A role interacting with the system.",
+        "example": "Student or Contributor."
+      },
+      {
+        "title": "User story",
+        "meaning": "A short description of a user's need and benefit.",
+        "example": "As a student, I want revision notes so that I can prepare for an exam."
+      },
+      {
+        "title": "Acceptance criteria",
+        "meaning": "Conditions used to check whether a feature meets expectations.",
+        "example": "Given a valid module, when selected, then its lessons appear."
+      },
+      {
+        "title": "User journey",
+        "meaning": "The steps a user follows toward a goal.",
+        "example": "Select subject → Open module → Read notes."
+      },
+      {
+        "title": "Alternative flow",
+        "meaning": "A different path when conditions change.",
+        "example": "Missing revision → Display unavailable message."
+      },
+      {
+        "title": "SDD",
+        "meaning": "A shared System Design Document describing requirements, structure, interactions and decisions.",
+        "example": "ClassCache's document records its frontend, backend and storage."
+      },
+      {
+        "title": "Traceability",
+        "meaning": "Connecting a requirement to supporting components, flows and checks.",
+        "example": "Open lesson → Retrieval component → Lesson record → Test."
+      },
+      {
+        "title": "Architecture",
+        "meaning": "The major system parts and how they fit together.",
+        "example": "Browser → Backend → Database."
+      },
+      {
+        "title": "Monolith",
+        "meaning": "An application deployed as one main unit, possibly containing many internal modules.",
+        "example": "One backend containing Booking and Matching."
+      },
+      {
+        "title": "Microservices",
+        "meaning": "Separately deployed services organized around capabilities.",
+        "example": "Booking and Matching run as independent services."
+      },
+      {
+        "title": "Multi-region deployment",
+        "meaning": "Deployment across multiple geographic regions.",
+        "example": "Application capacity in Region A and Region B."
+      },
+      {
+        "title": "Component",
+        "meaning": "A meaningful group of related responsibilities.",
+        "example": "Session Scheduling."
+      },
+      {
+        "title": "Message contract",
+        "meaning": "A description of exchanged data and expected results.",
+        "example": "Booking request contains seatId; response contains bookingId and status."
+      },
+      {
+        "title": "Sequence diagram",
+        "meaning": "A diagram showing participants and ordered messages.",
+        "example": "Frontend → Booking → Storage → Booking → Frontend."
+      },
+      {
+        "title": "State",
+        "meaning": "Information held at a particular moment.",
+        "example": "A booking is pending, confirmed or rejected."
+      },
+      {
+        "title": "Design refinement",
+        "meaning": "Making existing design decisions more precise.",
+        "example": "Define the result when a requested slot is unavailable."
+      },
+      {
+        "title": "Consistency review",
+        "meaning": "Checking that design artifacts agree with one another.",
+        "example": "Every sequence participant appears in the architecture."
+      },
+      {
+        "title": "Quality target",
+        "meaning": "A measurable expectation for a system property under defined conditions.",
+        "example": "95% of lesson requests complete within the agreed time."
+      },
+      {
+        "title": "Risk",
+        "meaning": "An uncertain event with potential consequences.",
+        "example": "A duplicate booking could confuse reservation records."
+      },
+      {
+        "title": "Design rationale",
+        "meaning": "The reasoning behind a design choice.",
+        "example": "Choose one backend because the initial team is small."
+      },
+      {
+        "title": "Trade-off",
+        "meaning": "A choice involving benefits and costs.",
+        "example": "A monolith simplifies deployment while limiting independent scaling."
+      },
+      {
+        "title": "Assumption",
+        "meaning": "An unconfirmed belief used in planning.",
+        "example": "The initial product will serve one class."
+      },
+      {
+        "title": "Constraint",
+        "meaning": "A limit the design must respect.",
+        "example": "The team has eight weeks."
+      },
+      {
+        "title": "Decision record",
+        "meaning": "A record of context, choice, alternatives and consequences.",
+        "example": "Record why SQLite was selected for the first version."
+      },
+      {
+        "title": "Executive summary",
+        "meaning": "A concise overview of the problem, proposal and important decisions.",
+        "example": "Summarize ClassCache's purpose and architecture in one short section."
+      },
+      {
+        "title": "Final design review",
+        "meaning": "A check that the document is complete, coherent and understandable.",
+        "example": "Confirm requirements, component names, data and flows agree."
+      }
+    ],
+    "goldenPoints": [
+      "Understand the problem before choosing technology.",
+      "Identify users and stakeholders.",
+      "State a vision and measurable objectives.",
+      "Define the scope of the first version.",
+      "Functional requirements describe capabilities.",
+      "Non-functional requirements describe qualities and constraints.",
+      "User stories connect roles, needs and benefits.",
+      "Acceptance criteria describe checkable outcomes.",
+      "Include normal and alternative flows.",
+      "Give requirements clear identifiers.",
+      "Trace requirements to components and checks.",
+      "An SDD communicates system decisions.",
+      "A monolith can contain well-organized modules.",
+      "Microservices introduce independent deployment and coordination.",
+      "Multi-region describes geographic deployment.",
+      "Choose architecture using project constraints.",
+      "Sequence diagrams show ordered messages.",
+      "Define the data exchanged between components.",
+      "Display confirmed outcomes accurately.",
+      "Refinement makes existing decisions clearer.",
+      "Check high-level and low-level consistency.",
+      "Use the same names for the same concepts.",
+      "Quality targets need measurable conditions.",
+      "Prioritize risks by likelihood and impact.",
+      "A design rationale explains why a choice fits.",
+      "Trade-offs include benefits and costs.",
+      "Label assumptions and constraints.",
+      "Record evidence that could change a decision.",
+      "Executive summaries preserve essential information.",
+      "Remove repetition without losing decisions.",
+      "Review the complete document before handover.",
+      "Record unresolved questions and next steps."
+    ],
+    "moduleId": 20,
+    "title": "End-to-End Software System Design"
+  },
+  {
+    "coreIdea": "Module 1 teaches the foundations of frontend development. Use HTML for meaningful structure, CSS for presentation and layout, JavaScript for behaviour and Git for version history. Build accessible pages with clear forms, tables and flexible layouts.",
+    "concepts": [
+      {
+        "title": "Frontend",
+        "meaning": "The interface users interact with in the browser.",
+        "example": "Subject cards, navigation and lesson pages."
+      },
+      {
+        "title": "HTML",
+        "meaning": "A markup language describing the structure and meaning of content.",
+        "example": "<h1>ClassCache</h1>"
+      },
+      {
+        "title": "CSS",
+        "meaning": "A stylesheet language controlling presentation.",
+        "example": "h1 { color: navy; }"
+      },
+      {
+        "title": "JavaScript",
+        "meaning": "A programming language commonly used to add browser behaviour.",
+        "example": "button.addEventListener('click', showNotes);"
+      },
+      {
+        "title": "Responsive design",
+        "meaning": "A layout approach that adapts to different available screen sizes.",
+        "example": "Four desktop cards become one card per row on a phone."
+      },
+      {
+        "title": "Git",
+        "meaning": "A version control system that records project changes.",
+        "example": "git status"
+      },
+      {
+        "title": "Repository",
+        "meaning": "A project and its Git history.",
+        "example": "A local ClassCache repository."
+      },
+      {
+        "title": "Commit",
+        "meaning": "A recorded snapshot of staged changes.",
+        "example": "git commit -m \"Add lesson page\""
+      },
+      {
+        "title": "Branch",
+        "meaning": "A reference supporting a separate line of development.",
+        "example": "git switch -c feature-notes"
+      },
+      {
+        "title": "Pull request",
+        "meaning": "A proposal to review and integrate branch changes.",
+        "example": "Feature branch → Review → Main"
+      },
+      {
+        "title": "HTML document",
+        "meaning": "A document with an HTML root, head and body.",
+        "example": "<!DOCTYPE html><html lang=\"en\"><head><title>Notes</title></head><body>Notes</body></html>"
+      },
+      {
+        "title": "Heading hierarchy",
+        "meaning": "Organizing headings by the structure of content.",
+        "example": "<h1>Subject</h1><h2>Module</h2><h3>Lesson</h3>"
+      },
+      {
+        "title": "Anchor",
+        "meaning": "An element linking to a destination.",
+        "example": "<a href=\"notes.html\">Read Notes</a>"
+      },
+      {
+        "title": "Image alt text",
+        "meaning": "An alternative description of relevant image information.",
+        "example": "<img src=\"chart.png\" alt=\"Monthly study hours chart\">"
+      },
+      {
+        "title": "Lists",
+        "meaning": "HTML elements organizing related items or steps.",
+        "example": "<ol><li>Read notes</li><li>Take quiz</li></ol>"
+      },
+      {
+        "title": "Semantic HTML",
+        "meaning": "Using elements that communicate content purpose.",
+        "example": "<main><article><h2>Lesson</h2></article></main>"
+      },
+      {
+        "title": "Button",
+        "meaning": "A native control representing an action.",
+        "example": "<button type=\"button\">Expand</button>"
+      },
+      {
+        "title": "Form",
+        "meaning": "A group of controls for collecting and submitting input.",
+        "example": "<form action=\"/search\" method=\"get\"><input name=\"q\" aria-label=\"Search\"><button>Search</button></form>"
+      },
+      {
+        "title": "Label",
+        "meaning": "A description associated with a form control.",
+        "example": "<label for=\"name\">Name</label><input id=\"name\" name=\"name\">"
+      },
+      {
+        "title": "Table",
+        "meaning": "A structure for data arranged in rows and columns.",
+        "example": "<table><tr><th>Subject</th></tr><tr><td>HTML</td></tr></table>"
+      },
+      {
+        "title": "CSS selector",
+        "meaning": "A pattern selecting elements for styling.",
+        "example": ".lesson-card"
+      },
+      {
+        "title": "CSS declaration",
+        "meaning": "A property and value assigning a style.",
+        "example": "color: navy;"
+      },
+      {
+        "title": "Inheritance",
+        "meaning": "Certain CSS properties obtain values from the parent by default.",
+        "example": "A body font-family normally applies to its paragraphs."
+      },
+      {
+        "title": "Box model",
+        "meaning": "The content, padding, border and margin layers of a CSS box.",
+        "example": "Content → Padding → Border → Margin"
+      },
+      {
+        "title": "Border-box",
+        "meaning": "A sizing mode that includes padding and border in declared dimensions.",
+        "example": "box-sizing: border-box;"
+      },
+      {
+        "title": "CSS custom properties",
+        "meaning": "Reusable values defined with names starting with two hyphens.",
+        "example": ":root { --primary: navy; }"
+      },
+      {
+        "title": "Typography",
+        "meaning": "The arrangement and styling of text.",
+        "example": "font-size: 1rem; line-height: 1.6;"
+      },
+      {
+        "title": "Rem",
+        "meaning": "A unit relative to the root font size.",
+        "example": "At a 16px root size, 2rem equals 32px."
+      },
+      {
+        "title": "Specificity",
+        "meaning": "A selector comparison used within the cascade.",
+        "example": "A class selector has greater specificity than a type selector."
+      },
+      {
+        "title": "Combinator",
+        "meaning": "A selector relationship between elements.",
+        "example": ".card > p"
+      },
+      {
+        "title": "Display",
+        "meaning": "A property controlling how an element participates in layout.",
+        "example": "display: block;"
+      },
+      {
+        "title": "Position",
+        "meaning": "A property controlling an element's positioning scheme.",
+        "example": "position: sticky; top: 0;"
+      },
+      {
+        "title": "Z-index",
+        "meaning": "A property affecting stacking order in relevant stacking contexts.",
+        "example": "z-index: 10;"
+      },
+      {
+        "title": "Flexbox",
+        "meaning": "A one-dimensional layout system for arranging items.",
+        "example": "display: flex;"
+      },
+      {
+        "title": "Main axis",
+        "meaning": "The direction established by flex-direction.",
+        "example": "Row normally uses a horizontal main axis."
+      },
+      {
+        "title": "Justify-content",
+        "meaning": "Distributes flex items along the main axis.",
+        "example": "justify-content: space-between;"
+      },
+      {
+        "title": "Align-items",
+        "meaning": "Aligns flex items along the cross axis.",
+        "example": "align-items: center;"
+      },
+      {
+        "title": "Flex shorthand",
+        "meaning": "Combines growth, shrinking and initial basis.",
+        "example": "flex: 1 1 240px;"
+      },
+      {
+        "title": "Flex-wrap",
+        "meaning": "Allows flex items to move to additional lines.",
+        "example": "flex-wrap: wrap;"
+      }
+    ],
+    "goldenPoints": [
+      "HTML defines structure.",
+      "CSS controls presentation.",
+      "JavaScript adds behaviour.",
+      "Test layouts at different screen widths.",
+      "Git tracks changes locally.",
+      "GitHub supports hosted collaboration.",
+      "Stage changes before committing them.",
+      "Use branches for separate development.",
+      "Pull requests support review.",
+      "HTML documents have a head and body.",
+      "Use heading levels according to content structure.",
+      "Links use href.",
+      "Images use src and appropriate alt text.",
+      "Relative paths depend on the current file location.",
+      "Use ordered lists for sequences.",
+      "Semantic elements communicate purpose.",
+      "Use buttons for actions and links for navigation.",
+      "Associate form labels with their controls.",
+      "Form names identify submitted fields.",
+      "Use appropriate input types.",
+      "Tables represent tabular data.",
+      "Use captions and header cells for accessible tables.",
+      "CSS rules contain selectors and declarations.",
+      "Classes can be reused.",
+      "External stylesheets support consistent styling.",
+      "The cascade resolves competing declarations.",
+      "Padding is inside the border.",
+      "Margin is outside the border.",
+      "Border-box includes padding and border in sizing.",
+      "Use a consistent palette and type scale.",
+      "Rem is relative to the root font size.",
+      "Specificity is compared after higher-priority cascade factors.",
+      "A child combinator selects direct children.",
+      "Absolute positioning uses a containing block.",
+      "Sticky positioning responds to its scrolling context.",
+      "Flexbox arranges direct child items.",
+      "Justify-content controls main-axis distribution.",
+      "Align-items controls cross-axis alignment.",
+      "Flex-wrap permits multiple lines.",
+      "Flex-grow, flex-shrink and flex-basis control flexible sizing."
+    ],
+    "moduleId": 21,
+    "title": "Web Development Foundations"
+  },
+  {
+    "coreIdea": "Module 2 connects responsive CSS layouts with JavaScript programming and browser interaction. Grid and media queries control layout. JavaScript variables, functions, arrays and objects handle data. DOM methods and events connect that logic to the page.",
+    "concepts": [
+      {
+        "title": "CSS Grid",
+        "meaning": "A two-dimensional layout system for rows and columns.",
+        "example": "display: grid; grid-template-columns: repeat(3, 1fr);"
+      },
+      {
+        "title": "Responsive Grid",
+        "meaning": "A layout that changes its track count or size with available space.",
+        "example": "grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));"
+      },
+      {
+        "title": "Media query",
+        "meaning": "A condition that controls when CSS rules apply.",
+        "example": "@media (min-width: 768px) { .cards { display: grid; } }"
+      },
+      {
+        "title": "JavaScript variables",
+        "meaning": "Named bindings that hold values. Use const for bindings that will not be reassigned and let for reassignment.",
+        "example": "const name = \"Asha\"; let score = 10; score = 20;"
+      },
+      {
+        "title": "Strict equality",
+        "meaning": "Compares values without converting their types.",
+        "example": "5 === \"5\" // false"
+      },
+      {
+        "title": "Conditionals",
+        "meaning": "Choose a code path based on conditions.",
+        "example": "if (score >= 60) { console.log(\"Pass\"); }"
+      },
+      {
+        "title": "Loops",
+        "meaning": "Repeat instructions or visit collection values.",
+        "example": "for (const name of names) { console.log(name); }"
+      },
+      {
+        "title": "Functions",
+        "meaning": "Reusable blocks of logic that can accept arguments and return results.",
+        "example": "function add(a, b) { return a + b; }"
+      },
+      {
+        "title": "Array methods",
+        "meaning": "map transforms, filter selects and reduce accumulates values.",
+        "example": "[1, 2, 3].map(n => n * 2)"
+      },
+      {
+        "title": "Objects",
+        "meaning": "Collections of named properties and methods.",
+        "example": "const student = { name: \"Asha\", marks: 82 };"
+      },
+      {
+        "title": "Modern JavaScript",
+        "meaning": "Features such as template literals, destructuring, spread and default parameters simplify common tasks.",
+        "example": "const { name } = student; console.log(`Hello ${name}`);"
+      },
+      {
+        "title": "DOM selection",
+        "meaning": "Find document elements so JavaScript can read or update them.",
+        "example": "document.querySelector(\"#title\").textContent = \"Welcome\";"
+      },
+      {
+        "title": "DOM creation",
+        "meaning": "Create elements and append them to a parent.",
+        "example": "const p = document.createElement(\"p\"); p.textContent = \"Hello\"; document.body.append(p);"
+      },
+      {
+        "title": "Events",
+        "meaning": "Browser signals handled through registered callbacks.",
+        "example": "button.addEventListener(\"click\", () => console.log(\"Clicked\"));"
+      }
+    ],
+    "goldenPoints": [
+      "Grid controls rows and columns together.",
+      "Flexbox is useful for one main layout axis.",
+      "Use minmax and auto-fit for flexible card layouts.",
+      "Include the viewport meta tag for mobile layout.",
+      "min-width matches at and above a breakpoint.",
+      "Use const by default when reassignment is unnecessary.",
+      "Check data types before arithmetic or comparison.",
+      "Use === when strict equality is intended.",
+      "A while loop needs a path to termination.",
+      "return provides a function result to its caller.",
+      "map returns transformed values.",
+      "filter returns matching items.",
+      "reduce combines items into an accumulated value.",
+      "Object spread creates a shallow copy.",
+      "querySelector can return null.",
+      "Create and append DOM elements to display dynamic content.",
+      "Use addEventListener to respond to browser events.",
+      "Test page behavior on both small and large screens."
+    ],
+    "moduleId": 22,
+    "title": "Interactive Web Development"
+  },
+  {
+    "coreIdea": "Module 3 connects asynchronous JavaScript, fetching JSON, building and publishing PixelPulse, array transformations and TypeScript. Students should understand how to load data, display useful interface states and describe reusable types for application data.",
+    "concepts": [
+      {
+        "title": "Asynchronous execution",
+        "meaning": "An operation can finish later while other work continues.",
+        "example": "setTimeout(() => console.log('Later'), 1000);"
+      },
+      {
+        "title": "Promise",
+        "meaning": "Represents an eventual result with pending, fulfilled and rejected states.",
+        "example": "Promise.resolve(5).then(n => console.log(n));"
+      },
+      {
+        "title": "async/await",
+        "meaning": "An async function returns a Promise. await waits inside that function.",
+        "example": "async function get() { return await Promise.resolve(42); }"
+      },
+      {
+        "title": "Fetch API",
+        "meaning": "Requests a resource and resolves to a Response.",
+        "example": "const response = await fetch('./data.json');"
+      },
+      {
+        "title": "JSON",
+        "meaning": "A text format for structured data exchange.",
+        "example": "const data = JSON.parse('{\"name\":\"Asha\"}');"
+      },
+      {
+        "title": "HTTP response handling",
+        "meaning": "Check response.ok and handle failures when loading data.",
+        "example": "if (!response.ok) throw new Error('Request failed');"
+      },
+      {
+        "title": "Interface states",
+        "meaning": "Loading, success, empty and error states communicate what is happening.",
+        "example": "status.textContent = 'Loading…';"
+      },
+      {
+        "title": "map",
+        "meaning": "Transforms each element into a new value.",
+        "example": "[1, 2, 3].map(n => n * 2)"
+      },
+      {
+        "title": "filter",
+        "meaning": "Keeps elements matching a condition.",
+        "example": "[45, 80, 65].filter(n => n >= 60)"
+      },
+      {
+        "title": "reduce",
+        "meaning": "Combines elements into an accumulated result.",
+        "example": "[10, 20, 30].reduce((sum, n) => sum + n, 0)"
+      },
+      {
+        "title": "TypeScript",
+        "meaning": "Adds static type checking to JavaScript.",
+        "example": "const score: number = 85;"
+      },
+      {
+        "title": "Inference",
+        "meaning": "TypeScript determines a type from available values and context.",
+        "example": "let count = 3;"
+      },
+      {
+        "title": "Typed functions",
+        "meaning": "Describe input and output types.",
+        "example": "function add(a: number, b: number): number { return a + b; }"
+      },
+      {
+        "title": "Type aliases",
+        "meaning": "Give reusable names to types.",
+        "example": "type Student = { name: string; marks: number };"
+      },
+      {
+        "title": "Interfaces",
+        "meaning": "Describe object shapes and support extension.",
+        "example": "interface Task { title: string; done: boolean; }"
+      },
+      {
+        "title": "Union and literal types",
+        "meaning": "Allow several types or a limited set of specific values.",
+        "example": "type Status = 'todo' | 'doing' | 'done';"
+      },
+      {
+        "title": "Narrowing",
+        "meaning": "Uses checks to identify a more specific type.",
+        "example": "if (typeof value === 'string') console.log(value.length);"
+      },
+      {
+        "title": "Generics",
+        "meaning": "Preserve type relationships in reusable functions and types.",
+        "example": "function identity<T>(value: T): T { return value; }"
+      }
+    ],
+    "goldenPoints": [
+      "A Promise can be pending, fulfilled or rejected.",
+      "An async function always returns a Promise.",
+      "await pauses the current async function.",
+      "fetch normally resolves even for HTTP 404 or 500.",
+      "Check response.ok before using an expected successful response.",
+      "response.json() reads and parses JSON asynchronously.",
+      "JSON.stringify converts supported values into JSON text.",
+      "Use finally to restore interface state after a request.",
+      "Show a helpful message when a search returns no results.",
+      "Test PixelPulse on narrow and wide screens.",
+      "map transforms items, filter selects items and reduce accumulates.",
+      "TypeScript types are checked before runtime and erased from emitted JavaScript.",
+      "Type inference can reduce unnecessary annotations.",
+      "Optional properties may be undefined.",
+      "readonly restricts assignment through the typed reference.",
+      "Interfaces and type aliases can both describe object shapes.",
+      "Use unions and literals to describe allowed choices.",
+      "Narrow a union before using type-specific operations.",
+      "Generics preserve useful type information across reusable code."
+    ],
+    "moduleId": 23,
+    "title": "Modern JavaScript & TypeScript"
+  },
+  {
+    "coreIdea": "Module 4 moves from TypeScript models and compilation to React components and Next.js applications. Learn how to describe data, compile code, pass props, manage state, handle events, render lists, synchronize effects and create routes that load individual records.",
+    "concepts": [
+      {
+        "title": "TypeScript compiler",
+        "meaning": "Checks types and can generate JavaScript.",
+        "example": "npx tsc"
+      },
+      {
+        "title": "Compiler configuration",
+        "meaning": "tsconfig.json controls TypeScript project settings.",
+        "example": "{ \"compilerOptions\": { \"strict\": true, \"outDir\": \"dist\" } }"
+      },
+      {
+        "title": "Typed model",
+        "meaning": "Describes the expected shape of data.",
+        "example": "interface Task { id: number; title: string; done: boolean }"
+      },
+      {
+        "title": "Partial",
+        "meaning": "Makes properties optional.",
+        "example": "type Update = Partial<Task>;"
+      },
+      {
+        "title": "Pick",
+        "meaning": "Selects specified properties.",
+        "example": "type Preview = Pick<Task, 'title'>;"
+      },
+      {
+        "title": "Omit",
+        "meaning": "Excludes specified properties.",
+        "example": "type NewTask = Omit<Task, 'id'>;"
+      },
+      {
+        "title": "Record",
+        "meaning": "Describes a mapping from keys to values.",
+        "example": "type Counts = Record<'todo' | 'done', number>;"
+      },
+      {
+        "title": "Type guard",
+        "meaning": "Checks a value to narrow its type.",
+        "example": "if (typeof value === 'string') console.log(value.length);"
+      },
+      {
+        "title": "Enum",
+        "meaning": "Defines named constants.",
+        "example": "enum Status { Todo = 'todo', Done = 'done' }"
+      },
+      {
+        "title": "Tuple",
+        "meaning": "Describes array positions with specific types.",
+        "example": "const result: [string, number] = ['Asha', 85];"
+      },
+      {
+        "title": "Migration",
+        "meaning": "Gradually add types to an existing JavaScript project.",
+        "example": "function double(n: number): number { return n * 2; }"
+      },
+      {
+        "title": "Next.js",
+        "meaning": "A React framework with routing and application tooling.",
+        "example": "npx create-next-app@latest my-app"
+      },
+      {
+        "title": "Component",
+        "meaning": "A reusable piece of UI.",
+        "example": "function Heading() { return <h1>Hello</h1>; }"
+      },
+      {
+        "title": "JSX",
+        "meaning": "HTML-like syntax for describing React UI.",
+        "example": "<p className=\"note\">{message}</p>"
+      },
+      {
+        "title": "Props",
+        "meaning": "Values passed from a parent to a child.",
+        "example": "function Card({ title }: { title: string }) { return <h2>{title}</h2>; }"
+      },
+      {
+        "title": "State",
+        "meaning": "Component data that can change and trigger rendering.",
+        "example": "const [count, setCount] = useState(0);"
+      },
+      {
+        "title": "Events",
+        "meaning": "Callbacks that respond to actions.",
+        "example": "<button onClick={() => setCount(c => c + 1)}>Add</button>"
+      },
+      {
+        "title": "Controlled form",
+        "meaning": "An input whose value is managed by state.",
+        "example": "<input value={name} onChange={e => setName(e.target.value)} />"
+      },
+      {
+        "title": "Conditional rendering",
+        "meaning": "Show UI depending on a condition.",
+        "example": "{loading ? <p>Loading...</p> : <p>Ready</p>}"
+      },
+      {
+        "title": "Lists",
+        "meaning": "Transform data into repeated JSX elements with stable keys.",
+        "example": "{tasks.map(t => <li key={t.id}>{t.title}</li>)}"
+      },
+      {
+        "title": "useEffect",
+        "meaning": "Synchronizes a component with external systems.",
+        "example": "useEffect(() => { document.title = title; }, [title]);"
+      },
+      {
+        "title": "Routing",
+        "meaning": "Maps route folders and page files to URLs.",
+        "example": "app/about/page.tsx → /about"
+      },
+      {
+        "title": "Link",
+        "meaning": "Provides navigation between Next.js routes.",
+        "example": "<Link href=\"/subjects\">Subjects</Link>"
+      },
+      {
+        "title": "Dynamic routes",
+        "meaning": "Use URL parameters to display different records with one page template.",
+        "example": "app/lessons/[id]/page.tsx → /lessons/12"
+      }
+    ],
+    "goldenPoints": [
+      "TypeScript types are checked during development and erased from emitted JavaScript.",
+      "tsconfig.json controls compiler settings.",
+      "Partial makes fields optional.",
+      "Pick keeps selected fields.",
+      "Omit removes selected fields.",
+      "Record describes a key-value mapping.",
+      "Type guards narrow uncertain values.",
+      "Tuples describe the types at particular positions.",
+      "Enums provide named constants.",
+      "Migrate JavaScript gradually and check behavior after changes.",
+      "React components return JSX.",
+      "Use className in JSX.",
+      "Props are supplied by parents.",
+      "State updates trigger rendering.",
+      "Use functional state updates when the next value depends on the previous value.",
+      "Controlled inputs use state and onChange.",
+      "List items need stable keys.",
+      "Effects synchronize with external systems.",
+      "Clean up timers and subscriptions.",
+      "Next.js App Router uses folders and page.tsx files.",
+      "Use Link for ordinary internal navigation.",
+      "Dynamic routes use square brackets.",
+      "Check loading and missing-record states when fetching data."
+    ],
+    "moduleId": 24,
+    "title": "Next.js Fundamentals"
+  },
+  {
+    "coreIdea": "Module 5 teaches how to build, measure and improve production-ready Next.js applications. NextBites connects recipe data with routes and deployment. ShipYard brings together typed catalog data, image optimization, rendering choices, caching, lazy loading and performance measurement.",
+    "concepts": [
+      {
+        "title": "App Router",
+        "meaning": "Next.js maps folders and page files to routes.",
+        "example": "app/recipes/[id]/page.tsx"
+      },
+      {
+        "title": "Dynamic routes",
+        "meaning": "One page template handles different URL values.",
+        "example": "/recipes/1 and /recipes/2"
+      },
+      {
+        "title": "Production build",
+        "meaning": "Prepares application output for deployment.",
+        "example": "npm run build"
+      },
+      {
+        "title": "Accessibility",
+        "meaning": "Makes content and controls usable by people with different access needs.",
+        "example": "<label htmlFor=\"name\">Name</label>"
+      },
+      {
+        "title": "Lighthouse",
+        "meaning": "Provides automated page quality measurements and suggestions.",
+        "example": "Audit → inspect report → improve → repeat"
+      },
+      {
+        "title": "LCP",
+        "meaning": "Measures when the largest visible content element renders.",
+        "example": "Optimize a large hero image."
+      },
+      {
+        "title": "CLS",
+        "meaning": "Measures unexpected visual layout shifts.",
+        "example": "Reserve image dimensions."
+      },
+      {
+        "title": "next/image",
+        "meaning": "Provides image rendering and optimization features.",
+        "example": "<Image src=\"/item.jpg\" alt=\"Notebook\" width={600} height={400} />"
+      },
+      {
+        "title": "next/font",
+        "meaning": "Manages supported font loading and self-hosting.",
+        "example": "const inter = Inter({ subsets: ['latin'] });"
+      },
+      {
+        "title": "Server components",
+        "meaning": "Render server-side component output and can load data.",
+        "example": "const products = await getProducts();"
+      },
+      {
+        "title": "Client components",
+        "meaning": "Support interaction and state.",
+        "example": "'use client';"
+      },
+      {
+        "title": "Static rendering",
+        "meaning": "Prepares reusable page output.",
+        "example": "A public About page."
+      },
+      {
+        "title": "Dynamic rendering",
+        "meaning": "Can generate output using request-specific information.",
+        "example": "A personalized dashboard."
+      },
+      {
+        "title": "Caching",
+        "meaning": "Reuses eligible stored results.",
+        "example": "fetch(url, { cache: 'force-cache' })"
+      },
+      {
+        "title": "Revalidation",
+        "meaning": "Refreshes or invalidates cached information.",
+        "example": "fetch(url, { next: { revalidate: 60 } })"
+      },
+      {
+        "title": "Code splitting",
+        "meaning": "Separates code into loadable chunks.",
+        "example": "const module = await import('./chart');"
+      },
+      {
+        "title": "Lazy loading",
+        "meaning": "Delays loading optional features until needed.",
+        "example": "const Chart = dynamic(() => import('./Chart'));"
+      },
+      {
+        "title": "Metadata",
+        "meaning": "Describes a page for browsers and discovery systems.",
+        "example": "export const metadata = { title: 'ShipYard' };"
+      },
+      {
+        "title": "Dynamic metadata",
+        "meaning": "Generates page-specific metadata from route data.",
+        "example": "export async function generateMetadata() { return { title: 'Product' }; }"
+      },
+      {
+        "title": "Deployment",
+        "meaning": "Publishes a project to a compatible hosting environment.",
+        "example": "Build → deploy → open live URL → verify"
+      }
+    ],
+    "goldenPoints": [
+      "Use page.tsx for App Router pages.",
+      "Use [id] for dynamic route segments.",
+      "Check missing records and empty search results.",
+      "Test both development and production behavior.",
+      "Accessible controls need clear labels and keyboard operation.",
+      "Lighthouse results can vary across runs.",
+      "LCP describes loading of the largest visible content.",
+      "CLS describes visual layout instability.",
+      "Reserve image space and provide suitable sizes.",
+      "Use meaningful image descriptions.",
+      "Limit unnecessary font files and weights.",
+      "Server components are the App Router default.",
+      "Client components support useState and event handlers.",
+      "A static page can still include interactive controls.",
+      "Cache policies depend on freshness requirements.",
+      "Revalidation keeps reusable data from remaining stale indefinitely.",
+      "Check your Next.js version for caching defaults.",
+      "Dynamic imports can load optional code later.",
+      "Use descriptive titles and metadata for each page.",
+      "Verify the actual deployed URL and direct routes."
+    ],
+    "moduleId": 25,
+    "title": "Production-Ready Next.js"
+  },
+  {
+    "coreIdea": "Module 1 introduces generative AI, the evolution from rules to learning, discriminative and generative tasks, training and inference, LLMs, prompting and multimodal generation. Students should be able to explain these concepts using everyday examples.",
+    "concepts": [
+      {
+        "title": "Artificial Intelligence",
+        "meaning": "A broad field concerned with systems performing intelligent tasks.",
+        "example": "A computer playing chess."
+      },
+      {
+        "title": "Machine Learning",
+        "meaning": "Learning useful patterns from data.",
+        "example": "Predicting house prices from examples."
+      },
+      {
+        "title": "Deep Learning",
+        "meaning": "Machine learning using multilayer neural networks.",
+        "example": "Recognizing patterns in photographs."
+      },
+      {
+        "title": "Generative AI",
+        "meaning": "Models that generate content based on learned patterns.",
+        "example": "Creating a new illustration."
+      },
+      {
+        "title": "Rule-based systems",
+        "meaning": "Systems that follow explicit rules written by people.",
+        "example": "If marks are at least 60, show Passed."
+      },
+      {
+        "title": "Discriminative models",
+        "meaning": "Models that distinguish categories or predict values from inputs.",
+        "example": "Classifying a review as positive."
+      },
+      {
+        "title": "Training",
+        "meaning": "The process of adjusting model parameters using data and a learning objective.",
+        "example": "Learning patterns from many labelled examples."
+      },
+      {
+        "title": "Inference",
+        "meaning": "Using a trained model to produce an output.",
+        "example": "A chatbot answering a question."
+      },
+      {
+        "title": "Loss",
+        "meaning": "A numerical measure of performance against a training objective.",
+        "example": "A larger prediction error may produce a higher loss."
+      },
+      {
+        "title": "LLM",
+        "meaning": "A large model trained to process and generate language.",
+        "example": "A model summarizing a lesson."
+      },
+      {
+        "title": "Token",
+        "meaning": "A unit of text processed by a language model.",
+        "example": "A token can be a word, a word part or punctuation."
+      },
+      {
+        "title": "Next-token prediction",
+        "meaning": "Estimating a continuation based on the preceding context.",
+        "example": "The sky is → blue"
+      },
+      {
+        "title": "Prompt",
+        "meaning": "Instructions or context supplied to a model.",
+        "example": "Explain inference using one everyday example."
+      },
+      {
+        "title": "Multimodality",
+        "meaning": "Working with multiple kinds of information such as text, images and audio.",
+        "example": "An image and a question produce a text explanation."
+      },
+      {
+        "title": "Text-to-image",
+        "meaning": "Generating an image from a written description.",
+        "example": "A watercolor drawing of a library."
+      },
+      {
+        "title": "Image prompting",
+        "meaning": "Describing the subject, setting, style and composition of a desired image.",
+        "example": "A centered bicycle in a village at sunset, pencil illustration."
+      },
+      {
+        "title": "Hallucination",
+        "meaning": "An incorrect or unsupported model-generated claim.",
+        "example": "A chatbot invents a book citation."
+      }
+    ],
+    "goldenPoints": [
+      "AI is the broad field.",
+      "Machine learning learns patterns from data.",
+      "Deep learning uses multilayer neural networks.",
+      "Generative models produce content.",
+      "Discriminative classifiers predict labels.",
+      "Training updates model parameters.",
+      "Inference uses trained parameters.",
+      "An ordinary chat response does not automatically retrain the model.",
+      "Tokens can be words or parts of words.",
+      "Context influences language generation.",
+      "Clear prompts specify the task and desired format.",
+      "Follow-up questions can improve explanations.",
+      "Fluent answers can still contain factual errors.",
+      "Multimodal systems support multiple forms of information.",
+      "Text-to-image systems generate pictures from descriptions.",
+      "Image prompts can specify subject, setting, style and lighting.",
+      "Verify important claims and inspect generated images.",
+      "Use generated content responsibly."
+    ],
+    "moduleId": 26,
+    "title": "Introduction to Generative AI"
+  },
+  {
+    "coreIdea": "Module 2 explains how text, images and audio become numerical inputs. Tokens, patches and samples provide numerical units. Embeddings represent learned information, similarity compares vectors, and sampling selects next tokens during generation.",
+    "concepts": [
+      {
+        "title": "Data representation",
+        "meaning": "Encoding information in a numerical form a model can process.",
+        "example": "Text → token IDs"
+      },
+      {
+        "title": "Token",
+        "meaning": "A unit of text processed by a tokenizer.",
+        "example": "Hello | , | world | !"
+      },
+      {
+        "title": "Subword",
+        "meaning": "A reusable piece of a word.",
+        "example": "play | ing"
+      },
+      {
+        "title": "Vocabulary",
+        "meaning": "The collection of token pieces a tokenizer can identify.",
+        "example": "cat → token ID 17 in an illustrative vocabulary"
+      },
+      {
+        "title": "Pixel",
+        "meaning": "A small image element with numerical color information.",
+        "example": "RGB red = (255, 0, 0)"
+      },
+      {
+        "title": "Image patch",
+        "meaning": "A block of neighboring pixels processed as a unit in some vision models.",
+        "example": "224 × 224 image with 16 × 16 patches → 196 patches"
+      },
+      {
+        "title": "Audio sample",
+        "meaning": "A measurement of a signal at a point in time.",
+        "example": "A sequence of amplitude values"
+      },
+      {
+        "title": "Sampling rate",
+        "meaning": "The number of audio samples per second per channel.",
+        "example": "16,000 Hz × 2 seconds = 32,000 samples per channel"
+      },
+      {
+        "title": "Spectrogram",
+        "meaning": "A representation of frequency content over time.",
+        "example": "Time on one axis, frequency on the other"
+      },
+      {
+        "title": "Vector",
+        "meaning": "An ordered list of numerical values.",
+        "example": "[0.2, 0.8, 0.4]"
+      },
+      {
+        "title": "Embedding",
+        "meaning": "A learned numerical vector representing an item.",
+        "example": "cat → [0.2, 0.8, 0.4] as an illustration"
+      },
+      {
+        "title": "Contextual representation",
+        "meaning": "A representation influenced by surrounding information.",
+        "example": "Bank in a financial sentence vs bank in a river sentence"
+      },
+      {
+        "title": "Semantic similarity",
+        "meaning": "Estimated closeness in meaning.",
+        "example": "Study efficiently and revise effectively"
+      },
+      {
+        "title": "Cosine similarity",
+        "meaning": "A mathematical comparison of nonzero vector directions.",
+        "example": "[1, 0] and [2, 0] have cosine similarity 1"
+      },
+      {
+        "title": "Semantic search",
+        "meaning": "Finding related items by comparing representations.",
+        "example": "Find revision notes for a query about exam preparation"
+      },
+      {
+        "title": "Next-token prediction",
+        "meaning": "Estimating possible continuations using the current context.",
+        "example": "The sky is → blue"
+      },
+      {
+        "title": "Greedy decoding",
+        "meaning": "Choosing the highest-scoring next token.",
+        "example": "Choose blue when it has the highest score"
+      },
+      {
+        "title": "Temperature",
+        "meaning": "A control that changes probability concentration.",
+        "example": "Lower temperature generally produces less variation"
+      },
+      {
+        "title": "Top-k",
+        "meaning": "Restricting sampling to the k highest-scoring candidates.",
+        "example": "k = 2 keeps the top two candidates"
+      },
+      {
+        "title": "Top-p",
+        "meaning": "Keeping candidates until their cumulative probability reaches p.",
+        "example": "0.60 + 0.25 = 0.85, enough for p = 0.80"
+      }
+    ],
+    "goldenPoints": [
+      "Models process numerical representations.",
+      "Tokenization splits text into model-specific units.",
+      "A token is not always a word.",
+      "Subwords help represent uncommon words.",
+      "Token IDs are labels and do not directly encode meaning.",
+      "Images contain numerical pixel values.",
+      "Image patches group neighboring pixels.",
+      "Patch count equals patches across multiplied by patches down when dimensions divide evenly.",
+      "Audio sampling rate is measured in samples per second.",
+      "Audio sample count equals rate multiplied by duration per channel.",
+      "Waveforms and spectrograms represent different aspects of sound.",
+      "Embeddings are learned numerical vectors.",
+      "Context can change a token's representation.",
+      "Cosine similarity compares vector directions.",
+      "Semantic search can retrieve related wording.",
+      "Language models generate sequences through next-token predictions.",
+      "Greedy decoding selects the highest-scoring token.",
+      "Temperature changes probability concentration.",
+      "Top-k limits the number of candidates.",
+      "Top-p limits candidates using cumulative probability.",
+      "Sampling can produce different outputs from the same prompt."
+    ],
+    "moduleId": 27,
+    "title": "Data Representation and Embeddings"
+  },
+  {
+    "coreIdea": "Module 3 explains why sequences are difficult and how transformers use attention, contextual representations and positional information to process language. Students should trace a transformer from tokens to output and compare autoregressive generation with diffusion-based image generation.",
+    "concepts": [
+      {
+        "title": "Sequence",
+        "meaning": "An ordered collection of tokens or other items.",
+        "example": "The dog chased the cat."
+      },
+      {
+        "title": "Long-range dependency",
+        "meaning": "A relationship between positions separated by other tokens.",
+        "example": "The subject 'student' relates to 'passed' across intervening words."
+      },
+      {
+        "title": "Recurrent model",
+        "meaning": "A model that passes a hidden state through sequential steps.",
+        "example": "Step 1 → Step 2 → Step 3"
+      },
+      {
+        "title": "Attention",
+        "meaning": "A weighted combination of values based on query-key comparisons.",
+        "example": "A token combines information from relevant permitted positions."
+      },
+      {
+        "title": "Query",
+        "meaning": "A learned projection used to score relationships with keys.",
+        "example": "A query at 'sleeps' is compared with keys from the sentence."
+      },
+      {
+        "title": "Key",
+        "meaning": "A learned projection compared with a query.",
+        "example": "The key for 'cat' participates in an attention score."
+      },
+      {
+        "title": "Value",
+        "meaning": "Information combined using attention weights.",
+        "example": "Weighted values [4, 0] and [0, 4] can produce [3, 1]."
+      },
+      {
+        "title": "Self-attention",
+        "meaning": "Attention in which queries, keys and values derive from the same sequence.",
+        "example": "Tokens in one sentence exchange permitted contextual information."
+      },
+      {
+        "title": "Cross-attention",
+        "meaning": "Attention using queries from one sequence and keys and values from another.",
+        "example": "Translation output attends to the source sentence."
+      },
+      {
+        "title": "Causal mask",
+        "meaning": "A restriction preventing attention to future positions.",
+        "example": "At token 3, positions 1, 2 and 3 are allowed."
+      },
+      {
+        "title": "Multi-head attention",
+        "meaning": "Several learned attention operations performed in parallel.",
+        "example": "Different heads can learn different relationships."
+      },
+      {
+        "title": "Contextual embedding",
+        "meaning": "A representation influenced by surrounding context.",
+        "example": "Financial bank and river bank can have different representations."
+      },
+      {
+        "title": "Positional encoding",
+        "meaning": "A way to provide position information.",
+        "example": "Token vector + position vector"
+      },
+      {
+        "title": "Relative position",
+        "meaning": "The position of one token relative to another.",
+        "example": "Token 5 is two positions after token 3."
+      },
+      {
+        "title": "Parallel processing",
+        "meaning": "Computing many sequence positions together where dependencies permit.",
+        "example": "Known training tokens processed in parallel."
+      },
+      {
+        "title": "Feed-forward network",
+        "meaning": "A learned transformation applied to token representations within a transformer block.",
+        "example": "Attention output passes through a feed-forward transformation."
+      },
+      {
+        "title": "Next-token prediction",
+        "meaning": "Estimating possible next tokens from the context.",
+        "example": "The sky is → blue"
+      },
+      {
+        "title": "Forward diffusion",
+        "meaning": "A process that adds noise to data.",
+        "example": "Clear image → noisy image"
+      },
+      {
+        "title": "Reverse diffusion",
+        "meaning": "A learned process that progressively removes noise.",
+        "example": "Noise → structured image"
+      },
+      {
+        "title": "Conditioning",
+        "meaning": "Providing information that guides generation.",
+        "example": "A prompt describing a watercolor landscape."
+      }
+    ],
+    "goldenPoints": [
+      "Language contains ordered sequences.",
+      "Word order can change meaning.",
+      "Long-range relationships connect distant positions.",
+      "Attention combines values using learned weights.",
+      "Queries are compared with keys to calculate attention scores.",
+      "Self-attention uses representations from the same sequence.",
+      "Cross-attention connects different sequences.",
+      "Causal masking prevents attention to future tokens.",
+      "Multiple attention heads can learn different patterns.",
+      "Contextual representations depend on the surrounding sequence.",
+      "Positional methods provide order information.",
+      "Transformers can process known training positions in parallel.",
+      "Autoregressive generation still proceeds token by token.",
+      "Full attention has quadratic pair-count growth with sequence length.",
+      "Transformer blocks also use feed-forward transformations.",
+      "A language decoder produces scores over its vocabulary.",
+      "Forward diffusion adds noise during training.",
+      "Reverse diffusion learns to remove noise.",
+      "Text prompts can condition diffusion generation.",
+      "Different noise samples can produce different images."
+    ],
+    "moduleId": 28,
+    "title": "Transformer Architectures and Attention"
+  },
+  {
+    "coreIdea": "Module 4 teaches how to communicate effectively with generative AI and evaluate its responses. Students should understand RCTO, structured outputs, zero-shot and few-shot prompting, iterative refinement, cross-modal tasks, hallucination, bias, context budgeting and responsible use.",
+    "concepts": [
+      {
+        "title": "Prompt",
+        "meaning": "Input containing instructions, questions or other context for a model.",
+        "example": "Explain Python lists to a beginner."
+      },
+      {
+        "title": "Role",
+        "meaning": "The perspective or style requested in a prompt.",
+        "example": "Act as a patient tutor."
+      },
+      {
+        "title": "Context",
+        "meaning": "Relevant background for the task.",
+        "example": "I know variables but have not learned loops."
+      },
+      {
+        "title": "Task",
+        "meaning": "The action the model should perform.",
+        "example": "Compare for and while loops."
+      },
+      {
+        "title": "Output",
+        "meaning": "The requested response format.",
+        "example": "Use a table and two examples."
+      },
+      {
+        "title": "RCTO",
+        "meaning": "A framework combining Role, Context, Task and Output.",
+        "example": "Tutor + beginner background + explain loops + short table"
+      },
+      {
+        "title": "Structured prompting",
+        "meaning": "Specifies how a response should be organized.",
+        "example": "Return JSON with title and minutes fields."
+      },
+      {
+        "title": "Zero-shot",
+        "meaning": "A task request without example demonstrations.",
+        "example": "Classify the review as positive or negative."
+      },
+      {
+        "title": "One-shot",
+        "meaning": "A prompt with one demonstration.",
+        "example": "Helpful → Positive, then classify a new review."
+      },
+      {
+        "title": "Few-shot",
+        "meaning": "A prompt with several demonstrations.",
+        "example": "Provide three labelled reviews before a new one."
+      },
+      {
+        "title": "Reasoning-oriented prompting",
+        "meaning": "Requests a concise, checkable explanation or calculation.",
+        "example": "Show the arithmetic used to calculate the average."
+      },
+      {
+        "title": "Iterative refinement",
+        "meaning": "Testing and revising prompts based on observed results.",
+        "example": "Request a shorter explanation with one worked example."
+      },
+      {
+        "title": "Cross-modal prompting",
+        "meaning": "Uses different media types in a task.",
+        "example": "Upload a diagram and request a text explanation."
+      },
+      {
+        "title": "Hallucination",
+        "meaning": "An incorrect or unsupported generated claim.",
+        "example": "A model invents a publication."
+      },
+      {
+        "title": "Bias",
+        "meaning": "A systematic skew in outputs or treatment.",
+        "example": "Repeatedly associating a profession with a stereotype."
+      },
+      {
+        "title": "Context window",
+        "meaning": "The model's capacity for tokenized context in a request.",
+        "example": "Instructions, source material and response use tokens."
+      },
+      {
+        "title": "Fact verification",
+        "meaning": "Checking a claim against reliable evidence.",
+        "example": "Compare a generated statistic with the original study."
+      },
+      {
+        "title": "Responsible AI",
+        "meaning": "Using AI with attention to accuracy, fairness, privacy and rights.",
+        "example": "Verify a summary and respect source permissions."
+      },
+      {
+        "title": "Synthetic media",
+        "meaning": "Media generated or substantially altered by computational systems.",
+        "example": "A fictional generated illustration labelled as such."
+      }
+    ],
+    "goldenPoints": [
+      "A clear prompt identifies the intended task.",
+      "RCTO means Role, Context, Task and Output.",
+      "Role can guide perspective but does not establish expertise.",
+      "Context should contain relevant background.",
+      "Specify format when structure matters.",
+      "Validate generated JSON before using it in software.",
+      "Zero-shot prompts have no demonstrations.",
+      "Few-shot prompts include examples.",
+      "Request concise, checkable explanations for calculations.",
+      "Iterative refinement uses feedback and repeated evaluation.",
+      "Cross-modal prompts can combine images and text.",
+      "Hallucinations are unsupported or incorrect claims.",
+      "Bias can reflect training data and design choices.",
+      "Confident wording does not guarantee accuracy.",
+      "Context windows have token limits.",
+      "Leave room in the context budget for the response.",
+      "Verify important claims using reliable sources.",
+      "Protect personal information and respect consent.",
+      "Check copyright and attribution requirements.",
+      "Disclose synthetic content when its origin matters.",
+      "Follow your course's rules for AI-assisted work."
+    ],
+    "moduleId": 29,
+    "title": "Prompt Engineering and Responsible AI"
+  },
+  {
+    "coreIdea": "Module 5 teaches how applications communicate with AI services, organize messages, request structured data, validate outputs and handle failures. Students should be able to trace a complete integration, explain multimodal inputs and evaluate application behavior across multiple tests.",
+    "concepts": [
+      {
+        "title": "AI API",
+        "meaning": "An interface that allows a program to request operations from an AI service.",
+        "example": "A study app requests a lesson summary."
+      },
+      {
+        "title": "Endpoint",
+        "meaning": "An address identifying an API operation.",
+        "example": "Illustrative endpoint: /generate"
+      },
+      {
+        "title": "POST",
+        "meaning": "An HTTP method commonly used to submit input for processing.",
+        "example": "POST a generation request body."
+      },
+      {
+        "title": "Request body",
+        "meaning": "Data sent to the API operation.",
+        "example": "{\"prompt\":\"Explain tokens\"}"
+      },
+      {
+        "title": "Response",
+        "meaning": "The result returned by the service.",
+        "example": "{\"text\":\"A token is a text unit.\"}"
+      },
+      {
+        "title": "System message",
+        "meaning": "A message describing intended application behavior where supported.",
+        "example": "Explain concepts in simple language."
+      },
+      {
+        "title": "User message",
+        "meaning": "The user's task or question.",
+        "example": "Explain training."
+      },
+      {
+        "title": "Assistant message",
+        "meaning": "A generated model response in a conversation.",
+        "example": "Training updates model parameters."
+      },
+      {
+        "title": "JSON",
+        "meaning": "A text format for structured data.",
+        "example": "{\"title\":\"Loops\",\"minutes\":20}"
+      },
+      {
+        "title": "Schema",
+        "meaning": "A description of expected fields and data types.",
+        "example": "title: string, minutes: integer"
+      },
+      {
+        "title": "Parsing",
+        "meaning": "Converting serialized text into usable data.",
+        "example": "data = json.loads(text)"
+      },
+      {
+        "title": "Validation",
+        "meaning": "Checking data against application requirements.",
+        "example": "Check that minutes is a nonnegative integer."
+      },
+      {
+        "title": "HTTP 200",
+        "meaning": "A common status for a successful request.",
+        "example": "The service returns a successful response."
+      },
+      {
+        "title": "HTTP 429",
+        "meaning": "A status commonly indicating too many requests.",
+        "example": "Wait according to the service's retry guidance."
+      },
+      {
+        "title": "Backoff",
+        "meaning": "Increasing the delay between appropriate retry attempts.",
+        "example": "Wait 1 second, then 2 seconds."
+      },
+      {
+        "title": "Integration pipeline",
+        "meaning": "The sequence of steps connecting input to a usable result.",
+        "example": "Input → request → parse → validate → display"
+      },
+      {
+        "title": "Multimodal input",
+        "meaning": "Input combining forms such as text and images.",
+        "example": "A chart plus a question about its labels."
+      },
+      {
+        "title": "Vision analysis",
+        "meaning": "Interpreting visual information using a suitable model.",
+        "example": "Describe visible objects in a photo."
+      },
+      {
+        "title": "Logging",
+        "meaning": "Recording useful application events.",
+        "example": "Record request completion and duration."
+      },
+      {
+        "title": "Monitoring",
+        "meaning": "Tracking application behavior and measurements over time.",
+        "example": "Track successful and failed request counts."
+      },
+      {
+        "title": "Latency",
+        "meaning": "The time taken for an operation to complete.",
+        "example": "A response takes 1.2 seconds."
+      },
+      {
+        "title": "Output evaluation",
+        "meaning": "Checking response accuracy, relevance and format.",
+        "example": "Compare a generated summary with the original lesson."
+      }
+    ],
+    "goldenPoints": [
+      "An AI API connects an application to a model service.",
+      "A generation request commonly uses POST.",
+      "The API documentation defines request and response fields.",
+      "System, user and assistant messages serve different conversational roles.",
+      "Conversation history supplies context and consumes tokens.",
+      "JSON provides structured objects and arrays.",
+      "A schema describes expected fields and types.",
+      "json.loads parses JSON text in Python.",
+      "Parsing does not guarantee application validity.",
+      "Check required fields, types and ranges.",
+      "Valid data can still contain factual errors.",
+      "HTTP 429 commonly indicates rate limiting.",
+      "Use bounded retries for appropriate temporary failures.",
+      "Correct invalid requests before retrying.",
+      "Separate request, parsing and validation logic.",
+      "Test integration logic with sample responses.",
+      "Vision tasks can combine images and text.",
+      "Verify important visual observations against the source.",
+      "Logs can record useful application events.",
+      "Avoid unnecessary personal content in logs.",
+      "Monitoring tracks behavior across requests.",
+      "Latency measures elapsed time.",
+      "Evaluate outputs across representative test cases.",
+      "Repeat evaluation after changing prompts or code."
+    ],
+    "moduleId": 30,
+    "title": "Building Applications with Generative AI"
+  },
+  {
+    "coreIdea": "Communication Foundations teaches students to plan messages around audience, purpose, medium and context. Effective professional messages identify the real decision-maker, use an appropriate channel and tone, and give different stakeholders the information they need while preserving consistent facts.",
+    "concepts": [
+      {
+        "title": "Audience",
+        "meaning": "The person or people who need to understand or act on a message.",
+        "example": "A manager approving a revised deadline."
+      },
+      {
+        "title": "Primary audience",
+        "meaning": "The reader whose action or decision determines the message's success.",
+        "example": "The budget approver."
+      },
+      {
+        "title": "Secondary audience",
+        "meaning": "Other readers who need awareness or supporting information.",
+        "example": "Team members copied on an approval email."
+      },
+      {
+        "title": "Purpose",
+        "meaning": "The intended outcome of a message.",
+        "example": "Request approval for a new schedule."
+      },
+      {
+        "title": "Topic",
+        "meaning": "The subject discussed in a message.",
+        "example": "Project progress."
+      },
+      {
+        "title": "Medium",
+        "meaning": "The channel used to communicate.",
+        "example": "Email, chat, call or meeting."
+      },
+      {
+        "title": "Context",
+        "meaning": "The surrounding situation and shared knowledge.",
+        "example": "A deadline is approaching after a delay."
+      },
+      {
+        "title": "Tone",
+        "meaning": "The attitude readers perceive in the language.",
+        "example": "A respectful request for an updated estimate."
+      },
+      {
+        "title": "Professionalism",
+        "meaning": "Clear, respectful communication suited to the workplace.",
+        "example": "Identify missing information and request a correction."
+      },
+      {
+        "title": "Audience planning",
+        "meaning": "Identifying what the reader knows, needs and can decide.",
+        "example": "A reviewer needs the evidence behind a proposed change."
+      },
+      {
+        "title": "AI-assisted planning",
+        "meaning": "Using AI to suggest possible reader needs for human review.",
+        "example": "Ask for possible manager questions, then verify assumptions."
+      },
+      {
+        "title": "Assumption",
+        "meaning": "A belief that has not been confirmed.",
+        "example": "Assuming a manager prefers calls without evidence."
+      },
+      {
+        "title": "Message diagnosis",
+        "meaning": "Finding the main mismatch in a communication attempt.",
+        "example": "An urgent request sent through a slow channel."
+      },
+      {
+        "title": "Action request",
+        "meaning": "A clear statement of what the reader should do.",
+        "example": "Please confirm approval by noon."
+      },
+      {
+        "title": "Stakeholder",
+        "meaning": "A person or group affected by or involved in a project.",
+        "example": "Engineering, sales and support."
+      },
+      {
+        "title": "Shared factual core",
+        "meaning": "The consistent information that all relevant readers need.",
+        "example": "The launch is proposed for Friday."
+      }
+    ],
+    "goldenPoints": [
+      "Ask who the message is for before writing.",
+      "Identify the specific decision-maker when approval is needed.",
+      "Separate the topic from the purpose.",
+      "Choose a channel based on urgency and complexity.",
+      "Use written confirmation for important decisions.",
+      "Consider the reader's existing knowledge.",
+      "Keep tone respectful and suitable for the situation.",
+      "Focus criticism on the work and next action.",
+      "AI can suggest audience needs but cannot know the reader automatically.",
+      "Check AI-generated assumptions against evidence.",
+      "Diagnose the main communication mismatch.",
+      "State the requested action and relevant deadline.",
+      "Include evidence that supports the reader's decision.",
+      "Different stakeholders may need different details.",
+      "Keep facts consistent across audience versions.",
+      "Label proposed dates and uncertain information clearly."
+    ],
+    "moduleId": 31,
+    "title": "Communication Foundations"
+  },
+  {
+    "coreIdea": "Module 2 teaches clear professional writing through emails, executive summaries and reports. Students should lead with the point, state explicit requests, verify AI-assisted drafts, write concise sentences and review documents using evidence.",
+    "concepts": [
+      {
+        "title": "Subject line",
+        "meaning": "A short description that identifies the email's topic or required action.",
+        "example": "Approval needed for Thursday's review"
+      },
+      {
+        "title": "Opening line",
+        "meaning": "The first sentence states the point of the message.",
+        "example": "I am requesting approval for the revised schedule."
+      },
+      {
+        "title": "Ask",
+        "meaning": "The action the recipient should take.",
+        "example": "Please confirm the date by noon."
+      },
+      {
+        "title": "Supporting detail",
+        "meaning": "Relevant background explaining the request or finding.",
+        "example": "The extra day allows the review to finish."
+      },
+      {
+        "title": "Executive summary",
+        "meaning": "A self-contained account of the main finding, evidence, impact and next step.",
+        "example": "The review needs two more days. Approve the revised date by Tuesday."
+      },
+      {
+        "title": "Buried ask",
+        "meaning": "A request hidden in background or left implied.",
+        "example": "A long progress history ends with an unclear request for feedback."
+      },
+      {
+        "title": "Action owner",
+        "meaning": "The person responsible for a follow-up action.",
+        "example": "Meera will review the draft by Friday."
+      },
+      {
+        "title": "AI-assisted draft",
+        "meaning": "A first version generated with AI assistance and reviewed by a person.",
+        "example": "Check a generated email for claims, tone and the main request."
+      },
+      {
+        "title": "Shaky claim",
+        "meaning": "A statement without adequate supporting evidence.",
+        "example": "An unverified claim that performance improved by 50%."
+      },
+      {
+        "title": "Professional tone",
+        "meaning": "Language suited to the audience and seriousness of the situation.",
+        "example": "The revised schedule is ready for approval."
+      },
+      {
+        "title": "Report timeline",
+        "meaning": "A chronological account of confirmed events.",
+        "example": "Review began at 10 AM and finished at 2 PM."
+      },
+      {
+        "title": "Confirmed cause",
+        "meaning": "A cause supported by the available evidence.",
+        "example": "The review was delayed because a required approval remained outstanding."
+      },
+      {
+        "title": "Contributing factors",
+        "meaning": "Conditions that made an outcome more likely or harder to manage.",
+        "example": "The schedule did not identify a backup reviewer."
+      },
+      {
+        "title": "Impact assessment",
+        "meaning": "A description of who or what was affected and to what extent.",
+        "example": "The announcement moved by one day."
+      },
+      {
+        "title": "Corrective action",
+        "meaning": "A specific follow-up intended to address an identified issue.",
+        "example": "Add an owner field to the planning template by Friday."
+      },
+      {
+        "title": "Concise writing",
+        "meaning": "Using only words that contribute to the intended meaning.",
+        "example": "Because replaces due to the fact that."
+      },
+      {
+        "title": "Active voice",
+        "meaning": "A sentence structure that commonly names the actor performing the action.",
+        "example": "The manager approved the schedule."
+      },
+      {
+        "title": "Sentence focus",
+        "meaning": "Giving a sentence one main idea.",
+        "example": "The review is complete. The decision is due tomorrow."
+      },
+      {
+        "title": "Peer review",
+        "meaning": "Another reader evaluates the document for accuracy and clarity.",
+        "example": "A reviewer identifies a missing deadline."
+      },
+      {
+        "title": "Revision rationale",
+        "meaning": "An explanation of what changed and why.",
+        "example": "The request moved to the opening so the approver can find it quickly."
+      }
+    ],
+    "goldenPoints": [
+      "Use the email order subject, opening, ask and detail.",
+      "Make subject lines specific.",
+      "State the main point in the opening.",
+      "Name the requested action directly.",
+      "Identify an owner and deadline when needed.",
+      "An executive summary should make sense on its own.",
+      "Support findings with verified evidence.",
+      "Explain the practical impact of a finding.",
+      "AI drafts can contain unsupported claims.",
+      "Check AI-generated tone against the situation.",
+      "Move buried requests to the beginning.",
+      "Keep report timelines factual.",
+      "Distinguish confirmed findings from uncertainty.",
+      "Use blameless, specific language.",
+      "Give each follow-up action an owner and deadline.",
+      "Cut unnecessary words.",
+      "Name the actor when responsibility matters.",
+      "Keep sentences focused on one main idea.",
+      "Give specific and respectful peer feedback.",
+      "Explain important revisions using evidence."
+    ],
+    "moduleId": 32,
+    "title": "Professional Writing"
+  },
+  {
+    "coreIdea": "Professional speaking combines audience awareness, clear storytelling, structured delivery, constructive discussion and honest responses to questions.",
+    "concepts": [
+      {
+        "title": "Story structure",
+        "meaning": "Connect a situation, challenge, action and result around one message.",
+        "example": "Explain how a confusing form affected users and what happened after it was simplified."
+      },
+      {
+        "title": "Central idea",
+        "meaning": "The single message the audience should remember after the talk.",
+        "example": "A shared decision log helps distributed teams avoid repeated discussions."
+      },
+      {
+        "title": "Signposts",
+        "meaning": "Words and phrases that show how a talk is organized.",
+        "example": "First, for example, however and to conclude."
+      },
+      {
+        "title": "Constructive contribution",
+        "meaning": "A relevant, concise contribution that leaves space for others.",
+        "example": "Raise a scheduling concern and invite the team to suggest an adjustment."
+      },
+      {
+        "title": "Deliberate rehearsal",
+        "meaning": "Practice focused on a specific issue identified through feedback.",
+        "example": "Replace repeated filler words with brief pauses and compare recordings."
+      },
+      {
+        "title": "Unexpected questions",
+        "meaning": "Listen, clarify, answer using verified information and acknowledge uncertainty.",
+        "example": "Confirm the pilot result and offer to verify the rollout estimate."
+      },
+      {
+        "title": "Intentional opening and closing",
+        "meaning": "Begin with relevance and finish with a takeaway or specific action.",
+        "example": "Open with a missed handoff and close by requesting a checklist review."
+      },
+      {
+        "title": "Recording review",
+        "meaning": "Evaluate structure, clarity, pacing and responses to questions.",
+        "example": "Identify a rushed transition and practise a slower delivery."
+      }
+    ],
+    "goldenPoints": [
+      "Know your audience and choose one message.",
+      "Connect facts through cause, action and outcome.",
+      "Use transitions to guide listeners.",
+      "Contribute briefly and invite other perspectives.",
+      "Practise unexpected questions and targeted corrections.",
+      "Respect accents and focus feedback on intelligibility.",
+      "Never invent facts when answering a question.",
+      "Close with a clear takeaway and next action where appropriate."
+    ],
+    "moduleId": 33,
+    "title": "Professional Speaking & Presentation"
+  },
+  {
+    "coreIdea": "Critical communication analysis combines careful reading, evidence checks, assumption testing, message diagnosis and responsible verification of AI output.",
+    "concepts": [
+      {
+        "title": "Implicature",
+        "meaning": "Meaning inferred beyond the literal statement.",
+        "example": "Largely on track suggests possible exceptions."
+      },
+      {
+        "title": "Evidence and opinion",
+        "meaning": "Evidence is checkable information. Opinion expresses a judgment or preference.",
+        "example": "The release was four days late is checkable. The delay was unacceptable is a judgment."
+      },
+      {
+        "title": "Unstated assumption",
+        "meaning": "A belief needed to connect a premise with a conclusion.",
+        "example": "A top-ranked university predicts good job performance."
+      },
+      {
+        "title": "Communication stages",
+        "meaning": "Encoding, channel, decoding and feedback help locate a message breakdown.",
+        "example": "A vague deadline causes different interpretations."
+      },
+      {
+        "title": "Source",
+        "meaning": "The identifiable origin of a claim.",
+        "example": "A named report and page number."
+      },
+      {
+        "title": "Specificity",
+        "meaning": "The level of concrete detail in a claim.",
+        "example": "Attendance rose from 80 to 100 in June."
+      },
+      {
+        "title": "Verifiability",
+        "meaning": "Whether a claim can be checked against reliable evidence.",
+        "example": "Compare attendance figures with the register."
+      },
+      {
+        "title": "Verification-aware prompting",
+        "meaning": "Request claims, sources and uncertainty in a format that supports checking.",
+        "example": "List three claims and the evidence needed to verify each."
+      },
+      {
+        "title": "Error consequences",
+        "meaning": "The potential impact of an error depends on stakes, detectability and audience trust.",
+        "example": "A hidden delay may cause a client to make an unrealistic commitment."
+      }
+    ],
+    "goldenPoints": [
+      "Separate literal meaning from inferred meaning.",
+      "Treat implications as hypotheses when context is uncertain.",
+      "Check factual claims independently of confident language.",
+      "Identify assumptions connecting reasons to conclusions.",
+      "Diagnose specific communication stages before assigning blame.",
+      "Audit AI summaries one claim at a time.",
+      "Use Source, Specificity and Verifiability together.",
+      "Refine prompts to support checking and verify the output afterward.",
+      "Compare human and AI errors using their real consequences."
+    ],
+    "moduleId": 34,
+    "title": "Critical Reading & Communication Analysis"
+  },
+  {
+    "coreIdea": "Modern professional communication combines platform awareness, accessible presentation, trustworthy evidence and responsible AI assistance. A reusable workflow helps students apply these skills to unfamiliar tasks.",
+    "concepts": [
+      {
+        "title": "Platform adaptation",
+        "meaning": "Change the format and level of detail to suit the communication channel while preserving the facts.",
+        "example": "Summarize a detailed email as a short team chat update."
+      },
+      {
+        "title": "Single-message slide",
+        "meaning": "A slide built around one clear conclusion and relevant supporting evidence.",
+        "example": "A slide titled Complaints fell after the redesign shows a labelled comparison."
+      },
+      {
+        "title": "Cognitive load",
+        "meaning": "The mental effort needed to process information, which can increase when a slide is crowded.",
+        "example": "Move background paragraphs into a supporting document."
+      },
+      {
+        "title": "Accessible communication",
+        "meaning": "Present information in ways that work across different reading and sensory needs.",
+        "example": "Use text labels alongside colour-coded statuses."
+      },
+      {
+        "title": "Trustworthy claims",
+        "meaning": "Claims supported by traceable evidence and appropriate context.",
+        "example": "Check a reported attendance figure against the register."
+      },
+      {
+        "title": "AI assistance",
+        "meaning": "Use AI to support drafting and organization with human verification and judgment.",
+        "example": "Generate subject lines and select the one that accurately describes the request."
+      },
+      {
+        "title": "Responsible AI use",
+        "meaning": "Check task suitability, privacy, accuracy, fairness and disclosure.",
+        "example": "Verify a draft against approved records and disclose material AI assistance when required."
+      },
+      {
+        "title": "Reusable workflow",
+        "meaning": "A documented sequence for diagnosing, drafting, checking and revising work.",
+        "example": "Check the audience, prepare sources, draft, verify, revise and approve."
+      },
+      {
+        "title": "Evidenced reflection",
+        "meaning": "A statement of a specific ability supported by a concrete artifact.",
+        "example": "Point to a revised report that clearly identifies the action owner."
+      },
+      {
+        "title": "Transfer",
+        "meaning": "Applying a learned principle to a new situation.",
+        "example": "Use an email-planning framework to prepare an unfamiliar event briefing."
+      }
+    ],
+    "goldenPoints": [
+      "Keep facts consistent across communication platforms.",
+      "Give each slide one clear message.",
+      "Use readable formatting, labels and text alternatives.",
+      "Support important claims with verifiable evidence.",
+      "Check AI output against original sources.",
+      "Protect confidential information and follow disclosure requirements.",
+      "Document and test a reusable AI workflow.",
+      "Reflect using specific portfolio artifacts.",
+      "Adapt the workflow to unfamiliar tasks.",
+      "Explain the human judgment behind important decisions."
+    ],
+    "moduleId": 35,
+    "title": "Modern Professional Communication"
+  }
+]

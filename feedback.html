@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Student Feedback | ClassCache</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="feedback.js" defer></script>
+</head>
+<body>
+    <main class="lesson-page">
+        <a class="back-link" href="index.html#home">← Back to ClassCache</a>
+        <article class="lesson-content">
+            <p class="lesson-label">STUDENT BETA</p>
+            <h1>Share feedback</h1>
+            <p>Help improve ClassCache. Tell us what happened or suggest a change.</p>
+            <form id="feedbackForm" class="feedback-form">
+                <label for="feedbackCategory">Type of feedback</label>
+                <select id="feedbackCategory" required>
+                    <option value="">Choose a category</option>
+                    <option>Broken page</option>
+                    <option>Confusing notes</option>
+                    <option>Quiz issue</option>
+                    <option>Suggestion</option>
+                    <option>Other</option>
+                </select>
+                <label for="feedbackPage">Subject, lesson or page</label>
+                <input id="feedbackPage" required maxlength="160"
+                    placeholder="e.g. Python · Module 2">
+                <label for="feedbackMessage">Your feedback</label>
+                <textarea id="feedbackMessage" required maxlength="2000" rows="6"
+                    placeholder="What did you expect, and what happened?"></textarea>
+                <p class="feedback-hint">Please leave out personal information. Reports are shared with the project maintainer.</p>
+                <button class="complete-button" type="submit">Submit feedback</button>
+                <p id="feedbackStatus" role="status" aria-live="polite"></p>
+            </form>
+        </article>
+    </main>
+</body>
+</html>

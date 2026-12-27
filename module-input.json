@@ -1,0 +1,685 @@
+{
+  "subjectId": 7,
+  "moduleNumber": 5,
+  "title": "Modern Professional Communication",
+  "lessons": [
+    {
+      "number": "5.1",
+      "title": "Same Message, Different Platforms",
+      "notes": {
+        "coreIdea": "Professional communication should fit the platform and the audience. The same information may need a different structure in an email, team chat, shared document or presentation slide. Keep the facts consistent while adapting how they are presented.",
+        "sections": [
+          {
+            "type": "concept",
+            "title": "Why platforms change communication",
+            "explanation": "Each communication platform creates different expectations. Email usually supports a complete message that can be read later. Team chat supports quick exchanges. Documents hold detailed information that people may need to revisit. Slides communicate a focused idea visually.",
+            "example": "A project delay can be explained in a detailed email to a manager, summarized in a short team chat and recorded in the project document."
+          },
+          {
+            "type": "comparison",
+            "title": "Four platforms, four formats",
+            "cards": [
+              {
+                "title": "Email",
+                "explanation": "Use a specific subject line, a clear opening, necessary context and an explicit action.",
+                "example": "Subject: Review required by Thursday. Please approve the updated schedule by 4 PM Thursday."
+              },
+              {
+                "title": "Team chat",
+                "explanation": "Keep the message short and easy to scan. Use threads for discussion when appropriate.",
+                "example": "Schedule updated. Please review by 4 PM Thursday. Link to the plan is in the thread."
+              },
+              {
+                "title": "Shared document",
+                "explanation": "Organize durable information into sections so readers can find details later.",
+                "example": "The project plan records the new deadline, reason for the change and responsible owner."
+              },
+              {
+                "title": "Presentation slide",
+                "explanation": "Present one main message with a concise visual or supporting detail.",
+                "example": "The revised schedule moves the review to Thursday."
+              }
+            ]
+          },
+          {
+            "type": "concept",
+            "title": "Preserve the underlying facts",
+            "explanation": "Changing the format must not change the actual meaning. Dates, responsibilities, decisions and uncertainty should remain consistent across platforms. If facts change, update the relevant shared records.",
+            "example": "If a deadline moves to Thursday, do not write Friday in the chat message simply because the chat is informal."
+          },
+          {
+            "type": "worked-example",
+            "title": "Adapt one project update",
+            "explanation": "Start with the facts, identify the audience and choose the amount of detail each platform needs. Check that every version communicates the same decision.",
+            "example": "Facts: testing finishes Wednesday, release moves to Friday. Email: explain the reason and request approval. Chat: Release now Friday after Wednesday testing. Slide: Friday release follows completed testing."
+          }
+        ],
+        "takeaways": [
+          "Choose the format that suits the platform.",
+          "Use email for complete messages and chat for quick exchanges.",
+          "Keep detailed records in a shared document.",
+          "Adapt presentation without changing facts."
+        ],
+        "questions": [
+          {
+            "question": "What should remain consistent across platforms?",
+            "options": ["Every sentence", "The underlying facts and decisions", "The message length"],
+            "correct": 1,
+            "explanation": "The format may change while the facts remain consistent."
+          },
+          {
+            "question": "Where should a detailed decision record usually live?",
+            "options": ["A shared document", "A short chat reaction", "An unexplained slide"],
+            "correct": 0,
+            "explanation": "A shared document makes detailed information easier to find later."
+          },
+          {
+            "question": "How should a team chat update usually be written?",
+            "options": ["As a long unbroken report", "Without any context", "Briefly, with the action and relevant link"],
+            "correct": 2,
+            "explanation": "A concise update fits the fast-moving chat environment."
+          }
+        ]
+      }
+    },
+    {
+      "number": "5.2",
+      "title": "Saying It With a Single Slide",
+      "notes": {
+        "coreIdea": "A strong slide communicates one complete idea. Select the most useful evidence, remove competing information and make the message understandable even when the presenter is absent.",
+        "sections": [
+          {
+            "type": "concept",
+            "title": "One slide, one message",
+            "explanation": "A topic title such as Project Results names a subject. A message title tells the viewer what to understand. Write the main conclusion first, then include only information that supports it.",
+            "example": "Instead of Customer Feedback, use Registration complaints fell after the form redesign."
+          },
+          {
+            "type": "concept",
+            "title": "Cognitive load",
+            "explanation": "Working memory can handle only a limited amount of new information at once. Crowded slides force viewers to read, interpret and listen simultaneously. Reduce unnecessary text and organize the remaining information clearly.",
+            "example": "Replace a dense paragraph about five monthly results with a simple chart showing the one relevant trend."
+          },
+          {
+            "type": "concept",
+            "title": "Choose useful visual evidence",
+            "explanation": "Use a chart when comparing quantities or showing change over time. Label axes, units and relevant dates. Use a short sentence when a visual would add complexity without helping understanding.",
+            "example": "A bar chart comparing 40 complaints before a change with 8 afterward needs clear labels and the measurement periods."
+          },
+          {
+            "type": "worked-example",
+            "title": "Simplify a crowded slide",
+            "explanation": "Identify the central message. Remove unrelated bullets, move background detail into a document and retain evidence that supports the claim. Check whether someone can explain the slide in one sentence.",
+            "example": "A slide with ten project updates becomes a slide titled Review is ready for approval, supported by the completed checklist and the approval deadline."
+          }
+        ],
+        "takeaways": [
+          "Give each slide one clear message.",
+          "Use a title that states the conclusion.",
+          "Remove details that compete with the main point.",
+          "Label charts and test the slide without narration."
+        ],
+        "questions": [
+          {
+            "question": "Which title communicates a complete message?",
+            "options": ["Project data", "Review is ready for approval", "Results"],
+            "correct": 1,
+            "explanation": "The title states what the viewer should understand."
+          },
+          {
+            "question": "Why can a crowded slide be difficult to understand?",
+            "options": ["It increases the demand on working memory", "It always contains false facts", "It has too few words"],
+            "correct": 0,
+            "explanation": "Competing information can overload the viewer's attention."
+          },
+          {
+            "question": "What should happen to useful details that do not support the slide's main point?",
+            "options": ["Make them smaller", "Keep them all on the slide", "Move them to supporting material"],
+            "correct": 2,
+            "explanation": "Supporting material preserves detail while keeping the slide focused."
+          }
+        ]
+      }
+    },
+    {
+      "number": "5.3",
+      "title": "Designing for Real Accessibility",
+      "notes": {
+        "coreIdea": "Accessible communication works for people with different visual, language and reading needs. Use readable formatting, meaningful text alternatives and clear language so essential information reaches everyone.",
+        "sections": [
+          {
+            "type": "concept",
+            "title": "Readable formatting",
+            "explanation": "Use sufficient text contrast, readable font sizes and clear headings. Break long passages into manageable paragraphs. Consider how the message appears on a small screen or in poor lighting.",
+            "example": "Use dark text on a light background and a descriptive heading for each section of a report."
+          },
+          {
+            "type": "concept",
+            "title": "Do not rely on colour alone",
+            "explanation": "Some readers cannot distinguish particular colours. Add text labels, symbols or patterns so the meaning remains clear without colour. This also helps when a document is printed in grayscale.",
+            "example": "Label tasks Complete and Needs review instead of using only green and red dots."
+          },
+          {
+            "type": "concept",
+            "title": "Describe important visuals",
+            "explanation": "Alternative text communicates the purpose of an image to people who cannot see it. For complex charts, provide a useful text explanation of the key information. Decorative images may need no description.",
+            "example": "A chart's text alternative could say: Complaints fell from 40 in May to 8 in June."
+          },
+          {
+            "type": "concept",
+            "title": "Use plain language",
+            "explanation": "Choose familiar words, explain necessary technical terms and make instructions direct. Plain language helps readers who are unfamiliar with the subject or reading in a second language.",
+            "example": "Replace Please facilitate the implementation of the revised procedure with Please use the revised procedure."
+          },
+          {
+            "type": "worked-example",
+            "title": "Improve an inaccessible update",
+            "explanation": "Review an update for low contrast, colour-only meaning, unexplained images and unfamiliar jargon. Rewrite the information so the essential meaning is available in text.",
+            "example": "Original: See the red cells in the image. Improved: The payment review is overdue. The finance team will review it by Wednesday."
+          }
+        ],
+        "takeaways": [
+          "Use readable text and sufficient contrast.",
+          "Add labels when colour communicates status.",
+          "Describe meaningful images and charts.",
+          "Use clear language and explain unfamiliar terms."
+        ],
+        "questions": [
+          {
+            "question": "How can a colour-coded status be made more accessible?",
+            "options": ["Use more shades of red", "Add a text label for each status", "Remove the status information"],
+            "correct": 1,
+            "explanation": "Text labels communicate the status independently of colour."
+          },
+          {
+            "question": "What is the purpose of alternative text?",
+            "options": ["Convey the useful meaning of a visual", "Decorate the page", "Replace every heading"],
+            "correct": 0,
+            "explanation": "Alternative text makes meaningful visual information available in text."
+          },
+          {
+            "question": "Which instruction uses plain language?",
+            "options": ["Facilitate procedural implementation", "Execute the operationalization", "Use the updated procedure"],
+            "correct": 2,
+            "explanation": "The final instruction is direct and easy to understand."
+          }
+        ]
+      }
+    },
+    {
+      "number": "5.4",
+      "title": "What Makes a Message Trustworthy?",
+      "notes": {
+        "coreIdea": "Trustworthy messages provide accurate, traceable information and communicate uncertainty honestly. Readers should be able to distinguish evidence from interpretation and understand where important claims came from.",
+        "sections": [
+          {
+            "type": "concept",
+            "title": "Build trust with evidence",
+            "explanation": "Support important claims with identifiable records, observations or reliable sources. A confident tone cannot replace evidence. Check that the source actually supports the claim being made.",
+            "example": "The review log records 18 completed reviews is more useful than saying the review process is clearly excellent."
+          },
+          {
+            "type": "concept",
+            "title": "Separate facts and judgments",
+            "explanation": "A fact describes something that can be checked. A judgment evaluates that information according to a goal or standard. Both can be useful when they are clearly distinguished.",
+            "example": "The page loaded in two seconds during testing is a checkable claim. That speed is excellent is an evaluation."
+          },
+          {
+            "type": "concept",
+            "title": "State uncertainty",
+            "explanation": "If information is incomplete, explain what is known, what remains uncertain and how it will be checked. Avoid presenting estimates as confirmed results.",
+            "example": "The team expects to finish on Friday, but the final review is still pending."
+          },
+          {
+            "type": "concept",
+            "title": "Provide context",
+            "explanation": "Numbers can mislead when the comparison period, population or measurement method is missing. Include enough context to let readers interpret the result.",
+            "example": "Attendance rose from 20 to 30 at the two weekly sessions. The increase applies to those sessions and may not represent the whole course."
+          },
+          {
+            "type": "worked-example",
+            "title": "Rewrite an unsupported update",
+            "explanation": "Find vague assurances and unsupported numbers. Replace them with verified facts, clearly labelled estimates and a concrete next step.",
+            "example": "Original: Everything is going perfectly. Improved: Eight of ten tasks are complete. Two reviews remain, and the team will confirm their status on Thursday."
+          }
+        ],
+        "takeaways": [
+          "Support factual claims with traceable evidence.",
+          "Separate judgments from observations.",
+          "Label estimates and uncertainty.",
+          "Provide enough context to interpret numbers."
+        ],
+        "questions": [
+          {
+            "question": "What makes a factual claim easier to trust?",
+            "options": ["A confident tone alone", "A relevant source that can be checked", "A longer sentence"],
+            "correct": 1,
+            "explanation": "Traceable evidence allows readers to verify the claim."
+          },
+          {
+            "question": "How should an uncertain deadline be described?",
+            "options": ["As an estimate with its conditions", "As a guaranteed date", "Without mentioning uncertainty"],
+            "correct": 0,
+            "explanation": "Readers need to know which parts are confirmed and which remain uncertain."
+          },
+          {
+            "question": "Why include the measurement period for a percentage?",
+            "options": ["To make the message longer", "To avoid checking the number", "To help readers interpret the result"],
+            "correct": 2,
+            "explanation": "A number needs context to be meaningful."
+          }
+        ]
+      }
+    },
+    {
+      "number": "5.5",
+      "title": "Where AI Helps, Where It Doesn't",
+      "notes": {
+        "coreIdea": "AI can assist with drafting, organizing and comparing communication. People remain responsible for checking facts, respecting confidentiality and making decisions that require context or professional judgment.",
+        "sections": [
+          {
+            "type": "concept",
+            "title": "Useful drafting tasks",
+            "explanation": "AI can suggest an outline, shorten a draft or offer alternative wording. Provide the audience, purpose and relevant non-confidential facts. Review the result before using it.",
+            "example": "Ask AI to turn a public event announcement into a short email and a team chat update."
+          },
+          {
+            "type": "concept",
+            "title": "Limitations of AI",
+            "explanation": "A model can produce fluent statements that are inaccurate, incomplete or unsupported. It may invent sources or change a number. Compare its output with the original material.",
+            "example": "An AI draft changes 18 registrations to 80. Check the registration list and correct the figure."
+          },
+          {
+            "type": "comparison",
+            "title": "AI assistance and human judgment",
+            "cards": [
+              {
+                "title": "AI assistance",
+                "explanation": "Useful for generating options, organizing supplied information and suggesting edits.",
+                "example": "Generate three possible subject lines for a project update."
+              },
+              {
+                "title": "Human judgment",
+                "explanation": "Needed to determine what is accurate, appropriate and responsible in the actual situation.",
+                "example": "Choose the subject line that accurately reflects the decision and urgency."
+              }
+            ]
+          },
+          {
+            "type": "concept",
+            "title": "Protect confidential information",
+            "explanation": "Check whether the tool is approved for the information involved. Avoid entering private personal data, confidential business information or material you lack permission to share. Use anonymized examples when appropriate.",
+            "example": "Replace real customer names with neutral labels before asking an approved tool to improve a sample message."
+          },
+          {
+            "type": "worked-example",
+            "title": "Review an AI-assisted update",
+            "explanation": "Give the tool verified facts and request a draft. Check every number, review the tone and confirm the requested action. Edit anything that exceeds the source material.",
+            "example": "The source says a review is planned. Remove an AI-generated sentence claiming that the review has already finished."
+          }
+        ],
+        "takeaways": [
+          "Use AI for drafting and organizing when appropriate.",
+          "Verify every important factual claim.",
+          "Keep confidential information out of unapproved tools.",
+          "Make the final judgment yourself."
+        ],
+        "questions": [
+          {
+            "question": "Which task is a useful starting point for AI assistance?",
+            "options": ["Suggesting subject lines from approved facts", "Approving an unverified financial decision", "Inventing missing results"],
+            "correct": 0,
+            "explanation": "Generating wording options is a manageable drafting task."
+          },
+          {
+            "question": "What should you do if an AI draft changes a number?",
+            "options": ["Keep the larger number", "Check the original source", "Assume the model corrected it"],
+            "correct": 1,
+            "explanation": "The source establishes which number is supported."
+          },
+          {
+            "question": "What should happen before sharing confidential information with an AI tool?",
+            "options": ["Assume all tools are approved", "Remove only the title", "Check authorization and data-handling rules"],
+            "correct": 2,
+            "explanation": "Confidential data requires appropriate permission and handling."
+          }
+        ]
+      }
+    },
+    {
+      "number": "5.6",
+      "title": "My Portfolio, My AI Workflow",
+      "notes": {
+        "coreIdea": "A reusable AI workflow is an ordered process for deciding when to use AI, checking its output and documenting your judgment. A portfolio can show both finished work and evidence of how you improved it.",
+        "sections": [
+          {
+            "type": "concept",
+            "title": "Assemble portfolio artifacts",
+            "explanation": "Collect examples of work that demonstrate your communication skills. Include the task, audience, final artifact and a brief explanation of important decisions. Use only material you have permission to share.",
+            "example": "A portfolio entry includes an original project update, the revised version and an explanation of how the revision made the request clearer."
+          },
+          {
+            "type": "concept",
+            "title": "Build a repeatable workflow",
+            "explanation": "Write a sequence you can follow on future tasks. Diagnose the audience and purpose, prepare approved source material, request a draft, verify claims, revise and disclose AI assistance when required.",
+            "example": "For a weekly update, verify the task list, draft a concise message, check dates, review tone and publish after approval."
+          },
+          {
+            "type": "concept",
+            "title": "Use a checklist",
+            "explanation": "A checklist helps you remember important steps under time pressure. Keep each item specific enough to mark as complete. Include confidentiality, accuracy and audience checks.",
+            "example": "Before sending, confirm every date against the schedule and check that the request names an owner."
+          },
+          {
+            "type": "worked-example",
+            "title": "Run and document the workflow",
+            "explanation": "Apply your process to a real or realistic task. Save the input, draft, corrections and final artifact. Note one decision where you accepted or rejected an AI suggestion and explain why.",
+            "example": "AI suggested a cheerful opening for an incident update. You replaced it with a calm factual opening because the audience needed a serious status report."
+          }
+        ],
+        "takeaways": [
+          "Collect artifacts that demonstrate specific skills.",
+          "Name and document a repeatable workflow.",
+          "Use a checklist for verification and confidentiality.",
+          "Run the workflow and record your decisions."
+        ],
+        "questions": [
+          {
+            "question": "What makes a workflow reusable?",
+            "options": ["It relies on remembering everything", "It has clear ordered steps", "It uses the same wording for every task"],
+            "correct": 1,
+            "explanation": "Clear steps can be applied to new situations."
+          },
+          {
+            "question": "What strengthens a portfolio entry?",
+            "options": ["A before-and-after example with an explanation", "Only a claim of improvement", "An unrelated image"],
+            "correct": 0,
+            "explanation": "The artifact provides evidence of the skill and the decisions made."
+          },
+          {
+            "question": "Why run the workflow on a task?",
+            "options": ["To avoid reviewing the result", "To prove all AI outputs are correct", "To see whether the process works in practice"],
+            "correct": 2,
+            "explanation": "A completed run reveals whether the steps produce a useful result."
+          }
+        ]
+      }
+    },
+    {
+      "number": "5.7",
+      "title": "Responsible AI Use in Practice",
+      "notes": {
+        "coreIdea": "Responsible AI use requires accuracy, appropriate delegation, privacy and honest disclosure. A correct output can still be inappropriate if the task or disclosure fails the audience's reasonable expectations.",
+        "sections": [
+          {
+            "type": "concept",
+            "title": "Decide whether the task is appropriate",
+            "explanation": "Consider the consequences of mistakes and how much control the tool receives. Low-stakes drafting may be suitable with review. High-impact decisions require qualified human oversight and applicable organizational rules.",
+            "example": "Using AI to suggest a neutral email opening is different from delegating a hiring decision without review."
+          },
+          {
+            "type": "concept",
+            "title": "Disclose meaningful AI involvement",
+            "explanation": "Follow the relevant rules and consider what the reader reasonably expects. If AI materially shaped a document or its conclusions, clear disclosure may be necessary. Avoid hiding important involvement behind vague labels.",
+            "example": "This draft was prepared with AI assistance and checked against the project records by the author."
+          },
+          {
+            "type": "concept",
+            "title": "Verify accuracy",
+            "explanation": "Check facts, calculations, quotations and references against reliable sources. An AI system can produce realistic but incorrect details. Review omissions as well as additions.",
+            "example": "Recalculate the totals in an AI-generated budget summary using the original spreadsheet."
+          },
+          {
+            "type": "concept",
+            "title": "Respect privacy and fairness",
+            "explanation": "Use approved tools and share only the information needed. Review output for stereotypes, unfair assumptions and unequal treatment. Protect confidential information throughout the workflow.",
+            "example": "Remove identifying details from a permitted sample and check that a summary describes people fairly."
+          },
+          {
+            "type": "worked-example",
+            "title": "Apply three responsibility checks",
+            "explanation": "Ask whether the task is appropriate to delegate, whether the result is verified and whether disclosure is needed. If any check fails, revise the process before sharing.",
+            "example": "An AI-assisted public report is fact-checked, reviewed for privacy and accompanied by the disclosure required by the organization."
+          }
+        ],
+        "takeaways": [
+          "Assess whether AI is appropriate for the task.",
+          "Verify claims and calculations.",
+          "Protect confidential information and review fairness.",
+          "Disclose AI involvement when required or materially relevant."
+        ],
+        "questions": [
+          {
+            "question": "Does factual accuracy alone settle every responsibility question?",
+            "options": ["Yes", "No, privacy and disclosure may also matter", "Only for long documents"],
+            "correct": 1,
+            "explanation": "Responsible use includes the appropriateness of delegation and disclosure."
+          },
+          {
+            "question": "What is a responsible response to an unverified calculation?",
+            "options": ["Check it against the original data", "Publish it because it looks precise", "Remove the source reference"],
+            "correct": 0,
+            "explanation": "Independent verification reduces the chance of publishing an error."
+          },
+          {
+            "question": "When should AI involvement be disclosed?",
+            "options": ["Never", "Only when the draft is short", "When rules or reasonable audience expectations require it"],
+            "correct": 2,
+            "explanation": "Disclosure depends on the context and applicable requirements."
+          }
+        ]
+      }
+    },
+    {
+      "number": "5.8",
+      "title": "Reflecting on What You Can Do",
+      "notes": {
+        "coreIdea": "A useful reflection names specific abilities and points to concrete portfolio evidence. Confidence can accompany learning, while artifacts show what has actually improved.",
+        "sections": [
+          {
+            "type": "concept",
+            "title": "Name a specific ability",
+            "explanation": "Describe an action you can now perform. Avoid broad claims such as becoming a better communicator unless you explain what changed in your work.",
+            "example": "I can put the requested action and deadline in the opening of a professional email."
+          },
+          {
+            "type": "concept",
+            "title": "Point to exact evidence",
+            "explanation": "Identify the portfolio artifact and the part that demonstrates the ability. A before-and-after comparison is particularly useful when it shows a meaningful change.",
+            "example": "In my Module 2 incident-report revision, the opening now states the confirmed status and the plan names an owner."
+          },
+          {
+            "type": "comparison",
+            "title": "Vague and evidenced reflection",
+            "cards": [
+              {
+                "title": "Vague reflection",
+                "explanation": "Reports a feeling without demonstrating a skill.",
+                "example": "I learned a lot and feel more confident."
+              },
+              {
+                "title": "Evidenced reflection",
+                "explanation": "Names an ability and identifies an artifact that demonstrates it.",
+                "example": "My revised email names the approval deadline in its first sentence, as shown in the before-and-after draft."
+              }
+            ]
+          },
+          {
+            "type": "worked-example",
+            "title": "Write a short reflection",
+            "explanation": "Choose two or three abilities. For each, explain what you can do, identify the artifact and describe the improvement it demonstrates. Include a realistic next area for practice if useful.",
+            "example": "I can verify AI-generated figures. In my workflow test, I compared the draft with the source table and corrected a changed attendance count."
+          }
+        ],
+        "takeaways": [
+          "Name abilities in specific, observable terms.",
+          "Identify the exact artifact that demonstrates each ability.",
+          "Explain what changed and why it matters.",
+          "Prefer a few supported claims over a long vague list."
+        ],
+        "questions": [
+          {
+            "question": "Which reflection provides evidence of growth?",
+            "options": ["I feel better at everything", "My revised email now states the request in the opening", "The course was interesting"],
+            "correct": 1,
+            "explanation": "The revised email provides an observable example of the skill."
+          },
+          {
+            "question": "What should accompany a named ability?",
+            "options": ["A specific supporting artifact", "A general compliment", "An unrelated grade"],
+            "correct": 0,
+            "explanation": "An artifact shows how the ability was demonstrated."
+          },
+          {
+            "question": "How many claims are often enough for a short reflection?",
+            "options": ["Every skill in the course", "As many as possible", "Two or three well-supported abilities"],
+            "correct": 2,
+            "explanation": "A small number of evidenced claims makes the reflection focused."
+          }
+        ]
+      }
+    },
+    {
+      "number": "5.9",
+      "title": "Another Task, Another Workflow",
+      "notes": {
+        "coreIdea": "Transfer means applying a learned skill to a new situation. A professional communication workflow should adapt to unfamiliar tasks while preserving audience awareness, verification and human judgment.",
+        "sections": [
+          {
+            "type": "comparison",
+            "title": "Near and far transfer",
+            "cards": [
+              {
+                "title": "Near transfer",
+                "explanation": "Applying a skill to a task similar to the one you practised.",
+                "example": "Using an email-writing checklist for another routine project update."
+              },
+              {
+                "title": "Far transfer",
+                "explanation": "Applying underlying principles in a substantially different setting.",
+                "example": "Using audience analysis and verification to prepare an unfamiliar public event briefing."
+              }
+            ]
+          },
+          {
+            "type": "concept",
+            "title": "Diagnose the unfamiliar task",
+            "explanation": "Identify the audience, purpose, context and medium. Determine what the reader needs to know and what action is expected. Clarify missing requirements before drafting.",
+            "example": "A community event briefing needs clear arrival instructions for visitors and a separate schedule for volunteers."
+          },
+          {
+            "type": "concept",
+            "title": "Build a task-specific workflow",
+            "explanation": "Name the process and choose ordered steps suited to the new artifact. Gather approved information, draft, check claims, adapt the format and review the result.",
+            "example": "For an event briefing, verify the venue and times, prepare a draft, check accessibility and confirm the contact information."
+          },
+          {
+            "type": "concept",
+            "title": "Verify and disclose",
+            "explanation": "Check confidentiality, factual claims and any disclosure requirements on the actual output. A familiar workflow still needs fresh checks because the new task may have different risks.",
+            "example": "Confirm the venue address against the booking record and remove private attendee details from the public briefing."
+          },
+          {
+            "type": "worked-example",
+            "title": "Own a judgment call",
+            "explanation": "Identify a suggestion from AI that you changed or rejected. Explain the evidence, audience need or responsibility behind your decision. Save the final artifact and your explanation.",
+            "example": "AI suggested promising unlimited seating. You changed it to seating is limited because the venue booking specifies a capacity of 80."
+          }
+        ],
+        "takeaways": [
+          "Apply underlying skills to unfamiliar tasks.",
+          "Diagnose audience, purpose, context and medium.",
+          "Run a workflow suited to the new artifact.",
+          "Verify the output and defend your own decisions."
+        ],
+        "questions": [
+          {
+            "question": "What is far transfer?",
+            "options": ["Repeating an identical task", "Applying a learned principle in a substantially different setting", "Copying a previous answer unchanged"],
+            "correct": 1,
+            "explanation": "Far transfer applies underlying judgment beyond the practiced task."
+          },
+          {
+            "question": "What should happen first in an unfamiliar communication task?",
+            "options": ["Identify audience, purpose, context and medium", "Publish the first AI draft", "Assume the previous format fits"],
+            "correct": 0,
+            "explanation": "Understanding the situation guides the workflow."
+          },
+          {
+            "question": "What demonstrates ownership of a judgment call?",
+            "options": ["Accepting every suggestion", "Ignoring the source", "Explaining why you changed an AI suggestion"],
+            "correct": 2,
+            "explanation": "A defensible decision shows that human judgment guided the result."
+          }
+        ]
+      }
+    }
+  ],
+  "revision": {
+    "coreIdea": "Modern professional communication combines platform awareness, accessible presentation, trustworthy evidence and responsible AI assistance. A reusable workflow helps students apply these skills to unfamiliar tasks.",
+    "concepts": [
+      {
+        "title": "Platform adaptation",
+        "meaning": "Change the format and level of detail to suit the communication channel while preserving the facts.",
+        "example": "Summarize a detailed email as a short team chat update."
+      },
+      {
+        "title": "Single-message slide",
+        "meaning": "A slide built around one clear conclusion and relevant supporting evidence.",
+        "example": "A slide titled Complaints fell after the redesign shows a labelled comparison."
+      },
+      {
+        "title": "Cognitive load",
+        "meaning": "The mental effort needed to process information, which can increase when a slide is crowded.",
+        "example": "Move background paragraphs into a supporting document."
+      },
+      {
+        "title": "Accessible communication",
+        "meaning": "Present information in ways that work across different reading and sensory needs.",
+        "example": "Use text labels alongside colour-coded statuses."
+      },
+      {
+        "title": "Trustworthy claims",
+        "meaning": "Claims supported by traceable evidence and appropriate context.",
+        "example": "Check a reported attendance figure against the register."
+      },
+      {
+        "title": "AI assistance",
+        "meaning": "Use AI to support drafting and organization with human verification and judgment.",
+        "example": "Generate subject lines and select the one that accurately describes the request."
+      },
+      {
+        "title": "Responsible AI use",
+        "meaning": "Check task suitability, privacy, accuracy, fairness and disclosure.",
+        "example": "Verify a draft against approved records and disclose material AI assistance when required."
+      },
+      {
+        "title": "Reusable workflow",
+        "meaning": "A documented sequence for diagnosing, drafting, checking and revising work.",
+        "example": "Check the audience, prepare sources, draft, verify, revise and approve."
+      },
+      {
+        "title": "Evidenced reflection",
+        "meaning": "A statement of a specific ability supported by a concrete artifact.",
+        "example": "Point to a revised report that clearly identifies the action owner."
+      },
+      {
+        "title": "Transfer",
+        "meaning": "Applying a learned principle to a new situation.",
+        "example": "Use an email-planning framework to prepare an unfamiliar event briefing."
+      }
+    ],
+    "goldenPoints": [
+      "Keep facts consistent across communication platforms.",
+      "Give each slide one clear message.",
+      "Use readable formatting, labels and text alternatives.",
+      "Support important claims with verifiable evidence.",
+      "Check AI output against original sources.",
+      "Protect confidential information and follow disclosure requirements.",
+      "Document and test a reusable AI workflow.",
+      "Reflect using specific portfolio artifacts.",
+      "Adapt the workflow to unfamiliar tasks.",
+      "Explain the human judgment behind important decisions."
+    ]
+  }
+}

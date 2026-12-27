@@ -1,0 +1,110 @@
+[
+  {
+    "lessonId": 1,
+    "notes": {
+      "coreIdea": "\n        Our brain often gives us quick answers. These answers\n        can feel correct even when we haven't checked them.\n        This lesson teaches us to separate observations from\n        assumptions and use evidence to check our understanding.\n    ",
+      "sections": [
+        {
+          "type": "comparison",
+          "title": "System 1 and System 2",
+          "cards": [
+            {
+              "title": "System 1 — Fast Thinking",
+              "explanation": "\n                        System 1 works automatically. It uses familiar\n                        patterns and past experience to give quick\n                        answers without much effort. It is useful\n                        in everyday life, but it can miss details.\n                    ",
+              "example": "\n                        Recognising a friend's face or knowing\n                        that 2 + 2 = 4 immediately.\n                    "
+            },
+            {
+              "title": "System 2 — Slow Thinking",
+              "explanation": "\n                        System 2 requires attention and effort.\n                        It helps us work through problems,\n                        compare information and check our\n                        first answers. It can also make mistakes.\n                    ",
+              "example": "\n                        Calculating 17 × 24 step by step or\n                        checking the conditions in an exam question.\n                    "
+            }
+          ]
+        },
+        {
+          "type": "concept",
+          "title": "Observation vs Assumption",
+          "explanation": "\n                An observation is something you actually notice.\n                An assumption is a conclusion you accept without\n                enough evidence. Sometimes we add our own\n                interpretation without noticing that we have.\n            ",
+          "example": "\n                After watching a moving pattern, a stationary\n                word may appear to move. You experienced movement,\n                but the word itself stayed in the same position.\n                Checking its position separates the experience\n                from the claim that the word moved.\n            "
+        },
+        {
+          "type": "worked-example",
+          "title": "Why Confidence Can Be Misleading",
+          "explanation": "\n                Confidence is how sure you feel about an answer.\n                Evidence is information you can check.\n                Feeling sure does not make an answer correct.\n            ",
+          "example": "\n                A bat and ball cost ₹110 together.\n                The bat costs ₹100 more than the ball.\n\n                If the ball costs ₹10, the bat costs ₹110.\n                Their total would be ₹120, so this fails.\n\n                The ball costs ₹5 and the bat costs ₹105.\n                Their total is ₹110 and their difference is ₹100.\n                Both conditions are satisfied.\n            "
+        },
+        {
+          "type": "concept",
+          "title": "Familiarity vs Understanding",
+          "explanation": "\n                Reading something repeatedly makes it familiar.\n                You may recognise every sentence and feel ready\n                for a test. Understanding means you can explain\n                or apply the idea yourself.\n            ",
+          "example": "\n                A student reads a program twice and feels\n                ready for a viva. When asked to explain the\n                first step without notes, the student struggles.\n\n                A better check is to close the notes and explain\n                a fresh example in their own words.\n            "
+        },
+        {
+          "type": "concept",
+          "title": "How to Check a Claim",
+          "explanation": "\n                A claim is a statement someone says is true.\n                First identify exactly what is being claimed.\n                Separate what you observed from what you assumed.\n                Choose a check that could support or challenge\n                the claim. Then keep, change or pause your answer\n                based on the result.\n            ",
+          "example": "\n                A classmate says they can solve a new problem\n                because they recognised the examples in a slide.\n                Ask them to try a fresh problem without the slide.\n                This checks their ability to apply the concept.\n            "
+        },
+        {
+          "type": "concept",
+          "title": "Learning From Mistakes",
+          "explanation": "\n                A mistake gives information about one attempt.\n                It does not define your ability. Find the step\n                you missed, understand it and try again.\n                Changing your answer after checking is part\n                of learning.\n            ",
+          "example": "\n                You read a sentence but miss a repeated word.\n                Point to each word and read it again.\n                You can now see what your first reading missed.\n            "
+        },
+        {
+          "type": "worked-example",
+          "title": "Applying the Idea — Paper Bridge",
+          "explanation": "\n                Watching someone complete a task can make\n                you feel that you understand it. Trying the\n                task yourself gives better evidence.\n            ",
+          "example": "\n                Your teammate builds a paper bridge that holds\n                ten coins. You watch and feel ready to build one.\n                Make your own bridge without the video and\n                test how many coins it holds.\n            "
+        },
+        {
+          "type": "concept",
+          "title": "Respectful Discussion",
+          "explanation": "\n                Students can reconsider their answers more\n                comfortably when mistakes are discussed\n                respectfully. Ask what evidence supports an\n                answer and give people time to reconsider.\n            ",
+          "example": "\n                A classmate changes their answer after noticing\n                a repeated word. Ask what they noticed and\n                listen to their explanation.\n            "
+        }
+      ],
+      "takeaways": [
+        "System 1 gives fast, automatic responses.",
+        "System 2 helps us think carefully and check answers.",
+        "Observations and assumptions are different.",
+        "Confidence alone cannot prove an answer.",
+        "Familiarity does not guarantee understanding.",
+        "Trying a fresh example helps test understanding.",
+        "Mistakes can show what to improve.",
+        "Evidence helps us keep or revise an answer."
+      ],
+      "questions": [
+        {
+          "question": "Which example mainly uses System 1?",
+          "options": [
+            "Solving a new maths problem",
+            "Recognising a familiar face",
+            "Comparing two arguments"
+          ],
+          "correct": 1,
+          "explanation": "System 1 recognises familiar patterns automatically."
+        },
+        {
+          "question": "Does feeling confident guarantee a correct answer?",
+          "options": [
+            "Yes, always",
+            "Only in exams",
+            "No, evidence is needed"
+          ],
+          "correct": 2,
+          "explanation": "Confidence is a feeling. Evidence helps verify an answer."
+        },
+        {
+          "question": "A bat and ball cost ₹110 together. The bat costs ₹100 more than the ball. What does the ball cost?",
+          "options": [
+            "₹10",
+            "₹5",
+            "₹15"
+          ],
+          "correct": 1,
+          "explanation": "The ball costs ₹5 and the bat ₹105. Their total is ₹110."
+        }
+      ]
+    }
+  }
+]

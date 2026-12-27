@@ -1,0 +1,8 @@
+{
+  "files.exclude": {
+    "**/add-computing-module-*.js": true,
+    "**/add-module-*.js": true,
+    "**/import-lesson-*.js": true,
+    "**/*.backup*": true
+  }
+}

@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ClassCache</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <script src="catalogue.js" defer></script>
+</head>
+<body>
+    <aside class="sidebar">
+        <div class="logo">
+            <img src="assets/images/logo.png" alt="ClassCache-logo">
+            <h2>ClassCache</h2>
+        </div>
+        <nav class="semester-nav" id="semesterNav" aria-label="Semester navigation">
+            <a href="index.html#home" class="home-link">Home</a>
+            <p>Loading semesters...</p>
+        </nav>
+        <div class="sidebar-bottom"> 
+            <h3>Small steps,</h3>
+            <h3>big process!</h3>
+            <p>Keep going, you're doing great!</p>
+        </div>
+    </aside>
+
+    <main class="main-content">
+        <header class="topbar">
+            <form class="search-box" id="searchForm">
+                <span><i class="fa-solid fa-magnifying-glass"></i></span>
+
+                <input type="search" id="searchInput" 
+                placeholder="Search subjects, topics or keywords..."
+                aria-label="Search subjects">
+                <button type="submit">Search</button>
+            </form>
+            <div class="topbar-actions">
+    <button id="themeToggle" class="icon-button"
+        type="button" aria-label="Toggle dark mode">
+        🌙
+    </button>
+
+    <div class="profile-wrapper">
+        <button id="profileToggle" class="profile-trigger"
+            type="button" aria-expanded="false"
+            aria-controls="profileMenu">
+
+            <span class="profile-avatar" id="profileAvatar">CC</span>
+
+            <span class="profile-identity">
+                <strong id="headerName">Student</strong>
+                <small>Student account</small>
+            </span>
+
+            <span class="profile-chevron">⌄</span>
+        </button>
+
+        <div id="profileMenu" class="profile-menu" hidden>
+            <div class="profile-banner"></div>
+
+            <div class="profile-info">
+                <span class="profile-avatar large"
+                    id="menuAvatar">CC</span>
+
+                <h3 id="menuName">Student</h3>
+                <p id="menuRole">Student</p>
+                <p id="menuBio">Learning on ClassCache</p>
+
+                <div class="profile-divider"></div>
+
+                <div class="profile-stat">
+                    <span>🎓 Semester</span>
+                    <strong id="menuSemester">1</strong>
+                </div>
+
+                <div class="profile-stat">
+                    <span>📚 Lessons completed</span>
+                    <strong id="menuCompleted">0</strong>
+                </div>
+
+                <button id="editProfile" class="profile-action"
+                    type="button">
+                    Edit profile
+                </button>
+            </div>
+        </div>
+    </div>
+</div>
+
+<dialog id="profileDialog" class="profile-dialog">
+    <form id="profileForm">
+        <h2>Edit profile</h2>
+
+        <label for="editName">Full name</label>
+        <input id="editName" required maxlength="60">
+
+        <label for="editRole">Role</label>
+        <input id="editRole" required maxlength="60">
+
+        <label for="editBio">About you</label>
+        <textarea id="editBio" maxlength="180" rows="3"></textarea>
+
+        <label for="editSemester">Semester</label>
+        <input id="editSemester" type="number"
+            min="1" max="8" required>
+
+        <div class="dialog-actions">
+            <button id="cancelProfile" type="button">Cancel</button>
+            <button type="submit" class="save-profile">Save profile</button>
+        </div>
+    </form>
+</dialog>
+        </header>
+
+        <section id="searchResults" class="search-results" hidden>
+    <h2>Search Results</h2>
+    <div id="searchResultsList" aria-live="polite"></div>
+</section>
+
+        <section id="home" class="hero">
+            <div class="hero-text">
+                <p class="eyebrow">YOUR PERSONAL LEARNING SPACE</p>
+                <h1>
+                    Welcome to
+                    <span>ClassCache!</span>
+                </h1>
+                <p class="hero-description">
+                     Your one-stop platform for daily lesson summaries,
+                    module notes and study resources — all in one place.
+                </p>
+                <a href="#subjects" class="primary-button">
+                    Explore Subjects <span><i class="fa-solid fa-arrow-right"></i></span>
+                </a>
+            </div>
+            
+        </section>
+
+        <section class="semester-progress">
+    <p class="eyebrow">YOUR LEARNING JOURNEY</p>
+    <h2 id="semesterProgressTitle">Semester 1 Progress</h2>
+
+    <p id="semesterStatus">Loading progress...</p>
+
+    <progress id="semesterProgress" max="100" value="0"></progress>
+    <div id="subjectProgressGrid" class="subject-progress-grid"></div>
+</section>
+        <section id="subjects" class="subjects-section">
+            <h2>Subjects</h2>
+            <div class="semester-picker">
+                <label for="semesterSelect">Semester</label>
+                <select id="semesterSelect"><option value="1">Semester 1</option></select>
+            </div>
+            <p>Explore your subjects and study materials.</p>
+
+            <div class="subjects-grid" id="catalogueGrid">
+
+                <div class="subject-card subject-1">
+                    <div class="card-top">
+                        <span class="subject-icon">
+                            <i class="fa-regular fa-lightbulb"></i>
+                        </span>
+                        <span class="subject-number">01</span>
+                    </div>
+
+                    <h3>Thinking and Learning Foundations</h3>
+                    <p>Daily summaries · Module notes</p>
+                    <a href="subject-1.html">Open subject →</a>
+                </div>
+
+                <div class="subject-card subject-2">
+                    <div class="card-top">
+                        <span class="subject-icon">
+                            <i class="fa-solid fa-terminal"></i>
+                        </span>
+                        <span class="subject-number">02</span>
+                    </div>
+
+                    <h3>Computing Systems & Deevelopment Tools</h3>
+                    <p>Daily summaries · Module notes</p>
+                    <a href="subject-2.html">Open subject →</a>
+                </div>
+
+                <div class="subject-card subject-3">
+                    <div class="card-top">
+                        <span class="subject-icon">
+                            <i class="fa-solid fa-code"></i>
+                        </span>
+                        <span class="subject-number">03</span>
+                    </div>
+
+                    <h3>Problem Solving Using Programming</h3>
+                    <p>Daily summaries · Module notes</p>
+                    <a href="subject-3.html">Open subject →</a>
+                </div>
+
+                <div class="subject-card subject-4">
+                    <div class="card-top">
+                        <span class="subject-icon">
+                            <i class="fa-solid fa-sitemap"></i>
+                        </span>
+                        <span class="subject-number">04</span>
+                    </div>
+                    <h3>System Design Basics</h3>
+                    <p>Daily summaries · Module notes</p>
+                    <a href="subject-4.html">Open subject →</a>
+                </div>
+
+                <div class="subject-card subject-5">
+                    <div class="card-top">
+                        <span class="subject-icon">
+                            <i class="fa-solid fa-window-maximize"></i>
+                        </span>
+                        <span class="subject-number">05</span>
+                    </div>
+                    <h3>Front-end Web Development</h3>
+                    <p>Daily summaries · Module notes</p>
+                    <a href="subject-5.html">Open subject →</a>
+                </div>
+
+                <div class="subject-card subject-6">
+                    <div class="card-top">
+                        <span class="subject-icon">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i>
+                        </span>
+                        <span class="subject-number">06</span>
+                    </div>
+                    <h3>Foundations of Generative AI</h3>
+                    <p>Daily summaries · Module notes</p>
+                    <a href="subject-6.html">Open subject →</a>
+                </div>
+
+                <div class="subject-card subject-7">
+                    <div class="card-top">
+                        <span class="subject-icon">
+                            <i class="fa-solid fa-comment"></i>
+                        </span>
+                        <span class="subject-number">07</span>
+                </div>
+                <h3>Professional Communication & AI Collaboration</h3>
+                <p>Daily summaries · Module notes</p>
+                <a href="subject-7.html">Open subject →</a>
+                </div>
+
+                <div class="subject-card add-notes-card">
+                    <h3>Want to add notes?</h3>
+                    <p>
+                        Trusted classmates can log in as contributors
+                        and add summaries and notes.
+                    </p>
+                    <a href="#contributor">Contributor login →</a>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="subject-2" class="subject-details" hidden>
+            <h2>Computing Systems & Development Tools</h2>
+
+            <p>Explore daily summaries and module notes.</p>
+
+            <div class="subject-options">
+                <a href="#daily-summaries-2">Daily Summaries →</a>
+                <a href="#module-notes-2">Module Notes →</a>
+            </div>
+        </section>
+        <section id="subject-3" class="subject-details" hidden>
+            <h2>Problem Solving Using Programming</h2>
+
+            <p>Explore daily summaries and module notes.</p>
+
+            <div class="subject-options">
+                <a href="#daily-summaries-3">Daily Summaries →</a>
+                <a href="#module-notes-3">Module Notes →</a>
+            </div>
+        </section>
+        <section id="subject-4" class="subject-details" hidden>
+            <h2>System Design Basics</h2>
+
+            <p>Explore daily summaries and module notes.</p>
+
+            <div class="subject-options">
+                <a href="#daily-summaries-4">Daily Summaries →</a>
+                <a href="#module-notes-4">Module Notes →</a>
+            </div>
+        </section>
+        <section id="subject-5" class="subject-details" hidden>
+            <h2>Front-end Web Development</h2>
+
+            <p>Explore daily summaries and module notes.</p>
+
+            <div class="subject-options">
+                <a href="#daily-summaries-5">Daily Summaries →</a>
+                <a href="#module-notes-5">Module Notes →</a>
+            </div>
+        </section>
+        <section id="subject-6" class="subject-details" hidden>
+            <h2>Foundations of Generative AI</h2>
+
+            <p>Explore daily summaries and module notes.</p>
+
+            <div class="subject-options">
+                <a href="#daily-summaries-6">Daily Summaries →</a>
+                <a href="#module-notes-6">Module Notes →</a>
+            </div>
+        </section>
+        <section id="subject-7" class="subject-details" hidden>
+            <h2>Professional Communication &amp; AI Collaboration</h2>
+
+            <p>Explore daily summaries and module notes.</p>
+
+            <div class="subject-options">
+                <a href="#daily-summaries-7">Daily Summaries →</a>
+                <a href="#module-notes-7">Module Notes →</a>
+            </div>
+        </section>
+        <section id="daily-summaries-1" class="summary-section" hidden>
+            <h2>Thinking and Learning Foundations</h2>
+            <h3>Daily Summaries</h3>
+
+            <div class="summary-card">
+                <p class="summary-date">Day 01</p>
+                <h4>Introduction to Learning</h4>
+                <p>
+                    Add your lesson summary here.
+                </p>
+            </div>
+
+            <a href="#subject-1">← Back to subject</a>
+        </section>
+        <footer class="beta-footer">
+            <a href="feedback.html">Share beta feedback →</a>
+        </footer>
+    </main>
+    <script src="progress.js" defer></script>
+</body>
+</html>
