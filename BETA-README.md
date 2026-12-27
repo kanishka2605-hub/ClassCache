@@ -36,3 +36,16 @@ This copy is intended for local beta preparation. A public deployment has not be
 ## Check the beta copy
 
 Run `npm test` for a local check of catalogue routes and feedback persistence using a temporary database copy.
+
+## PostgreSQL preparation
+
+The server uses PostgreSQL when DATABASE_URL is present and otherwise uses the
+local SQLite database. The migration command copies the bundled SQLite catalogue
+into an empty PostgreSQL database while retaining IDs.
+
+With DATABASE_URL configured in the environment, run `npm run migrate:postgres`
+once before starting the hosted app. The migration refuses a nonempty destination.
+The original SQLite file remains unchanged. Run `npm start` to start the app.
+
+PostgreSQL migration has not been tested against a live Neon database. Confirm
+subject, lesson and revision counts after migration. The feedback:list command uses the selected database.
